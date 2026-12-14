@@ -1,0 +1,27 @@
+name: Update Jadwal Garuda Abroad
+
+on:
+  schedule:
+    - cron: "0 */2 * * *" # Jalan otomatis setiap 2 jam sekali
+  workflow_dispatch:      # Tombol untuk menjalankan update secara manual
+
+permissions:
+  contents: write
+
+jobs:
+  update-json:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: pip install requests
+      - name: Tarik data pertandingan terbaru
+        run: python fetch_matches.py
+      - name: Simpan perubahan JSON ke repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/matches.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Update jadwal pertandingan" && git push)
