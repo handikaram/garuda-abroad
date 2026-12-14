@@ -3,185 +3,337 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Garuda Abroad • Jadwal & Skor Klub Pemain Indonesia</title>
+  <title>Garuda Abroad — Jadwal & Skor Pemain Indonesia di Eropa</title>
   <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
-    body { font-family: 'Inter', sans-serif; background-color: #f8f9fa; color: #202124; }
+    body { font-family: 'Inter', sans-serif; }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
   </style>
 </head>
-<body class="min-h-screen pb-12">
+<body class="bg-gray-100 text-gray-800 min-h-screen">
 
-  <!-- Header Widget ala Google -->
-  <header class="bg-white border-b border-gray-200 sticky top-0 z-20">
-    <div class="max-w-4xl mx-auto px-4 pt-4">
-      <div class="flex items-center justify-between gap-3 mb-3">
-        <div class="flex items-center gap-3">
-          <div class="w-10 h-10 rounded-full bg-red-600 text-white flex items-center justify-center font-bold text-sm shadow-xs">
-            ID
+  <div class="max-w-4xl mx-auto md:my-6 bg-white md:rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+
+    <!-- Header -->
+    <div class="px-5 pt-5 pb-3 border-b border-gray-200 bg-white">
+      <div class="flex items-center justify-between gap-3 flex-wrap">
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="text-xl">🇮🇩</span>
+            <h1 class="text-lg md:text-xl font-bold text-gray-900 tracking-tight">Garuda Abroad Tracker</h1>
           </div>
-          <div>
-            <h1 class="text-lg font-semibold text-gray-900 leading-tight">Garuda Abroad Tracker</h1>
-            <p class="text-xs text-gray-500" id="last-updated">Memuat jadwal & skor (WIB)...</p>
-          </div>
+          <p class="text-xs text-gray-500 mt-0.5">Jadwal semusim & skor pemain Timnas Indonesia di klub Eropa</p>
         </div>
-        <span class="text-xs bg-gray-100 text-gray-600 px-2.5 py-1 rounded-full font-medium">
-          Musim 2026/27
-        </span>
+        <div class="text-right">
+          <span id="last-updated" class="inline-block text-[11px] bg-gray-100 text-gray-600 px-2.5 py-1 rounded-full border border-gray-200">
+            Memuat data...
+          </span>
+        </div>
       </div>
 
-      <!-- Tab Navigasi Status -->
-      <nav class="flex gap-6 text-sm font-medium text-gray-600">
-        <button onclick="setTab('all')" id="tab-all" class="tab-btn pb-2.5 border-b-2 border-blue-600 text-blue-600 transition">
-          Semua
+      <!-- Bar Navigasi Pemain dengan Tombol Panah Geser -->
+      <div class="relative flex items-center mt-4">
+        <button id="scroll-left-btn" onclick="scrollPlayers(-240)"
+                aria-label="Geser kiri"
+                class="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-white border border-gray-300 shadow-sm text-gray-600 hover:bg-gray-100 hover:text-gray-900 mr-1.5 shrink-0 transition disabled:opacity-30 disabled:pointer-events-none">
+          ‹
         </button>
-        <button onclick="setTab('live_upcoming')" id="tab-live_upcoming" class="tab-btn pb-2.5 border-b-2 border-transparent hover:text-gray-900 transition">
-          Live & Mendatang
-        </button>
-        <button onclick="setTab('finished')" id="tab-finished" class="tab-btn pb-2.5 border-b-2 border-transparent hover:text-gray-900 transition">
-          Selesai
-        </button>
-      </nav>
-    </div>
-  </header>
 
-  <main class="max-w-4xl mx-auto px-4 mt-4">
-    <!-- Filter Chip Pemain -->
-    <div class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-3 mb-2" id="player-filters"></div>
+        <div id="player-tabs"
+             onscroll="updateScrollButtons()"
+             class="flex items-center gap-2 overflow-x-auto no-scrollbar scroll-smooth py-1 flex-1">
+          <!-- Diisi via JS -->
+        </div>
+
+        <button id="scroll-right-btn" onclick="scrollPlayers(240)"
+                aria-label="Geser kanan"
+                class="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-white border border-gray-300 shadow-sm text-gray-600 hover:bg-gray-100 hover:text-gray-900 ml-1.5 shrink-0 transition disabled:opacity-30 disabled:pointer-events-none">
+          ›
+        </button>
+      </div>
+    </div>
+
+    <!-- Tab Status (Selesai | Mendatang | Live | Semua) -->
+    <div class="grid grid-cols-4 border-b border-gray-200 bg-gray-50/70 text-xs md:text-sm font-medium">
+      <button onclick="setStatusTab('FINISHED')" id="tab-FINISHED"
+              class="py-3 text-center border-b-2 transition flex items-center justify-center gap-1.5">
+        <span>Selesai</span>
+        <span id="count-FINISHED" class="text-[11px] px-1.5 py-0.2 rounded-full bg-gray-200 text-gray-700">0</span>
+      </button>
+
+      <button onclick="setStatusTab('UPCOMING')" id="tab-UPCOMING"
+              class="py-3 text-center border-b-2 transition flex items-center justify-center gap-1.5">
+        <span>Mendatang</span>
+        <span id="count-UPCOMING" class="text-[11px] px-1.5 py-0.2 rounded-full bg-gray-200 text-gray-700">0</span>
+      </button>
+
+      <button onclick="setStatusTab('LIVE')" id="tab-LIVE"
+              class="py-3 text-center border-b-2 transition flex items-center justify-center gap-1.5">
+        <span class="inline-flex items-center gap-1">
+          <span id="live-dot" class="hidden w-2 h-2 rounded-full bg-red-600 animate-ping"></span>
+          Live
+        </span>
+        <span id="count-LIVE" class="text-[11px] px-1.5 py-0.2 rounded-full bg-gray-200 text-gray-700">0</span>
+      </button>
+
+      <button onclick="setStatusTab('ALL')" id="tab-ALL"
+              class="py-3 text-center border-b-2 transition flex items-center justify-center gap-1.5">
+        <span>Semua</span>
+        <span id="count-ALL" class="text-[11px] px-1.5 py-0.2 rounded-full bg-gray-200 text-gray-700">0</span>
+      </button>
+    </div>
 
     <!-- Grid Kartu Pertandingan -->
-    <div class="bg-white rounded-xl border border-gray-200 shadow-xs overflow-hidden">
-      <div id="match-grid" class="grid grid-cols-1 md:grid-cols-2"></div>
+    <div id="match-grid" class="grid grid-cols-1 md:grid-cols-2 bg-white">
+      <div class="col-span-2 p-10 text-center text-sm text-gray-500">Memuat jadwal pertandingan...</div>
     </div>
-  </main>
 
-  <!-- Modal Rincian Pertandingan ala Google -->
-  <div id="detail-modal" class="fixed inset-0 z-50 hidden bg-black/50 backdrop-blur-[1px] flex items-center justify-center p-3 sm:p-4" onclick="closeModalOnBackdrop(event)">
-    <div class="bg-white w-full max-w-2xl rounded-2xl shadow-xl border border-gray-200 overflow-hidden flex flex-col max-h-[90vh]">
-      
-      <!-- Modal Top Bar -->
-      <div class="px-5 py-3 bg-gray-50 border-b border-gray-200 flex items-center justify-between">
-        <span id="modal-league" class="text-xs font-medium text-gray-600">Liga</span>
-        <button onclick="closeModal()" class="w-7 h-7 rounded-full hover:bg-gray-200 flex items-center justify-center text-gray-500 text-sm font-bold transition">
-          ✕
-        </button>
+    <!-- Tombol Muat Lebih Banyak -->
+    <div id="load-more-container" class="hidden p-4 bg-gray-50 border-t border-gray-200 text-center">
+      <button onclick="loadMoreMatches()"
+              class="px-5 py-2 text-xs font-semibold text-blue-700 bg-blue-50 hover:bg-blue-100 border border-blue-200 rounded-full transition">
+        Muat lebih banyak pertandingan
+      </button>
+    </div>
+  </div>
+
+  <!-- Modal Rincian Pertandingan -->
+  <div id="match-modal" onclick="closeMatchModal()"
+       class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-[1px] flex items-end md:items-center justify-center p-0 md:p-4">
+    <div onclick="event.stopPropagation()"
+         class="bg-white w-full md:max-w-xl md:rounded-2xl rounded-t-2xl shadow-xl border border-gray-200 max-h-[88vh] flex flex-col overflow-hidden">
+      <div id="modal-header" class="p-4 border-b border-gray-200 bg-gray-50"></div>
+      <div class="grid grid-cols-3 border-b border-gray-200 text-xs font-semibold bg-white">
+        <button onclick="setModalSubTab('summary')" id="msub-summary" class="py-2.5 border-b-2 border-blue-600 text-blue-600">Ringkasan</button>
+        <button onclick="setModalSubTab('stats')" id="msub-stats" class="py-2.5 border-b-2 border-transparent text-gray-500">Statistik</button>
+        <button onclick="setModalSubTab('lineups')" id="msub-lineups" class="py-2.5 border-b-2 border-transparent text-gray-500">Susunan Pemain</button>
       </div>
-
-      <!-- Modal Scoreboard Header -->
-      <div id="modal-header" class="px-5 pt-5 pb-3 border-b border-gray-200"></div>
-
-      <!-- Modal Tabs -->
-      <div class="flex border-b border-gray-200 px-5 gap-6 text-xs sm:text-sm font-medium text-gray-600 bg-white shrink-0">
-        <button onclick="setModalTab('summary')" id="mtab-summary" class="mtab-btn py-3 border-b-2 border-blue-600 text-blue-600">
-          Ringkasan
-        </button>
-        <button onclick="setModalTab('stats')" id="mtab-stats" class="mtab-btn py-3 border-b-2 border-transparent hover:text-gray-900">
-          Statistik
-        </button>
-        <button onclick="setModalTab('lineups')" id="mtab-lineups" class="mtab-btn py-3 border-b-2 border-transparent hover:text-gray-900">
-          Susunan Pemain
-        </button>
-      </div>
-
-      <!-- Modal Content Scrollable -->
-      <div id="modal-body" class="p-5 overflow-y-auto flex-1 text-sm"></div>
+      <div id="modal-body" class="p-4 overflow-y-auto text-sm flex-1"></div>
     </div>
   </div>
 
   <script>
     let allMatches = [];
-    let currentTab = 'all';
+    let currentTab = 'FINISHED';
     let selectedPlayer = 'Semua Pemain';
-    let activeMatch = null;
-    let activeModalTab = 'summary';
+    let visibleLimit = 20;
+    let activeModalMatch = null;
+    let activeModalSubTab = 'summary';
+
+    const PLAYER_PRIORITY = [
+      'Semua Pemain',
+      'COMO',
+      'Jay Idzes',
+      'Kevin Diks',
+      'Emil Audero',
+      'Calvin Verdonk',
+      'Hubner & Ole',
+      'Maarten Paes',
+      'Nathan Tjoe-A-On'
+    ];
+
 
     async function init() {
       try {
-        const res = await fetch('data/matches.json', { cache: 'no-store' });
-        if (!res.ok) throw new Error('File tidak ditemukan');
+        const res = await fetch(`data/matches.json?v=${Date.now()}`);
         const data = await res.json();
         allMatches = data.matches || [];
-        document.getElementById('last-updated').textContent = `Diperbarui: ${data.updated_at} • Klik kartu untuk rincian`;
-      } catch (e) {
-        document.getElementById('last-updated').textContent = `Gagal memuat data/matches.json. Jalankan fetch_matches.py terlebih dahulu.`;
+        document.getElementById('last-updated').textContent = `Update: ${data.updated_at || '-'}`;
+
+        // Otomatis pindah ke tab Live jika ada pertandingan berlangsung, selain itu ke Selesai
+        const hasLive = allMatches.some(m => m.status === 'LIVE');
+        currentTab = hasLive ? 'LIVE' : 'FINISHED';
+
+        renderPlayerTabs();
+        updateTabCounts();
+        setStatusTab(currentTab);
+        setupHorizontalWheelScroll();
+      } catch (err) {
+        document.getElementById('match-grid').innerHTML =
+          `<div class="col-span-2 p-8 text-center text-sm text-red-600">Gagal memuat data pertandingan.</div>`;
       }
-      renderPlayerFilters();
-      renderMatches();
     }
 
-    function renderTeamLogo(team, sizeClass = "w-5 h-5 text-[9px]") {
-      if (team.logo) {
-        return `<img src="${team.logo}" alt="${team.short}" class="${sizeClass} object-contain shrink-0" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'" />
-                <span class="${sizeClass} rounded-full font-bold text-white items-center justify-center shrink-0 hidden" style="background-color:${team.color}">${team.short}</span>`;
+    function matchesPlayerFilter(match, playerFilter) {
+      if (playerFilter === 'Semua Pemain') return true;
+      if (playerFilter === 'Hubner & Ole') {
+        return match.indo_players.some(p => p.name === 'Justin Hubner' || p.name === 'Ole Romeny');
       }
-      return `<span class="${sizeClass} rounded-full font-bold text-white flex items-center justify-center shrink-0" style="background-color:${team.color}">${team.short}</span>`;
+      return match.indo_players.some(p => p.name === playerFilter);
     }
 
-    function setTab(tab) {
-      currentTab = tab;
-      document.querySelectorAll('.tab-btn').forEach(btn => {
-        btn.classList.remove('border-blue-600', 'text-blue-600');
-        btn.classList.add('border-transparent');
+    function renderPlayerTabs() {
+      const discovered = new Set();
+      allMatches.forEach(m => {
+        m.indo_players.forEach(p => {
+          if (p.name === 'Justin Hubner' || p.name === 'Ole Romeny') {
+            discovered.add('Hubner & Ole');
+          } else {
+            discovered.add(p.name);
+          }
+        });
       });
-      const active = document.getElementById(`tab-${tab}`);
-      active.classList.add('border-blue-600', 'text-blue-600');
-      active.classList.remove('border-transparent');
-      renderMatches();
-    }
 
-    function setPlayer(player) {
-      selectedPlayer = player;
-      renderPlayerFilters();
-      renderMatches();
-    }
+      const orderedPlayers = [];
+      PLAYER_PRIORITY.forEach(name => {
+        if (name === 'Semua Pemain' || discovered.has(name)) {
+          orderedPlayers.push(name);
+          discovered.delete(name);
+        }
+      });
+      // Sisanya (Dean James, Mees Hilgers, Elkan Baggott, dll.)
+      Array.from(discovered).sort().forEach(name => orderedPlayers.push(name));
 
-    function renderPlayerFilters() {
-      const playersSet = new Set(['Semua Pemain']);
-      allMatches.forEach(m => m.indo_players.forEach(p => playersSet.add(p.name)));
-      
-      const container = document.getElementById('player-filters');
-      container.innerHTML = Array.from(playersSet).map(player => {
-        const isActive = player === selectedPlayer;
-        const cls = isActive
-          ? 'bg-blue-600 text-white border-blue-600'
-          : 'bg-white text-gray-700 border-gray-300 hover:bg-gray-50';
+      const container = document.getElementById('player-tabs');
+      container.innerHTML = orderedPlayers.map(name => {
+        const active = selectedPlayer === name;
+        // BARIS BARU:
+        const label = (name === 'Semua Pemain' || name === 'COMO') ? name : `🇮🇩 ${name}`;
         return `
-          <button onclick="setPlayer('${player.replace(/'/g, "\\'")}')"
-            class="px-3 py-1.5 rounded-full text-xs font-medium border whitespace-nowrap transition ${cls}">
-            ${player}
+          <button onclick="selectPlayer('${name.replace(/'/g, "\\'")}')"
+                  class="px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap border transition shrink-0 ${
+                    active
+                      ? 'bg-blue-600 text-white border-blue-600 shadow-xs'
+                      : 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100'
+                  }">
+            ${label}
           </button>
         `;
       }).join('');
+
+      setTimeout(updateScrollButtons, 50);
+    }
+
+    function scrollPlayers(offset) {
+      const container = document.getElementById('player-tabs');
+      container.scrollBy({ left: offset, behavior: 'smooth' });
+    }
+
+    function updateScrollButtons() {
+      const el = document.getElementById('player-tabs');
+      const leftBtn = document.getElementById('scroll-left-btn');
+      const rightBtn = document.getElementById('scroll-right-btn');
+      if (!el || !leftBtn || !rightBtn) return;
+
+      leftBtn.disabled = el.scrollLeft <= 2;
+      rightBtn.disabled = el.scrollLeft + el.clientWidth >= el.scrollWidth - 2;
+    }
+
+    function setupHorizontalWheelScroll() {
+      const el = document.getElementById('player-tabs');
+      el.addEventListener('wheel', (e) => {
+        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
+          e.preventDefault();
+          el.scrollLeft += e.deltaY;
+        }
+      }, { passive: false });
+      window.addEventListener('resize', updateScrollButtons);
+    }
+
+    function selectPlayer(name) {
+      selectedPlayer = name;
+      visibleLimit = 20;
+      renderPlayerTabs();
+      updateTabCounts();
+      renderMatches();
+    }
+
+    function updateTabCounts() {
+      const playerMatches = allMatches.filter(m => matchesPlayerFilter(m, selectedPlayer));
+      const cFinished = playerMatches.filter(m => m.status === 'FINISHED').length;
+      const cUpcoming = playerMatches.filter(m => m.status === 'UPCOMING').length;
+      const cLive = playerMatches.filter(m => m.status === 'LIVE').length;
+
+      document.getElementById('count-FINISHED').textContent = cFinished;
+      document.getElementById('count-UPCOMING').textContent = cUpcoming;
+      document.getElementById('count-LIVE').textContent = cLive;
+      document.getElementById('count-ALL').textContent = playerMatches.length;
+
+      const liveDot = document.getElementById('live-dot');
+      if (cLive > 0) liveDot.classList.remove('hidden');
+      else liveDot.classList.add('hidden');
+    }
+
+    function setStatusTab(tab) {
+      currentTab = tab;
+      visibleLimit = 20;
+      ['FINISHED', 'UPCOMING', 'LIVE', 'ALL'].forEach(t => {
+        const btn = document.getElementById(`tab-${t}`);
+        if (t === tab) {
+          btn.classList.add('border-blue-600', 'text-blue-600', 'bg-white');
+          btn.classList.remove('border-transparent', 'text-gray-500');
+        } else {
+          btn.classList.remove('border-blue-600', 'text-blue-600', 'bg-white');
+          btn.classList.add('border-transparent', 'text-gray-500');
+        }
+      });
+      renderMatches();
+    }
+
+    function loadMoreMatches() {
+      visibleLimit += 20;
+      renderMatches();
+    }
+
+    function renderTeamLogo(team) {
+      if (team.logo) {
+        return `<img src="${team.logo}" alt="${team.short}" class="w-5 h-5 object-contain shrink-0" loading="lazy" />`;
+      }
+      return `<span class="w-5 h-5 rounded-full bg-gray-200 text-[10px] font-bold flex items-center justify-center text-gray-600 shrink-0">${team.short}</span>`;
+    }
+
+    function renderRankBadge(team, isDomestic) {
+      if (!isDomestic || !team.rank) return '';
+      return `<span class="text-[11px] font-normal text-gray-400 ml-1">#${team.rank}</span>`;
     }
 
     function renderMatches() {
-      const filtered = allMatches.filter(m => {
-        const matchTab =
-          currentTab === 'all' ||
-          (currentTab === 'live_upcoming' && (m.status === 'LIVE' || m.status === 'UPCOMING')) ||
-          (currentTab === 'finished' && m.status === 'FINISHED');
-        const matchPlayer =
-          selectedPlayer === 'Semua Pemain' ||
-          m.indo_players.some(p => p.name === selectedPlayer);
+      let filtered = allMatches.filter(m => {
+        const matchTab = currentTab === 'ALL' || m.status === currentTab;
+        const matchPlayer = matchesPlayerFilter(m, selectedPlayer);
         return matchTab && matchPlayer;
       });
 
+      // Urutkan: Selesai dari terbaru; Mendatang dari terdekat
+      if (currentTab === 'FINISHED') {
+        filtered.sort((a, b) => b.kickoff_ts - a.kickoff_ts);
+      } else if (currentTab === 'UPCOMING' || currentTab === 'LIVE') {
+        filtered.sort((a, b) => a.kickoff_ts - b.kickoff_ts);
+      } else {
+        // Tab Semua: Live paling atas, lalu Mendatang terdekat, lalu Selesai terbaru
+        filtered.sort((a, b) => b.kickoff_ts - a.kickoff_ts);
+      }
+
       const grid = document.getElementById('match-grid');
+      const loadMoreBox = document.getElementById('load-more-container');
+
       if (filtered.length === 0) {
-        grid.innerHTML = `<div class="col-span-2 p-8 text-center text-sm text-gray-500">Tidak ada pertandingan pada filter ini.</div>`;
+        loadMoreBox.classList.add('hidden');
+        const emptyMsg = currentTab === 'LIVE'
+          ? 'Tidak ada pemain Indonesia yang sedang bertanding saat ini.'
+          : 'Tidak ada pertandingan pada filter ini.';
+        grid.innerHTML = `<div class="col-span-2 p-10 text-center text-sm text-gray-500">${emptyMsg}</div>`;
         return;
       }
 
-      grid.innerHTML = filtered.map((m, idx) => {
+      const sliced = filtered.slice(0, visibleLimit);
+      if (filtered.length > visibleLimit) {
+        loadMoreBox.classList.remove('hidden');
+      } else {
+        loadMoreBox.classList.add('hidden');
+      }
+
+      grid.innerHTML = sliced.map((m, idx) => {
         const isLive = m.status === 'LIVE';
         const isFinished = m.status === 'FINISHED';
         const homeWin = isFinished && m.home_team.score > m.away_team.score;
         const awayWin = isFinished && m.away_team.score > m.home_team.score;
         const borderClass = `${idx % 2 === 0 ? 'md:border-r md:border-gray-200' : ''} border-b border-gray-200`;
 
-        // URL Google Search untuk Liga dan Pertandingan
         const leagueSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(m.league)}`;
         const matchQuery = `${m.home_team.name} vs ${m.away_team.name}`;
         const matchSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(matchQuery)}`;
@@ -204,29 +356,29 @@
               ` : `<span class="text-gray-400">Rincian ›</span>`}
             </div>
 
-            <!-- Baris Tengah: Tim & Skor -->
+            <!-- Baris Tengah: Tim, Peringkat Domestik & Skor -->
             <div class="flex items-center justify-between gap-3">
-              <div class="flex-1 space-y-2">
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2.5">
+              <div class="flex-1 space-y-2 min-w-0">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     ${renderTeamLogo(m.home_team)}
-                    <span class="text-sm ${homeWin ? 'font-semibold text-gray-900' : 'text-gray-700'}">
-                      ${m.home_team.name}
+                    <span class="text-sm truncate ${homeWin ? 'font-semibold text-gray-900' : 'text-gray-700'}">
+                      ${m.home_team.name}${renderRankBadge(m.home_team, m.is_domestic)}
                     </span>
                   </div>
-                  <span class="text-sm font-semibold ${homeWin ? 'text-gray-900' : 'text-gray-600'}">
+                  <span class="text-sm font-semibold shrink-0 ${homeWin ? 'text-gray-900' : 'text-gray-600'}">
                     ${m.home_team.score !== null ? m.home_team.score : ''}
                   </span>
                 </div>
 
-                <div class="flex items-center justify-between">
-                  <div class="flex items-center gap-2.5">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2.5 min-w-0">
                     ${renderTeamLogo(m.away_team)}
-                    <span class="text-sm ${awayWin ? 'font-semibold text-gray-900' : 'text-gray-700'}">
-                      ${m.away_team.name}
+                    <span class="text-sm truncate ${awayWin ? 'font-semibold text-gray-900' : 'text-gray-700'}">
+                      ${m.away_team.name}${renderRankBadge(m.away_team, m.is_domestic)}
                     </span>
                   </div>
-                  <span class="text-sm font-semibold ${awayWin ? 'text-gray-900' : 'text-gray-600'}">
+                  <span class="text-sm font-semibold shrink-0 ${awayWin ? 'text-gray-900' : 'text-gray-600'}">
                     ${m.away_team.score !== null ? m.away_team.score : ''}
                   </span>
                 </div>
@@ -235,7 +387,7 @@
               <div class="w-24 pl-3 border-l border-gray-200 text-right shrink-0">
                 ${isFinished
                   ? `<div class="text-xs font-semibold text-gray-800">Selesai</div>
-                     <div class="text-[11px] text-gray-500 mt-0.5">${m.kickoff_wib}</div>`
+                     <div class="text-[11px] text-gray-500 mt-0.5 leading-tight">${m.kickoff_wib}</div>`
                   : `<div class="text-xs font-medium ${isLive ? 'text-red-600' : 'text-gray-800'} leading-snug">
                        ${m.kickoff_wib}
                      </div>`
@@ -247,6 +399,13 @@
             <div class="mt-3 pt-2.5 border-t border-gray-100 flex items-center justify-between gap-2 flex-wrap">
               <div class="flex flex-wrap gap-1.5">
                 ${m.indo_players.map(p => {
+                  if (p.name === 'COMO') {
+                    return `
+                      <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] border font-medium bg-blue-50 text-blue-700 border-blue-200">
+                        🇮🇩 COMO
+                      </span>
+                    `;
+                  }
                   const isAbsent = p.status === 'Tidak Masuk Skuad';
                   const isPlaying = p.status === 'Starter' || p.status === 'Masuk Pengganti';
                   const badgeStyle = isAbsent
@@ -274,201 +433,133 @@
       }).join('');
     }
 
-    // --- LOGIKA MODAL RINCIAN PERTANDINGAN ---
     function openMatchModal(matchId) {
-      activeMatch = allMatches.find(m => String(m.id) === String(matchId));
-      if (!activeMatch) return;
+      activeModalMatch = allMatches.find(m => m.id === matchId);
+      if (!activeModalMatch) return;
+      activeModalSubTab = 'summary';
 
-      const m = activeMatch;
-      const d = m.details || { venue: '', events: [], stats: [], lineups: { home: [], away: [] } };
-      document.getElementById('modal-league').textContent = `${m.league} • ${m.kickoff_wib}`;
-
-      // Ringkasan pencetak gol di bawah skor besar (persis gaya Google)
-      const goals = (d.events || []).filter(e => e.kind === 'goal');
-      const homeGoals = goals.filter(g => g.side === 'home').map(g => `${g.player} ${g.minute}`).join(', ');
-      const awayGoals = goals.filter(g => g.side === 'away').map(g => `${g.player} ${g.minute}`).join(', ');
-
+      const m = activeModalMatch;
       document.getElementById('modal-header').innerHTML = `
-        <div class="flex items-center justify-between gap-2 text-center">
-          <div class="flex-1 flex flex-col items-center">
-            ${renderTeamLogo(m.home_team, "w-12 h-12 text-sm mb-2")}
-            <div class="font-semibold text-gray-900 text-sm sm:text-base">${m.home_team.name}</div>
+        <div class="flex items-center justify-between text-xs text-gray-500 mb-3">
+          <span>${m.league} • ${m.kickoff_wib}</span>
+          <button onclick="closeMatchModal()" class="w-7 h-7 rounded-full hover:bg-gray-200 flex items-center justify-center text-gray-600 font-bold">✕</button>
+        </div>
+        <div class="flex items-center justify-between gap-4 px-2">
+          <div class="flex flex-col items-center text-center flex-1">
+            ${renderTeamLogo(m.home_team)}
+            <span class="text-xs font-semibold text-gray-900 mt-1.5">
+              ${m.home_team.name}${renderRankBadge(m.home_team, m.is_domestic)}
+            </span>
           </div>
-
-          <div class="px-4">
-            ${m.status === 'UPCOMING'
-              ? `<div class="text-lg font-bold text-gray-800">VS</div>
-                 <div class="text-xs text-gray-500 mt-1">Belum Mulai</div>`
-              : `<div class="text-3xl font-bold text-gray-900 tracking-tight">
-                   ${m.home_team.score} <span class="text-gray-300 mx-1">-</span> ${m.away_team.score}
-                 </div>
-                 <div class="text-xs font-medium mt-1 ${m.status === 'LIVE' ? 'text-red-600' : 'text-gray-500'}">
-                   ${m.status === 'LIVE' ? 'LIVE ' + m.minute : 'Waktu Penuh (FT)'}
-                 </div>`
-            }
+          <div class="text-center">
+            <div class="text-2xl font-bold text-gray-900 tracking-wider">
+              ${m.home_team.score !== null ? `${m.home_team.score} - ${m.away_team.score}` : 'VS'}
+            </div>
+            <div class="text-[11px] font-medium mt-0.5 ${m.status === 'LIVE' ? 'text-red-600' : 'text-gray-500'}">
+              ${m.status === 'LIVE' ? `LIVE ${m.minute}` : (m.status === 'FINISHED' ? 'Selesai' : 'Belum Dimulai')}
+            </div>
           </div>
-
-          <div class="flex-1 flex flex-col items-center">
-            ${renderTeamLogo(m.away_team, "w-12 h-12 text-sm mb-2")}
-            <div class="font-semibold text-gray-900 text-sm sm:text-base">${m.away_team.name}</div>
+          <div class="flex flex-col items-center text-center flex-1">
+            ${renderTeamLogo(m.away_team)}
+            <span class="text-xs font-semibold text-gray-900 mt-1.5">
+              ${m.away_team.name}${renderRankBadge(m.away_team, m.is_domestic)}
+            </span>
           </div>
         </div>
-
-        ${goals.length > 0 ? `
-          <div class="mt-4 pt-3 border-t border-gray-100 grid grid-cols-2 gap-4 text-[11px] text-gray-600">
-            <div class="text-right pr-2">${homeGoals ? '⚽ ' + homeGoals : ''}</div>
-            <div class="text-left pl-2">${awayGoals ? '⚽ ' + awayGoals : ''}</div>
-          </div>
-        ` : ''}
       `;
 
-      setModalTab('summary');
-      document.getElementById('detail-modal').classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
+      setModalSubTab('summary');
+      document.getElementById('match-modal').classList.remove('hidden');
     }
 
-    function setModalTab(tab) {
-      activeModalTab = tab;
-      document.querySelectorAll('.mtab-btn').forEach(btn => {
-        btn.classList.remove('border-blue-600', 'text-blue-600');
-        btn.classList.add('border-transparent');
+    function closeMatchModal() {
+      document.getElementById('match-modal').classList.add('hidden');
+    }
+
+    function setModalSubTab(sub) {
+      activeModalSubTab = sub;
+      ['summary', 'stats', 'lineups'].forEach(s => {
+        const el = document.getElementById(`msub-${s}`);
+        if (s === sub) {
+          el.classList.add('border-blue-600', 'text-blue-600');
+          el.classList.remove('border-transparent', 'text-gray-500');
+        } else {
+          el.classList.remove('border-blue-600', 'text-blue-600');
+          el.classList.add('border-transparent', 'text-gray-500');
+        }
       });
-      const el = document.getElementById(`mtab-${tab}`);
-      el.classList.add('border-blue-600', 'text-blue-600');
-      el.classList.remove('border-transparent');
-      renderModalBody();
-    }
 
-    function renderModalBody() {
-      const m = activeMatch;
-      const d = m.details || { venue: '', events: [], stats: [], lineups: { home: [], away: [] } };
       const body = document.getElementById('modal-body');
+      const d = activeModalMatch.details || {};
 
-      if (activeModalTab === 'summary') {
-        const iconMap = { goal: '⚽', yellow_card: '🟨', red_card: '🟥', sub: '🔄' };
+      if (sub === 'summary') {
+        const events = d.events || [];
         body.innerHTML = `
-          <!-- Sorotan Pemain Indonesia -->
-          <div class="mb-5">
-            <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Pemain Indonesia</h4>
-            <div class="space-y-2">
-              ${m.indo_players.map(p => `
-                <div class="p-3 rounded-xl bg-red-50/70 border border-red-100 flex items-center justify-between">
-                  <div>
-                    <div class="font-semibold text-gray-900">🇮🇩 ${p.name}</div>
-                    <div class="text-xs text-gray-600">${p.club}</div>
-                  </div>
-                  <span class="px-2.5 py-1 rounded-full text-xs font-semibold bg-white text-red-700 border border-red-200">
-                    ${p.status}
-                  </span>
-                </div>
-              `).join('')}
-            </div>
-          </div>
-
-          <!-- Timeline Kejadian Penting -->
-          <h4 class="text-xs font-semibold uppercase tracking-wider text-gray-400 mb-2">Linimasa Pertandingan</h4>
-          ${d.events && d.events.length > 0 ? `
-            <div class="divide-y divide-gray-100 border border-gray-200 rounded-xl overflow-hidden mb-4">
-              ${d.events.map(ev => `
-                <div class="px-3.5 py-2.5 flex items-center justify-between text-xs bg-white">
-                  <div class="flex items-center gap-2.5">
-                    <span class="font-bold text-gray-500 w-9">${ev.minute}</span>
-                    <span>${iconMap[ev.kind] || '•'}</span>
-                    <span class="font-medium text-gray-800">${ev.player || ev.label}</span>
-                  </div>
-                  <span class="text-[11px] text-gray-400">
-                    ${ev.side === 'home' ? m.home_team.short : (ev.side === 'away' ? m.away_team.short : '')}
-                  </span>
-                </div>
-              `).join('')}
-            </div>
-          ` : `<p class="text-xs text-gray-500 italic mb-4">Belum ada linimasa kejadian pertandingan.</p>`}
-
-          ${d.venue ? `<div class="text-xs text-gray-500">🏟️ Stadion: <span class="text-gray-700 font-medium">${d.venue}</span></div>` : ''}
+          ${d.venue ? `<div class="text-xs text-gray-500 mb-3 pb-2 border-b border-gray-100">📍 ${d.venue}</div>` : ''}
+          ${events.length === 0
+            ? `<div class="text-center text-gray-400 py-8 text-xs">Belum ada catatan kejadian pertandingan.</div>`
+            : `<div class="space-y-2.5">
+                ${events.map(ev => {
+                  const icon = ev.kind === 'goal' ? '⚽' : ev.kind === 'yellow' ? '🟨' : ev.kind === 'red' ? '🟥' : '🔄';
+                  const align = ev.side === 'away' ? 'justify-end text-right' : 'justify-start text-left';
+                  return `
+                    <div class="flex items-center ${align} gap-2 text-xs">
+                      <span class="px-2.5 py-1.5 rounded-lg bg-gray-50 border border-gray-100">
+                        <span class="font-semibold text-gray-700">${ev.clock}</span> ${icon} ${ev.text || ev.player}
+                      </span>
+                    </div>
+                  `;
+                }).join('')}
+              </div>`
+          }
         `;
-      } else if (activeModalTab === 'stats') {
-        if (!d.stats || d.stats.length === 0) {
-          body.innerHTML = `<p class="text-center text-gray-500 py-8 text-xs">Statistik pertandingan belum tersedia.</p>`;
-          return;
-        }
-        body.innerHTML = `
-          <div class="flex justify-between text-xs font-semibold text-gray-700 mb-4">
-            <span>${m.home_team.name}</span>
-            <span>Statistik Tim</span>
-            <span>${m.away_team.name}</span>
-          </div>
-          <div class="space-y-4">
-            ${d.stats.map(st => {
-              const hVal = parseFloat(st.home) || 0;
-              const aVal = parseFloat(st.away) || 0;
-              const total = hVal + aVal || 1;
-              const hPct = Math.round((hVal / total) * 100);
-              const aPct = 100 - hPct;
-              return `
+      } else if (sub === 'stats') {
+        const stats = d.stats || [];
+        body.innerHTML = stats.length === 0
+          ? `<div class="text-center text-gray-400 py-8 text-xs">Statistik pertandingan belum tersedia.</div>`
+          : `<div class="space-y-3">
+              ${stats.map(st => `
                 <div>
-                  <div class="flex justify-between text-xs font-medium mb-1">
-                    <span class="text-gray-900 font-semibold">${st.home}</span>
+                  <div class="flex justify-between text-xs font-medium text-gray-700 mb-1">
+                    <span>${st.home}</span>
                     <span class="text-gray-500">${st.label}</span>
-                    <span class="text-gray-900 font-semibold">${st.away}</span>
+                    <span>${st.away}</span>
                   </div>
-                  <div class="w-full h-2 bg-gray-100 rounded-full overflow-hidden flex gap-0.5">
-                    <div class="bg-blue-600 h-full" style="width: ${hPct}%"></div>
-                    <div class="bg-gray-400 h-full" style="width: ${aPct}%"></div>
+                  <div class="h-1.5 bg-gray-100 rounded-full overflow-hidden flex">
+                    <div class="bg-blue-600 h-full" style="width: 50%"></div>
+                    <div class="bg-gray-300 h-full" style="width: 50%"></div>
                   </div>
                 </div>
-              `;
-            }).join('')}
-          </div>
-        `;
-      } else if (activeModalTab === 'lineups') {
-        const homeList = d.lineups?.home || [];
-        const awayList = d.lineups?.away || [];
-        if (homeList.length === 0 && awayList.length === 0) {
-          body.innerHTML = `<p class="text-center text-gray-500 py-8 text-xs">Susunan pemain belum dirilis (biasanya tersedia 1 jam sebelum kick-off).</p>`;
+              `).join('')}
+            </div>`;
+      } else if (sub === 'lineups') {
+        const homeL = (d.lineups && d.lineups.home) || [];
+        const awayL = (d.lineups && d.lineups.away) || [];
+        if (homeL.length === 0 && awayL.length === 0) {
+          body.innerHTML = `<div class="text-center text-gray-400 py-8 text-xs">Susunan pemain belum dirilis.</div>`;
           return;
         }
-
-        const renderRosterCol = (title, list) => {
-          const starters = list.filter(p => p.starter);
-          const subs = list.filter(p => !p.starter);
-          const itemHtml = p => `
-            <div class="py-1.5 px-2 rounded-lg flex items-center justify-between text-xs ${p.is_indo ? 'bg-red-50 border border-red-200 font-semibold text-red-800' : 'text-gray-700'}">
-              <span><span class="text-gray-400 mr-1.5">${p.jersey || '-'}</span>${p.name} ${p.is_indo ? '🇮🇩' : ''}</span>
-              <span class="text-[10px] text-gray-400">${p.subbed_in ? '🔄 Masuk' : p.pos}</span>
-            </div>
-          `;
-          return `
-            <div>
-              <div class="font-semibold text-gray-900 text-xs mb-2 pb-1 border-b border-gray-200">${title}</div>
-              <div class="text-[10px] uppercase text-gray-400 font-semibold mb-1">Starting XI</div>
-              <div class="space-y-1 mb-3">${starters.map(itemHtml).join('')}</div>
-              <div class="text-[10px] uppercase text-gray-400 font-semibold mb-1">Cadangan</div>
-              <div class="space-y-1">${subs.map(itemHtml).join('')}</div>
-            </div>
-          `;
-        };
+        const renderList = (list) => list.map(p => `
+          <div class="flex items-center justify-between py-1.5 px-2 rounded ${p.is_indo ? 'bg-emerald-50 border border-emerald-200 font-semibold text-emerald-900' : 'text-gray-700'} text-xs">
+            <span>${p.is_indo ? '🇮🇩 ' : ''}${p.jersey ? `#${p.jersey} ` : ''}${p.name}</span>
+            <span class="text-[10px] text-gray-400">${p.starter ? 'XI' : (p.subbed_in ? 'Sub ↑' : 'Bench')}</span>
+          </div>
+        `).join('');
 
         body.innerHTML = `
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-            ${renderRosterCol(m.home_team.name, homeList)}
-            ${renderRosterCol(m.away_team.name, awayList)}
+          <div class="grid grid-cols-2 gap-3">
+            <div>
+              <div class="text-xs font-bold text-gray-800 mb-2 pb-1 border-b">${activeModalMatch.home_team.short}</div>
+              <div class="space-y-1">${renderList(homeL)}</div>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-gray-800 mb-2 pb-1 border-b">${activeModalMatch.away_team.short}</div>
+              <div class="space-y-1">${renderList(awayL)}</div>
+            </div>
           </div>
         `;
       }
     }
-
-    function closeModal() {
-      document.getElementById('detail-modal').classList.add('hidden');
-      document.body.style.overflow = '';
-    }
-
-    function closeModalOnBackdrop(e) {
-      if (e.target.id === 'detail-modal') closeModal();
-    }
-
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') closeModal();
-    });
 
     init();
   </script>

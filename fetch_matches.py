@@ -10,8 +10,8 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
 }
 
-# Daftar liga Eropa sesuai klub pada daftar terbaru
-LEAGUES = {
+# Liga domestik utama tempat klub bernaung
+DOMESTIC_LEAGUES = {
     "ned.1": "Eredivisie",
     "ned.2": "Eerste Divisie",
     "esp.1": "LaLiga",
@@ -21,8 +21,9 @@ LEAGUES = {
     "eng.2": "Championship",
 }
 
-# Mapping kata kunci nama klub -> daftar pemain Indonesia
+# Mapping kata kunci nama klub -> daftar pemain Indonesia / klub pantauan
 TRACKED_CLUBS = {
+    "como": ["COMO"],
     "ajax": ["Maarten Paes"],
     "sittard": ["Justin Hubner", "Ole Romeny"],
     "willem ii": ["Nathan Tjoe-A-On"],
@@ -37,128 +38,232 @@ TRACKED_CLUBS = {
 }
 
 WIB = timezone(timedelta(hours=7))
+OUTPUT_PATH = os.path.join("data", "matches.json")
+
+HARI_ID = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"]
+BULAN_ID = ["", "Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
+
 
 def normalize_text(text: str) -> str:
-    nfkd = unicodedata.normalize("NFKD", text)
+    nfkd = unicodedata.normalize("NFKD", text or "")
     no_accent = "".join(c for c in nfkd if not unicodedata.combining(c))
     return no_accent.lower().replace(".", "").strip()
 
-def format_wib(iso_timestamp: str) -> tuple[str, int]:
-    dt_utc = datetime.fromisoformat(iso_timestamp.replace("Z", "+00:00"))
-    dt_wib = dt_utc.astimezone(WIB)
-    hari = ["Sen", "Sel", "Rab", "Kam", "Jum", "Sab", "Min"][dt_wib.weekday()]
-    bulan = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Ags", "Sep", "Okt", "Nov", "Des"][dt_wib.month - 1]
-    return f"{hari}, {dt_wib.day} {bulan} • {dt_wib.strftime('%H:%M')} WIB", int(dt_utc.timestamp())
 
 def find_indo_players(team_name: str) -> list[str]:
     clean_name = normalize_text(team_name)
+    # Abaikan tim cadangan/U-21 (misal: Jong Ajax)
+    if clean_name.startswith("jong "):
+        return []
     for keyword, players in TRACKED_CLUBS.items():
         if re.search(rf"\b{re.escape(keyword)}\b", clean_name):
             return players
     return []
 
-def safe_color(hex_val: str | None, fallback: str = "#1e293b") -> str:
-    if not hex_val or hex_val.lower() in {"ffffff", "fff", "f8f9fa"}:
-        return fallback
-    return f"#{hex_val.lstrip('#')}"
 
-def fetch_league_day(task: tuple[str, str, str]) -> list[tuple[str, str, dict]]:
-    league_code, league_label, date_str = task
-    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{league_code}/scoreboard"
+def format_wib(iso_str: str) -> tuple[str, int]:
+    dt_utc = datetime.fromisoformat(iso_str.replace("Z", "+00:00"))
+    dt_wib = dt_utc.astimezone(WIB)
+    hari = HARI_ID[dt_wib.weekday()]
+    bulan = BULAN_ID[dt_wib.month]
+    label = f"{hari}, {dt_wib.day} {bulan} {dt_wib.year} • {dt_wib.strftime('%H:%M')} WIB"
+    return label, int(dt_wib.timestamp())
+
+
+def load_existing_cache() -> dict:
+    if not os.path.exists(OUTPUT_PATH):
+        return {}
     try:
-        resp = requests.get(url, headers=HEADERS, params={"dates": date_str}, timeout=12)
-        if resp.status_code != 200:
-            return []
-        events = resp.json().get("events", [])
-        return [(league_code, league_label, ev) for ev in events]
+        with open(OUTPUT_PATH, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return {str(m["id"]): m for m in data.get("matches", [])}
     except Exception:
-        return []
+        return {}
 
-def fetch_match_details(league_code: str, event_id: str, home_id: str, away_id: str, indo_players: list[dict]) -> dict:
-    """Mengambil timeline gol/kartu, statistik tim, dan susunan pemain dari ESPN summary API."""
-    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{league_code}/summary"
+
+def fetch_standings_and_teams() -> tuple[dict, dict]:
+    """Mengambil klasemen terkini & daftar ID tim yang dipantau dari liga domestik."""
+    ranks = {}          # team_id -> int rank
+    tracked_teams = {}  # team_id -> {"league": league_code, "name": team_name}
+
+    def fetch_league_info(league_code: str):
+        local_ranks = {}
+        local_teams = {}
+
+        # 1. Ambil daftar tim untuk menemukan ESPN team_id klub yang dipantau
+        teams_url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{league_code}/teams"
+        try:
+            res = requests.get(teams_url, headers=HEADERS, timeout=15)
+            if res.status_code == 200:
+                t_data = res.json()
+                teams_list = (
+                    t_data.get("sports", [{}])[0]
+                    .get("leagues", [{}])[0]
+                    .get("teams", [])
+                )
+                for item in teams_list:
+                    t = item.get("team", {})
+                    tid = str(t.get("id", ""))
+                    tname = t.get("displayName", "")
+                    if tid and find_indo_players(tname):
+                        local_teams[tid] = {"league": league_code, "name": tname}
+        except Exception as e:
+            print(f"[WARN] Gagal ambil daftar tim {league_code}: {e}")
+
+        # 2. Ambil klasemen terkini
+        standings_url = f"https://site.api.espn.com/apis/v2/sports/soccer/{league_code}/standings"
+        try:
+            res = requests.get(standings_url, headers=HEADERS, timeout=15)
+            if res.status_code == 200:
+                s_data = res.json()
+                for child in s_data.get("children", []):
+                    entries = child.get("standings", {}).get("entries", [])
+                    for entry in entries:
+                        tid = str(entry.get("team", {}).get("id", ""))
+                        for st in entry.get("stats", []):
+                            if st.get("name") == "rank" and st.get("value") is not None:
+                                local_ranks[tid] = int(st["value"])
+                                break
+        except Exception as e:
+            print(f"[WARN] Gagal ambil klasemen {league_code}: {e}")
+
+        return local_ranks, local_teams
+
+    with ThreadPoolExecutor(max_workers=7) as ex:
+        results = list(ex.map(fetch_league_info, DOMESTIC_LEAGUES.keys()))
+
+    for r_map, t_map in results:
+        ranks.update(r_map)
+        tracked_teams.update(t_map)
+
+    return ranks, tracked_teams
+
+
+def fetch_team_full_schedule(team_id: str) -> list[dict]:
+    """Mengambil seluruh pertandingan semusim di semua kompetisi (Liga, UCL, UEL, Piala Domestik)."""
+    events_by_id = {}
+    urls = [
+        f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{team_id}/schedule",
+        f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{team_id}/schedule?fixture=true",
+    ]
+    for url in urls:
+        try:
+            res = requests.get(url, headers=HEADERS, timeout=15)
+            if res.status_code == 200:
+                data = res.json()
+                for ev in data.get("events", []):
+                    eid = str(ev.get("id", ""))
+                    if eid:
+                        events_by_id[eid] = ev
+        except Exception as e:
+            print(f"[WARN] Gagal ambil jadwal tim {team_id}: {e}")
+    return list(events_by_id.values())
+
+
+def extract_score(comp_entry: dict) -> int | None:
+    score_val = comp_entry.get("score")
+    if score_val is None:
+        return None
+    if isinstance(score_val, dict):
+        val = score_val.get("value")
+        return int(val) if val is not None else None
+    try:
+        return int(float(str(score_val)))
+    except ValueError:
+        return None
+
+
+def fetch_match_details(event_id: str, home_id: str, away_id: str, indo_players: list[dict]) -> dict:
+    """Mengambil rincian pertandingan (events, stats, lineups) & status akurat pemain."""
+    url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/summary?event={event_id}"
     details_out = {
+        "fetched": True,
         "venue": "",
         "events": [],
         "stats": [],
-        "lineups": {"home": [], "away": []}
+        "lineups": {"home": [], "away": []},
     }
+
     try:
-        resp = requests.get(url, headers=HEADERS, params={"event": event_id}, timeout=12)
-        if resp.status_code != 200:
+        res = requests.get(url, headers=HEADERS, timeout=15)
+        if res.status_code != 200:
+            details_out["fetched"] = False
             return details_out
-        data = resp.json()
+        data = res.json()
     except Exception:
+        details_out["fetched"] = False
         return details_out
 
-    # 1. Stadion / Venue
-    venue_info = data.get("gameInfo", {}).get("venue", {})
-    if venue_info.get("fullName"):
-        city = venue_info.get("address", {}).get("city", "")
-        details_out["venue"] = f"{venue_info['fullName']}{', ' + city if city else ''}"
+    # 1. Stadion
+    game_info = data.get("gameInfo", {})
+    venue = game_info.get("venue", {})
+    if venue:
+        city = venue.get("address", {}).get("city", "")
+        vname = venue.get("fullName", "")
+        details_out["venue"] = f"{vname}, {city}".strip(", ")
 
-    # 2. Key Events (Gol, Kartu Merah, Kartu Kuning, Pergantian)
-    key_events = data.get("keyEvents", []) or data.get("header", {}).get("competitions", [{}])[0].get("details", [])
-    for kev in key_events:
-        ev_type = kev.get("type", {}).get("text", "")
-        clock = kev.get("clock", {}).get("displayValue", "")
-        team_id = str(kev.get("team", {}).get("id", ""))
+    # 2. Timeline Kejadian (Gol, Kartu, Pergantian)
+    for ev in data.get("keyEvents", []):
+        ev_type = ev.get("type", {}).get("type", "")
+        text = ev.get("text", "")
+        clock = ev.get("clock", {}).get("displayValue", "")
+        team_id = str(ev.get("team", {}).get("id", ""))
         side = "home" if team_id == home_id else ("away" if team_id == away_id else "")
-        athletes = [a.get("displayName", "") for a in kev.get("athletesInvolved", []) if a.get("displayName")]
-        player_str = athletes[0] if athletes else ""
+        participants = ev.get("participants", [])
+        player_name = participants[0].get("athlete", {}).get("displayName", "") if participants else ""
 
-        lower_type = ev_type.lower()
-        if "goal" in lower_type or "penalty - scored" in lower_type:
+        kind = "other"
+        if "goal" in ev_type or "penalty---scored" in ev_type:
             kind = "goal"
-        elif "red card" in lower_type:
-            kind = "red_card"
-        elif "yellow card" in lower_type:
-            kind = "yellow_card"
-        elif "substitution" in lower_type:
+        elif "yellow-card" in ev_type:
+            kind = "yellow"
+        elif "red-card" in ev_type:
+            kind = "red"
+        elif "substitution" in ev_type:
             kind = "sub"
-            if len(athletes) >= 2:
-                player_str = f"{athletes[0]} ⇄ {athletes[1]}"
-        else:
-            continue
 
-        details_out["events"].append({
-            "kind": kind,
-            "minute": clock,
-            "player": player_str,
-            "side": side,
-            "label": ev_type
-        })
+        if kind != "other":
+            details_out["events"].append({
+                "clock": clock,
+                "kind": kind,
+                "side": side,
+                "player": player_name,
+                "text": text,
+            })
 
-    # 3. Statistik Tim (Penguasaan Bola, Tembakan, On Target, dll.)
-    box_teams = data.get("boxscore", {}).get("teams", [])
-    if len(box_teams) == 2:
-        home_stats = {s["name"]: s["displayValue"] for s in box_teams[0].get("statistics", [])}
-        away_stats = {s["name"]: s["displayValue"] for s in box_teams[1].get("statistics", [])}
-        if str(box_teams[0].get("team", {}).get("id")) != home_id:
-            home_stats, away_stats = away_stats, home_stats
+    # 3. Statistik Pertandingan
+    boxscore = data.get("boxscore", {})
+    teams_stats = boxscore.get("teams", [])
+    if len(teams_stats) == 2:
+        t0_id = str(teams_stats[0].get("team", {}).get("id", ""))
+        home_s = teams_stats[0].get("statistics", []) if t0_id == home_id else teams_stats[1].get("statistics", [])
+        away_s = teams_stats[1].get("statistics", []) if t0_id == home_id else teams_stats[0].get("statistics", [])
 
-        stat_map = [
-            ("possessionPct", "Penguasaan Bola", True),
-            ("totalShots", "Total Tembakan", False),
-            ("shotsOnTarget", "Tembakan ke Gawang", False),
-            ("wonCorners", "Tendangan Sudut", False),
-            ("foulsCommitted", "Pelanggaran", False),
-            ("yellowCards", "Kartu Kuning", False),
-        ]
-        for key, label, is_pct in stat_map:
-            if key in home_stats and key in away_stats:
+        away_map = {s.get("name"): s.get("displayValue", "0") for s in away_s}
+        stat_labels = {
+            "possessionPct": "Penguasaan Bola (%)",
+            "totalShots": "Total Tembakan",
+            "shotsOnTarget": "Tembakan Tepat Sasaran",
+            "foulsCommitted": "Pelanggaran",
+            "yellowCards": "Kartu Kuning",
+            "redCards": "Kartu Merah",
+            "wonCorners": "Tendangan Sudut",
+            "offsides": "Offside",
+        }
+        for s in home_s:
+            sname = s.get("name")
+            if sname in stat_labels:
                 details_out["stats"].append({
-                    "label": label,
-                    "home": home_stats[key] + ("%" if is_pct and "%" not in home_stats[key] else ""),
-                    "away": away_stats[key] + ("%" if is_pct and "%" not in away_stats[key] else ""),
+                    "label": stat_labels[sname],
+                    "home": s.get("displayValue", "0"),
+                    "away": away_map.get(sname, "0"),
                 })
 
-    # 4. Susunan Pemain (Lineups) & Deteksi Akurat Status Pemain Indonesia
+    # 4. Susunan Pemain & Status Pemain Indonesia
     rosters = data.get("rosters", [])
     team_roster_released = {"home": False, "away": False}
     found_indo_names = set()
 
-    # Kumpulkan nama pemain yang masuk sebagai pengganti dari timeline (cadangan jika field subbedIn kosong)
     subbed_in_names = " ".join(
         normalize_text(ev["player"]) for ev in details_out["events"] if ev["kind"] == "sub"
     )
@@ -182,9 +287,10 @@ def fetch_match_details(league_code: str, event_id: str, home_id: str, away_id: 
 
             is_indo = False
             for p_obj in indo_players:
+                if p_obj["name"] == "COMO":
+                    continue
                 if p_obj.get("side") != side:
                     continue
-                # Cocokkan nama belakang (misal: "idzes", "tjoe-a-on", "paes")
                 last_name = normalize_text(p_obj["name"]).split()[-1]
                 if last_name in norm_player:
                     is_indo = True
@@ -202,111 +308,191 @@ def fetch_match_details(league_code: str, event_id: str, home_id: str, away_id: 
                 "pos": pos,
                 "starter": starter,
                 "subbed_in": subbed_in,
-                "is_indo": is_indo
+                "is_indo": is_indo,
             })
 
-    # Jika roster resmi klub sudah keluar tapi pemain tidak terdaftar -> Tidak Masuk Skuad
     for p_obj in indo_players:
+        if p_obj["name"] == "COMO":
+            p_obj["status"] = "Klub"
+            continue
         side = p_obj.get("side", "")
         if team_roster_released.get(side) and p_obj["name"] not in found_indo_names:
             p_obj["status"] = "Tidak Masuk Skuad"
 
     return details_out
 
+
 def fetch_all():
-    now_wib = datetime.now(WIB)
-    dates = [(now_wib + timedelta(days=offset)).strftime("%Y%m%d") for offset in range(-3, 8)]
-    tasks = [(code, label, d) for code, label in LEAGUES.items() for d in dates]
+    now_utc = datetime.now(timezone.utc)
+    existing_cache = load_existing_cache()
 
-    seen_matches = {}
+    print("1. Mengambil klasemen liga domestik & ID klub...")
+    ranks_map, tracked_teams = fetch_standings_and_teams()
+    print(f"   Ditemukan {len(tracked_teams)} klub pantauan & {len(ranks_map)} data peringkat.")
 
-    with ThreadPoolExecutor(max_workers=10) as executor:
-        for results in executor.map(fetch_league_day, tasks):
-            for league_code, league_label, ev in results:
-                ev_id = str(ev["id"])
-                if ev_id in seen_matches:
-                    continue
+    print("2. Mengambil jadwal semusim penuh seluruh kompetisi...")
+    raw_events = {}
+    with ThreadPoolExecutor(max_workers=11) as ex:
+        futures = [
+            ex.submit(fetch_team_full_schedule, tid)
+            for tid in tracked_teams.keys()
+        ]
+        for fut in futures:
+            for ev in fut.result():
+                eid = str(ev.get("id", ""))
+                if eid:
+                    raw_events[eid] = ev
 
-                comp = ev["competitions"][0]
-                competitors = comp["competitors"]
-                home = next(c for c in competitors if c["homeAway"] == "home")
-                away = next(c for c in competitors if c["homeAway"] == "away")
+    print(f"   Total {len(raw_events)} pertandingan ditemukan sepanjang musim.")
 
-                home_full = home["team"]["displayName"]
-                away_full = away["team"]["displayName"]
-                home_name = home["team"].get("shortDisplayName") or home_full
-                away_name = away["team"].get("shortDisplayName") or away_full
+    domestic_names_norm = {normalize_text(v) for v in DOMESTIC_LEAGUES.values()}
+    matches = []
+    detail_tasks = []
 
-                home_players = find_indo_players(home_full)
-                away_players = find_indo_players(away_full)
+    for eid, ev in raw_events.items():
+        comps = ev.get("competitions", [])
+        if not comps:
+            continue
+        comp = comps[0]
+        competitors = comp.get("competitors", [])
+        if len(competitors) < 2:
+            continue
 
-                if not home_players and not away_players:
-                    continue
+        home_c = next((c for c in competitors if c.get("homeAway") == "home"), competitors[0])
+        away_c = next((c for c in competitors if c.get("homeAway") == "away"), competitors[1])
 
-                indo_players = []
-                for p in home_players:
-                    indo_players.append({"name": p, "club": home_name, "side": "home", "status": "Belum Rilis"})
-                for p in away_players:
-                    indo_players.append({"name": p, "club": away_name, "side": "away", "status": "Belum Rilis"})
+        home_team = home_c.get("team", {})
+        away_team = away_c.get("team", {})
+        home_id = str(home_team.get("id", ""))
+        away_id = str(away_team.get("id", ""))
+        home_name = home_team.get("displayName", "")
+        away_name = away_team.get("displayName", "")
 
-                state = ev["status"]["type"]["state"]
-                if state == "in":
-                    status = "LIVE"
-                    minute = ev["status"].get("displayClock", "")
-                elif state == "post":
-                    status = "FINISHED"
-                    minute = "FT"
-                else:
-                    status = "UPCOMING"
-                    minute = ""
+        home_players = find_indo_players(home_name)
+        away_players = find_indo_players(away_name)
+        if not home_players and not away_players:
+            continue
 
-                kickoff_wib, ts = format_wib(ev["date"])
-                home_id = str(home["team"]["id"])
-                away_id = str(away["team"]["id"])
+        # Deteksi kompetisi & apakah termasuk liga domestik
+        league_obj = ev.get("league", {}) or comp.get("league", {})
+        season_obj = ev.get("season", {})
+        league_slug = league_obj.get("slug") or season_obj.get("slug") or ""
+        league_name = (
+            DOMESTIC_LEAGUES.get(league_slug)
+            or league_obj.get("name")
+            or league_obj.get("abbreviation")
+            or season_obj.get("displayName")
+            or "Kompetisi Eropa"
+        )
+        is_domestic = (
+            league_slug in DOMESTIC_LEAGUES
+            or normalize_text(league_name) in domestic_names_norm
+        )
 
-                # Ambil rincian pertandingan (gol, statistik, lineup)
-                details = fetch_match_details(league_code, ev_id, home_id, away_id, indo_players)
+        # Status pertandingan
+        status_obj = comp.get("status", {}).get("type", {})
+        state = status_obj.get("state", "pre")
+        if state == "in":
+            status = "LIVE"
+        elif state == "post":
+            status = "FINISHED"
+        else:
+            status = "UPCOMING"
 
-                seen_matches[ev_id] = {
-                    "id": ev_id,
-                    "league": league_label,
-                    "status": status,
-                    "minute": minute,
-                    "kickoff_wib": kickoff_wib,
-                    "timestamp": ts,
-                    "home_team": {
-                        "name": home_name,
-                        "short": home["team"].get("abbreviation", home_name[:3].upper()),
-                        "logo": home["team"].get("logo", ""),
-                        "color": safe_color(home["team"].get("color"), "#1e293b"),
-                        "score": int(home["score"]) if status != "UPCOMING" else None
-                    },
-                    "away_team": {
-                        "name": away_name,
-                        "short": away["team"].get("abbreviation", away_name[:3].upper()),
-                        "logo": away["team"].get("logo", ""),
-                        "color": safe_color(away["team"].get("color"), "#334155"),
-                        "score": int(away["score"]) if status != "UPCOMING" else None
-                    },
-                    "indo_players": indo_players,
-                    "details": details
-                }
+        minute = comp.get("status", {}).get("displayClock", "") if status == "LIVE" else ""
+        date_iso = ev.get("date", "")
+        kickoff_wib, kickoff_ts = format_wib(date_iso)
 
-    priority = {"LIVE": 0, "UPCOMING": 1, "FINISHED": 2}
-    all_matches = sorted(
-        seen_matches.values(),
-        key=lambda x: (priority[x["status"]], x["timestamp"] if x["status"] != "FINISHED" else -x["timestamp"])
-    )
+        indo_players = []
+        for p in home_players:
+            init_status = "Klub" if p == "COMO" else "Belum Rilis"
+            indo_players.append({"name": p, "club": home_name, "side": "home", "status": init_status})
+        for p in away_players:
+            init_status = "Klub" if p == "COMO" else "Belum Rilis"
+            indo_players.append({"name": p, "club": away_name, "side": "away", "status": init_status})
+
+        match_obj = {
+            "id": eid,
+            "league": league_name,
+            "is_domestic": is_domestic,
+            "status": status,
+            "minute": minute,
+            "kickoff_wib": kickoff_wib,
+            "kickoff_ts": kickoff_ts,
+            "home_team": {
+                "id": home_id,
+                "name": home_name,
+                "short": home_team.get("abbreviation", home_name[:3].upper()),
+                "logo": (home_team.get("logos") or [{}])[0].get("href", ""),
+                "score": extract_score(home_c) if status != "UPCOMING" else None,
+                "rank": ranks_map.get(home_id) if is_domestic else None,
+            },
+            "away_team": {
+                "id": away_id,
+                "name": away_name,
+                "short": away_team.get("abbreviation", away_name[:3].upper()),
+                "logo": (away_team.get("logos") or [{}])[0].get("href", ""),
+                "score": extract_score(away_c) if status != "UPCOMING" else None,
+                "rank": ranks_map.get(away_id) if is_domestic else None,
+            },
+            "indo_players": indo_players,
+            "details": {
+                "fetched": False,
+                "venue": "",
+                "events": [],
+                "stats": [],
+                "lineups": {"home": [], "away": []},
+            },
+        }
+
+        # Incremental cache: gunakan cache jika laga sudah FINISHED dan rinciannya sudah pernah ditarik
+        cached = existing_cache.get(eid)
+        dt_match = datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
+        hours_diff = (dt_match - now_utc).total_seconds() / 3600.0
+
+        if (
+            status == "FINISHED"
+            and cached
+            and cached.get("status") == "FINISHED"
+            and cached.get("details", {}).get("fetched")
+            and hours_diff < -72
+        ):
+            match_obj["indo_players"] = cached.get("indo_players", indo_players)
+            match_obj["details"] = cached["details"]
+        elif status in ("LIVE", "FINISHED") or (-2 <= hours_diff <= 2):
+            detail_tasks.append(match_obj)
+
+        matches.append(match_obj)
+
+    print(f"3. Menarik rincian lineup & statistik untuk {len(detail_tasks)} pertandingan...")
+    if detail_tasks:
+        with ThreadPoolExecutor(max_workers=10) as ex:
+            futures = [
+                ex.submit(
+                    fetch_match_details,
+                    m["id"],
+                    m["home_team"]["id"],
+                    m["away_team"]["id"],
+                    m["indo_players"],
+                )
+                for m in detail_tasks
+            ]
+            for m, fut in zip(detail_tasks, futures):
+                m["details"] = fut.result()
+
+    matches.sort(key=lambda x: x["kickoff_ts"])
 
     os.makedirs("data", exist_ok=True)
-    output = {
-        "updated_at": now_wib.strftime("%d %b %Y, %H:%M WIB"),
-        "matches": all_matches
+    payload = {
+        "updated_at": datetime.now(WIB).strftime("%d %b %Y, %H:%M WIB"),
+        "total_matches": len(matches),
+        "matches": matches,
     }
-    with open("data/matches.json", "w", encoding="utf-8") as f:
-        json.dump(output, f, ensure_ascii=False, indent=2)
+    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
+        json.dump(payload, f, ensure_ascii=False, indent=2)
 
-    print(f"Berhasil menyimpan {len(all_matches)} pertandingan lengkap dengan rincian ke data/matches.json")
+    print(f"Selesai! {len(matches)} pertandingan tersimpan di {OUTPUT_PATH}.")
+
 
 if __name__ == "__main__":
     fetch_all()
