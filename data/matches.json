@@ -1,6 +1,123 @@
 {
-  "updated_at": "14 Dec 2026, 14:21 WIB",
+  "updated_at": "14 Dec 2026, 15:13 WIB",
   "matches": [
+    {
+      "id": "401875503",
+      "league": "Eredivisie",
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 19 Des • 02:00 WIB",
+      "timestamp": 1797620400,
+      "home_team": {
+        "name": "Telstar",
+        "short": "TEL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+        "color": "#C60000",
+        "score": null
+      },
+      "away_team": {
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "color": "#1a316b",
+        "score": null
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "venue": "711 Stadion, Velsen-Zuid",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401876076",
+      "league": "Eerste Divisie",
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 19 Des • 02:00 WIB",
+      "timestamp": 1797620400,
+      "home_team": {
+        "name": "RKC Waalwijk",
+        "short": "RKC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/155.png",
+        "color": "#0c57f2",
+        "score": null
+      },
+      "away_team": {
+        "name": "Jong Ajax",
+        "short": "JAJ",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10597.png",
+        "color": "#DF1B27",
+        "score": null
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Jong Ajax",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "venue": "Mandemakers Stadion, Waalwijk",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401880083",
+      "league": "Championship",
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 19 Des • 19:30 WIB",
+      "timestamp": 1797683400,
+      "home_team": {
+        "name": "Millwall",
+        "short": "MIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+        "color": "#091453",
+        "score": null
+      },
+      "away_team": {
+        "name": "Charlton",
+        "short": "CHA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/372.png",
+        "color": "#C8142F",
+        "score": null
+      },
+      "indo_players": [
+        {
+          "name": "Elkan Baggott",
+          "club": "Millwall",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "venue": "The Den, London",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
     {
       "id": "401874973",
       "league": "Serie A",
@@ -26,7 +143,8 @@
         {
           "name": "Jay Idzes",
           "club": "Sassuolo",
-          "status": "Skuad"
+          "side": "home",
+          "status": "Belum Rilis"
         }
       ],
       "details": {
@@ -40,111 +158,165 @@
       }
     },
     {
-      "id": "401878915",
-      "league": "Belgian Pro League",
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Sab, 19 Des • 22:00 WIB",
-      "timestamp": 1797692400,
-      "home_team": {
-        "name": "Waasland-Beveren",
-        "short": "WAA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/13450.png",
-        "color": "#f2ff00",
-        "score": null
-      },
-      "away_team": {
-        "name": "KV Mechelen",
-        "short": "KVM",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7879.png",
-        "color": "#ff0000",
-        "score": null
-      },
-      "indo_players": [
-        {
-          "name": "Sandy Walsh",
-          "club": "KV Mechelen",
-          "status": "Skuad"
-        }
-      ],
-      "details": {
-        "venue": "Freethielstadion, Beveren",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875506",
+      "id": "401875508",
       "league": "Eredivisie",
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 20 Des • 18:15 WIB",
-      "timestamp": 1797765300,
+      "kickoff_wib": "Min, 20 Des • 00:45 WIB",
+      "timestamp": 1797702300,
       "home_team": {
-        "name": "NEC",
-        "short": "NEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "color": "#ef2f24",
+        "name": "Fortuna",
+        "short": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "color": "#FCEE33",
         "score": null
       },
       "away_team": {
-        "name": "ADO Den Haag",
-        "short": "ADO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-        "color": "#307B64",
-        "score": null
-      },
-      "indo_players": [
-        {
-          "name": "Calvin Verdonk",
-          "club": "NEC",
-          "status": "Skuad"
-        }
-      ],
-      "details": {
-        "venue": "Goffertstadion, Nijmegen",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875509",
-      "league": "Eredivisie",
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 20 Des • 20:30 WIB",
-      "timestamp": 1797773400,
-      "home_team": {
-        "name": "Feyenoord",
-        "short": "FEY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-        "color": "#ef2f24",
-        "score": null
-      },
-      "away_team": {
-        "name": "FC Twente",
-        "short": "TWE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+        "name": "Sparta",
+        "short": "SPA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "color": "#F31522",
         "score": null
       },
       "indo_players": [
         {
-          "name": "Mees Hilgers",
-          "club": "FC Twente",
-          "status": "Skuad"
+          "name": "Justin Hubner",
+          "club": "Fortuna",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Ole Romeny",
+          "club": "Fortuna",
+          "side": "home",
+          "status": "Belum Rilis"
         }
       ],
       "details": {
-        "venue": "De Kuip, Rotterdam",
+        "venue": "Fortuna Sittard Stadion, Sittard",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875510",
+      "league": "Eredivisie",
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 20 Des • 03:00 WIB",
+      "timestamp": 1797710400,
+      "home_team": {
+        "name": "FC Utrecht",
+        "short": "UTR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+        "color": "#F31522",
+        "score": null
+      },
+      "away_team": {
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "color": "#003eff",
+        "score": null
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "venue": "Stadion Galgenwaard, Utrecht",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401882759",
+      "league": "LaLiga",
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 20 Des • 20:00 WIB",
+      "timestamp": 1797771600,
+      "home_team": {
+        "name": "Rayo",
+        "short": "RAY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+        "color": "#1e293b",
+        "score": null
+      },
+      "away_team": {
+        "name": "Málaga",
+        "short": "MCF",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/99.png",
+        "color": "#b9e8f0",
+        "score": null
+      },
+      "indo_players": [
+        {
+          "name": "Emil Audero",
+          "club": "Rayo",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "venue": "Estadio de Vallecas, Madrid",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875507",
+      "league": "Eredivisie",
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 20 Des • 22:45 WIB",
+      "timestamp": 1797781500,
+      "home_team": {
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "color": "#F80017",
+        "score": null
+      },
+      "away_team": {
+        "name": "Ajax",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "color": "#DF1B27",
+        "score": null
+      },
+      "indo_players": [
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "venue": "De Adelaarshorst, Deventer",
         "events": [],
         "stats": [],
         "lineups": {
@@ -178,7 +350,8 @@
         {
           "name": "Kevin Diks",
           "club": "Gladbach",
-          "status": "Skuad"
+          "side": "away",
+          "status": "Belum Rilis"
         }
       ],
       "details": {
@@ -192,641 +365,78 @@
       }
     },
     {
-      "id": "401875505",
+      "id": "401875520",
       "league": "Eredivisie",
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Sen, 21 Des • 02:00 WIB",
-      "timestamp": 1797793200,
-      "home_team": {
-        "name": "PSV",
-        "short": "PSV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-        "color": "#ef2f24",
-        "score": null
-      },
-      "away_team": {
-        "name": "PEC Zwolle",
-        "short": "PEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-        "color": "#0000d4",
-        "score": null
-      },
-      "indo_players": [
-        {
-          "name": "Eliano Reijnders",
-          "club": "PEC Zwolle",
-          "status": "Skuad"
-        }
-      ],
-      "details": {
-        "venue": "Philips Stadion, Eindhoven",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401878916",
-      "league": "Belgian Pro League",
       "status": "FINISHED",
       "minute": "FT",
-      "kickoff_wib": "Sen, 14 Des • 00:30 WIB",
-      "timestamp": 1797183000,
+      "kickoff_wib": "Sen, 14 Des • 02:00 WIB",
+      "timestamp": 1797188400,
       "home_team": {
-        "name": "KV Mechelen",
-        "short": "KVM",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7879.png",
-        "color": "#ff0000",
-        "score": 0
+        "name": "Ajax",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "color": "#DF1B27",
+        "score": 2
       },
       "away_team": {
-        "name": "Union SG",
-        "short": "USG",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/5807.png",
+        "name": "Cambuur",
+        "short": "CAM",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
         "color": "#FCEE33",
-        "score": 4
-      },
-      "indo_players": [
-        {
-          "name": "Sandy Walsh",
-          "club": "KV Mechelen",
-          "status": "Skuad"
-        }
-      ],
-      "details": {
-        "venue": "AFAS Stadion, Mechelen",
-        "events": [
-          {
-            "kind": "yellow_card",
-            "minute": "29'",
-            "player": "",
-            "side": "away",
-            "label": "Yellow Card"
-          },
-          {
-            "kind": "yellow_card",
-            "minute": "29'",
-            "player": "",
-            "side": "home",
-            "label": "Yellow Card"
-          },
-          {
-            "kind": "goal",
-            "minute": "32'",
-            "player": "",
-            "side": "away",
-            "label": "Goal"
-          },
-          {
-            "kind": "goal",
-            "minute": "35'",
-            "player": "",
-            "side": "away",
-            "label": "Goal"
-          },
-          {
-            "kind": "yellow_card",
-            "minute": "37'",
-            "player": "",
-            "side": "home",
-            "label": "Yellow Card"
-          },
-          {
-            "kind": "sub",
-            "minute": "45'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "45'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "yellow_card",
-            "minute": "60'",
-            "player": "",
-            "side": "away",
-            "label": "Yellow Card"
-          },
-          {
-            "kind": "sub",
-            "minute": "61'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "61'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "68'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "goal",
-            "minute": "73'",
-            "player": "",
-            "side": "away",
-            "label": "Penalty - Scored"
-          },
-          {
-            "kind": "sub",
-            "minute": "74'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "76'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "76'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "79'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "81'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "goal",
-            "minute": "86'",
-            "player": "",
-            "side": "away",
-            "label": "Goal"
-          }
-        ],
-        "stats": [
-          {
-            "label": "Penguasaan Bola",
-            "home": "38.4%",
-            "away": "61.6%"
-          },
-          {
-            "label": "Total Tembakan",
-            "home": "7",
-            "away": "17"
-          },
-          {
-            "label": "Tembakan ke Gawang",
-            "home": "2",
-            "away": "5"
-          },
-          {
-            "label": "Tendangan Sudut",
-            "home": "3",
-            "away": "4"
-          },
-          {
-            "label": "Pelanggaran",
-            "home": "12",
-            "away": "11"
-          },
-          {
-            "label": "Kartu Kuning",
-            "home": "2",
-            "away": "2"
-          }
-        ],
-        "lineups": {
-          "home": [
-            {
-              "name": "Ortwin De Wolf",
-              "jersey": "1",
-              "pos": "G",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Kobe Corbanie",
-              "jersey": "20",
-              "pos": "CD",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Gora Diouf",
-              "jersey": "4",
-              "pos": "CD-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Massimo Decoene",
-              "jersey": "39",
-              "pos": "CD-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Dennis Praet",
-              "jersey": "26",
-              "pos": "CM-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Fredrik Hammar",
-              "jersey": "6",
-              "pos": "CM-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Thérence Koudou",
-              "jersey": "7",
-              "pos": "LM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Simion Michez",
-              "jersey": "23",
-              "pos": "RM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Malcolm Bendele Lohunanu-Mbasi",
-              "jersey": "19",
-              "pos": "F",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Myron van Brederode",
-              "jersey": "9",
-              "pos": "CF-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Cedric Jan Van Meirvenne",
-              "jersey": "17",
-              "pos": "CF-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Mike Eerdhuijzen",
-              "jersey": "44",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Amine Ouahabi",
-              "jersey": "40",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Bilal Bafdili",
-              "jersey": "11",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Nacho Miras",
-              "jersey": "13",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Dikeni-Rafid Salifou",
-              "jersey": "8",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Maksim Kireev",
-              "jersey": "10",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Keano Van Rafelghem",
-              "jersey": "27",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Halil Özdemir",
-              "jersey": "21",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Bill Antonio",
-              "jersey": "29",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "José Marsà",
-              "jersey": "3",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            }
-          ],
-          "away": [
-            {
-              "name": "Hervé Koffi",
-              "jersey": "12",
-              "pos": "G",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Ross Sykes",
-              "jersey": "26",
-              "pos": "CD",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Ondrej Kricfalusi",
-              "jersey": "80",
-              "pos": "CD-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Louis Patris",
-              "jersey": "27",
-              "pos": "CD-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Rob Schoofs",
-              "jersey": "17",
-              "pos": "CM-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Kamiel Van De Perre",
-              "jersey": "6",
-              "pos": "CM-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Guilherme Smith",
-              "jersey": "11",
-              "pos": "LM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Denzel De Roeve",
-              "jersey": "21",
-              "pos": "RM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Relebohile Mofokeng",
-              "jersey": "38",
-              "pos": "F",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Besfort Zeneli",
-              "jersey": "23",
-              "pos": "CF-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Raul Florucz",
-              "jersey": "30",
-              "pos": "CF-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Giorgi Kavlashvili",
-              "jersey": "18",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Ivan Pavlic",
-              "jersey": "14",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Darius Olaru",
-              "jersey": "28",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Nohim Chibani",
-              "jersey": "4",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Kevin Rodríguez",
-              "jersey": "13",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Nikki Havenaar",
-              "jersey": "55",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Ilan Henri Hurtevent",
-              "jersey": "25",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Adem Zorgane",
-              "jersey": "8",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Dylan Aquino",
-              "jersey": "20",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "401875519",
-      "league": "Eredivisie",
-      "status": "FINISHED",
-      "minute": "FT",
-      "kickoff_wib": "Min, 13 Des • 22:45 WIB",
-      "timestamp": 1797176700,
-      "home_team": {
-        "name": "AZ Alkmaar",
-        "short": "AZ",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "color": "#ef2f24",
-        "score": 0
-      },
-      "away_team": {
-        "name": "NEC",
-        "short": "NEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "color": "#ef2f24",
         "score": 1
       },
       "indo_players": [
         {
-          "name": "Calvin Verdonk",
-          "club": "NEC",
-          "status": "Skuad"
+          "name": "Maarten Paes",
+          "club": "Ajax",
+          "side": "home",
+          "status": "Starter"
         }
       ],
       "details": {
-        "venue": "AFAS Stadion, Alkmaar",
+        "venue": "Johan Cruijff Arena, Amsterdam",
         "events": [
           {
-            "kind": "yellow_card",
-            "minute": "30'",
+            "kind": "goal",
+            "minute": "14'",
             "player": "",
-            "side": "away",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "42'",
+            "player": "",
+            "side": "home",
             "label": "Yellow Card"
           },
           {
+            "kind": "sub",
+            "minute": "45'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
             "kind": "goal",
-            "minute": "32'",
+            "minute": "47'",
             "player": "",
             "side": "away",
             "label": "Goal"
           },
           {
-            "kind": "yellow_card",
-            "minute": "33'",
-            "player": "",
-            "side": "home",
-            "label": "Yellow Card"
-          },
-          {
             "kind": "sub",
-            "minute": "45'",
+            "minute": "56'",
             "player": "",
             "side": "home",
             "label": "Substitution"
           },
           {
             "kind": "sub",
-            "minute": "45'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "yellow_card",
             "minute": "64'",
             "player": "",
-            "side": "away",
-            "label": "Yellow Card"
+            "side": "home",
+            "label": "Substitution"
           },
           {
             "kind": "sub",
@@ -837,9 +447,1554 @@
           },
           {
             "kind": "sub",
-            "minute": "71'",
+            "minute": "65'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "73'",
             "player": "",
             "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "goal",
+            "minute": "79'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "sub",
+            "minute": "80'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "83'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "84'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "red_card",
+            "minute": "84'",
+            "player": "",
+            "side": "away",
+            "label": "Red Card"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "87'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "88'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "90'+3'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Penguasaan Bola",
+            "home": "58.1%",
+            "away": "41.9%"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "21",
+            "away": "17"
+          },
+          {
+            "label": "Tembakan ke Gawang",
+            "home": "6",
+            "away": "7"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "3",
+            "away": "4"
+          },
+          {
+            "label": "Pelanggaran",
+            "home": "9",
+            "away": "12"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "3",
+            "away": "1"
+          }
+        ],
+        "lineups": {
+          "home": [
+            {
+              "name": "Maarten Paes",
+              "jersey": "26",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Youri Baas",
+              "jersey": "15",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Aaron Bouwman",
+              "jersey": "30",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Lucas Rosa",
+              "jersey": "2",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Anton Gaaei",
+              "jersey": "3",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sofyan Amrabat",
+              "jersey": "4",
+              "pos": "CM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Julian Brandt",
+              "jersey": "8",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Davy Klaassen",
+              "jersey": "18",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tolu Arokodare",
+              "jersey": "99",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Oscar Gloukh",
+              "jersey": "10",
+              "pos": "LF",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rayane Bounida",
+              "jersey": "43",
+              "pos": "RF",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Thilo Kehrer",
+              "jersey": "6",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Simon Adingra",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Oliver Edvardsen",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Mohamed Abdalla",
+              "jersey": "67",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Caio Henrique",
+              "jersey": "12",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yves Bissouma",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Abdellah Ouazane",
+              "jersey": "68",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Diego Pugno",
+              "jersey": "49",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Joeri Heerkens",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jofre Torrents",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Viktor Tsygankov",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Charlie Setford",
+              "jersey": "51",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Thijs Jansen",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Billy Van Duijl",
+              "jersey": "14",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ismaël Baouf",
+              "jersey": "4",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Morgan Costarelli",
+              "jersey": "28",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Devid Eugene Bouah",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jason Ceka",
+              "jersey": "30",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mathieu Maertens",
+              "jersey": "33",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Daan Visser",
+              "jersey": "20",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nicolas Binder",
+              "jersey": "13",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rafik El Arguioui",
+              "jersey": "10",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Iwan Henstra",
+              "jersey": "29",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Wout Asselman",
+              "jersey": "5",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rik Mulders",
+              "jersey": "16",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Luca Plogmann",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Matthijs Kalisvaart",
+              "jersey": "24",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Buddy Vogelzang",
+              "jersey": "45",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Lucas Jetten",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ethan Apkakou",
+              "jersey": "17",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Sami Bouhoudane",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Reen Zandstra",
+              "jersey": "42",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Wiebe Kooistra",
+              "jersey": "27",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Fabian Kvam",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "401876372",
+      "league": "Ligue 1",
+      "status": "FINISHED",
+      "minute": "FT",
+      "kickoff_wib": "Min, 13 Des • 21:00 WIB",
+      "timestamp": 1797170400,
+      "home_team": {
+        "name": "Lorient",
+        "short": "LOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/273.png",
+        "color": "#f46100",
+        "score": 2
+      },
+      "away_team": {
+        "name": "Lille",
+        "short": "LILL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+        "color": "#c2051b",
+        "score": 0
+      },
+      "indo_players": [
+        {
+          "name": "Calvin Verdonk",
+          "club": "Lille",
+          "side": "away",
+          "status": "Starter"
+        }
+      ],
+      "details": {
+        "venue": "Stade du Moustoir - Yves Allainmat, Lorient",
+        "events": [
+          {
+            "kind": "red_card",
+            "minute": "18'",
+            "player": "",
+            "side": "away",
+            "label": "Red Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "63'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "63'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "64'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "64'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "73'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "74'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "74'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "78'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "78'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "83'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "goal",
+            "minute": "84'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "87'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "90'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "goal",
+            "minute": "90'",
+            "player": "",
+            "side": "home",
+            "label": "Penalty - Scored"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "90'+2'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Penguasaan Bola",
+            "home": "53.4%",
+            "away": "46.6%"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "34",
+            "away": "7"
+          },
+          {
+            "label": "Tembakan ke Gawang",
+            "home": "10",
+            "away": "2"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "8",
+            "away": "1"
+          },
+          {
+            "label": "Pelanggaran",
+            "home": "13",
+            "away": "6"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "1",
+            "away": "2"
+          }
+        ],
+        "lineups": {
+          "home": [
+            {
+              "name": "Yvon Mvogo",
+              "jersey": "38",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Montassar Talbi",
+              "jersey": "3",
+              "pos": "CD",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Isaak Touré",
+              "jersey": "95",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Srdjan Kuzmic",
+              "jersey": "30",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Noah Cadiou",
+              "jersey": "8",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Arthur Avom",
+              "jersey": "62",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Théo Le Bris",
+              "jersey": "11",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Dembo Sylla",
+              "jersey": "20",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mamadou Koné",
+              "jersey": "42",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Souleymane Faye",
+              "jersey": "19",
+              "pos": "CF-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jean-Victor Makengo",
+              "jersey": "17",
+              "pos": "CF-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nosa Obaretin",
+              "jersey": "55",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Gabin Bernardeau",
+              "jersey": "33",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Panos Katseris",
+              "jersey": "77",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Noah Mbamba",
+              "jersey": "72",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Isak Jensen",
+              "jersey": "10",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Bingourou Kamara",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alec Georgen",
+              "jersey": "2",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tosin Aiyegun",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Arsène Kouassi",
+              "jersey": "43",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Berke Özer",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Isaac Cossier",
+              "jersey": "26",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alexsandro",
+              "jersey": "4",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nabil Bentaleb",
+              "jersey": "6",
+              "pos": "DM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Calvin Verdonk",
+              "jersey": "24",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Nathan Ngoy",
+              "jersey": "3",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Benjamin André",
+              "jersey": "21",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Hákon Haraldsson",
+              "jersey": "10",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Soriba Diaoune",
+              "jersey": "35",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ngal'ayel Mukau",
+              "jersey": "17",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ayase Ueda",
+              "jersey": "18",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Osame Sahraoui",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Maurits Kjaergaard",
+              "jersey": "14",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Romain Perraud",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Olivier Giroud",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Maxima Goffi",
+              "jersey": "38",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Orlando Gill",
+              "jersey": "12",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Loun Srdanovic",
+              "jersey": "2",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Gaetan Perrin",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Dilane Bakwa",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "401875512",
+      "league": "Eredivisie",
+      "status": "FINISHED",
+      "minute": "FT",
+      "kickoff_wib": "Min, 13 Des • 20:30 WIB",
+      "timestamp": 1797168600,
+      "home_team": {
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "color": "#1a316b",
+        "score": 0
+      },
+      "away_team": {
+        "name": "ADO Den Haag",
+        "short": "ADO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+        "color": "#307B64",
+        "score": 0
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "home",
+          "status": "Starter"
+        }
+      ],
+      "details": {
+        "venue": "Koning Willem II Stadion, Tilburg",
+        "events": [
+          {
+            "kind": "yellow_card",
+            "minute": "40'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "54'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "60'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "60'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "63'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "63'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "69'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "71'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "83'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "83'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Penguasaan Bola",
+            "home": "52.9%",
+            "away": "47.1%"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "6",
+            "away": "15"
+          },
+          {
+            "label": "Tembakan ke Gawang",
+            "home": "0",
+            "away": "2"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "0",
+            "away": "5"
+          },
+          {
+            "label": "Pelanggaran",
+            "home": "9",
+            "away": "14"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "2",
+            "away": "2"
+          }
+        ],
+        "lineups": {
+          "home": [
+            {
+              "name": "Karst De Leeuw",
+              "jersey": "31",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Maxim Dekker",
+              "jersey": "23",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mats Lemmens",
+              "jersey": "83",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nathan Tjoe-A-On",
+              "jersey": "24",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Hidde ter Avest",
+              "jersey": "5",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tonny Vilhena",
+              "jersey": "52",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kasper Boogaard",
+              "jersey": "8",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Calvin Twigt",
+              "jersey": "6",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Devin Haen",
+              "jersey": "9",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Vito van Crooij",
+              "jersey": "32",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Eser Gürbüz",
+              "jersey": "50",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jari Schuurman",
+              "jersey": "10",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Tygo Kotte",
+              "jersey": "41",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Armin Culum",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Chido Obi",
+              "jersey": "17",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jaden Slory",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Anass Zarrouk",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Thijs Muller",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alessandro Ciranni",
+              "jersey": "2",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Amine Et-Taibi",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Wouter van der Steen",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Thomas Verheydt",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Kilian Nikiema",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Matteo Waem",
+              "jersey": "4",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Pascal Mulder",
+              "jersey": "3",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Milan Hokke",
+              "jersey": "15",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Othniël Raterink",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Evan Rottier",
+              "jersey": "11",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jan Zamburek",
+              "jersey": "8",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Juho Kilo",
+              "jersey": "25",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yannick Eduardo",
+              "jersey": "46",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Cameron Peupion",
+              "jersey": "21",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Daryl van Mieghem",
+              "jersey": "7",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sékou Sylla",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Illaijh De Ruijter",
+              "jersey": "10",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Lasse Wilhelm",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Finn De Bruin",
+              "jersey": "16",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jesse Bal",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Niclas Thiede",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Matej Sin",
+              "jersey": "33",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Dani Van Loenen",
+              "jersey": "32",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jonas Jensen-Abbew",
+              "jersey": "5",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nigel Thomas",
+              "jersey": "27",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Caleb Kramer",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mylian Jimenez",
+              "jersey": "14",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "401875513",
+      "league": "Eredivisie",
+      "status": "FINISHED",
+      "minute": "FT",
+      "kickoff_wib": "Min, 13 Des • 00:45 WIB",
+      "timestamp": 1797097500,
+      "home_team": {
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "color": "#003eff",
+        "score": 3
+      },
+      "away_team": {
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "color": "#F80017",
+        "score": 0
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
+          "side": "home",
+          "status": "Starter"
+        },
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "away",
+          "status": "Tidak Masuk Skuad"
+        }
+      ],
+      "details": {
+        "venue": "Abe Lenstra Stadion, Heerenveen",
+        "events": [
+          {
+            "kind": "sub",
+            "minute": "31'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "47'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "goal",
+            "minute": "56'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "sub",
+            "minute": "63'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "63'",
+            "player": "",
+            "side": "away",
             "label": "Substitution"
           },
           {
@@ -850,606 +2005,119 @@
             "label": "Substitution"
           },
           {
-            "kind": "yellow_card",
-            "minute": "75'",
+            "kind": "sub",
+            "minute": "74'",
             "player": "",
-            "side": "away",
-            "label": "Yellow Card"
+            "side": "home",
+            "label": "Substitution"
           },
           {
-            "kind": "yellow_card",
+            "kind": "sub",
+            "minute": "74'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "goal",
             "minute": "77'",
             "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "80'",
+            "player": "",
             "side": "away",
             "label": "Yellow Card"
           },
           {
-            "kind": "sub",
-            "minute": "85'",
+            "kind": "yellow_card",
+            "minute": "81'",
             "player": "",
             "side": "home",
-            "label": "Substitution"
+            "label": "Yellow Card"
           },
           {
             "kind": "sub",
-            "minute": "85'",
+            "minute": "83'",
             "player": "",
             "side": "away",
             "label": "Substitution"
           },
           {
             "kind": "sub",
-            "minute": "85'",
+            "minute": "83'",
             "player": "",
             "side": "away",
             "label": "Substitution"
           },
           {
             "kind": "yellow_card",
-            "minute": "89'",
+            "minute": "86'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "goal",
+            "minute": "88'",
             "player": "",
             "side": "home",
-            "label": "Yellow Card"
+            "label": "Penalty - Scored"
+          },
+          {
+            "kind": "sub",
+            "minute": "90'+2'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "90'+2'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
           }
         ],
         "stats": [
           {
             "label": "Penguasaan Bola",
-            "home": "47.3%",
-            "away": "52.7%"
+            "home": "47.8%",
+            "away": "52.2%"
           },
           {
             "label": "Total Tembakan",
-            "home": "8",
-            "away": "15"
-          },
-          {
-            "label": "Tembakan ke Gawang",
-            "home": "4",
-            "away": "4"
-          },
-          {
-            "label": "Tendangan Sudut",
-            "home": "4",
+            "home": "17",
             "away": "9"
           },
           {
-            "label": "Pelanggaran",
-            "home": "12",
-            "away": "12"
-          },
-          {
-            "label": "Kartu Kuning",
-            "home": "2",
-            "away": "4"
-          }
-        ],
-        "lineups": {
-          "home": [
-            {
-              "name": "Jari De Busser",
-              "jersey": "28",
-              "pos": "G",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Wesley Hoedt",
-              "jersey": "29",
-              "pos": "CD-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Wouter Goes",
-              "jersey": "3",
-              "pos": "CD-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Mateo Chávez",
-              "jersey": "5",
-              "pos": "LB",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Elijah Dijkstra",
-              "jersey": "22",
-              "pos": "RB",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Dave Kwakman",
-              "jersey": "21",
-              "pos": "AM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Peer Koopmeiners",
-              "jersey": "6",
-              "pos": "LM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Jordy Clasie",
-              "jersey": "8",
-              "pos": "RM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Mexx Meerdink",
-              "jersey": "9",
-              "pos": "F",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Ro-Zangelo Daal",
-              "jersey": "11",
-              "pos": "AM-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Calvin Stengs",
-              "jersey": "14",
-              "pos": "AM-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Mees De Wit",
-              "jersey": "34",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Bendegúz Kovács",
-              "jersey": "18",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Andrea Natali",
-              "jersey": "20",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Rion Ichihara",
-              "jersey": "31",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Rome-Jayden Owusu-Oduro",
-              "jersey": "1",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Hobie Verhulst",
-              "jersey": "12",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Tycho De Wit",
-              "jersey": "51",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Enoch Mastoras",
-              "jersey": "50",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Jasper Hartog",
-              "jersey": "63",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Seiya Maikuma",
-              "jersey": "2",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Denso Kasius",
-              "jersey": "30",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Valdemar Byskov",
-              "jersey": "17",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            }
-          ],
-          "away": [
-            {
-              "name": "Deveron Fonville",
-              "jersey": "24",
-              "pos": "",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Willum Thór Willumsson",
-              "jersey": "11",
-              "pos": "",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Gabi Brás",
-              "jersey": "73",
-              "pos": "",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Kaj Sierhuis",
-              "jersey": "14",
-              "pos": "",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Yassin Moslih",
-              "jersey": "42",
-              "pos": "",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Isak Hansen-Aarøen",
-              "jersey": "8",
-              "pos": "",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Kevin Kers",
-              "jersey": "34",
-              "pos": "",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Nikolas Polster",
-              "jersey": "12",
-              "pos": "",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Freek Entius",
-              "jersey": "36",
-              "pos": "",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Almugera Kabar",
-              "jersey": "66",
-              "pos": "",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Gonzalo Crettaz",
-              "jersey": "1",
-              "pos": "G",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Darko Nejasmic",
-              "jersey": "6",
-              "pos": "CD",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Ahmetcan Kaplan",
-              "jersey": "22",
-              "pos": "CD-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Mitchel Bakker",
-              "jersey": "5",
-              "pos": "CD-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Dennis Geiger",
-              "jersey": "18",
-              "pos": "SW",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Noé Lebreton",
-              "jersey": "20",
-              "pos": "CM-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Jamiro Monteiro",
-              "jersey": "35",
-              "pos": "CM-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Clement Bischoff",
-              "jersey": "99",
-              "pos": "LM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Adam Tahaui",
-              "jersey": "19",
-              "pos": "RM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Dusan Tadic",
-              "jersey": "10",
-              "pos": "CF-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Bryan Linssen",
-              "jersey": "30",
-              "pos": "CF-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            }
-          ]
-        }
-      }
-    },
-    {
-      "id": "401875515",
-      "league": "Eredivisie",
-      "status": "FINISHED",
-      "minute": "FT",
-      "kickoff_wib": "Min, 13 Des • 03:00 WIB",
-      "timestamp": 1797105600,
-      "home_team": {
-        "name": "PEC Zwolle",
-        "short": "PEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-        "color": "#0000d4",
-        "score": 0
-      },
-      "away_team": {
-        "name": "Excelsior",
-        "short": "EXC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-        "color": "#000000",
-        "score": 2
-      },
-      "indo_players": [
-        {
-          "name": "Eliano Reijnders",
-          "club": "PEC Zwolle",
-          "status": "Skuad"
-        }
-      ],
-      "details": {
-        "venue": "MAC³PARK Stadion, Zwolle",
-        "events": [
-          {
-            "kind": "goal",
-            "minute": "2'",
-            "player": "",
-            "side": "away",
-            "label": "Goal"
-          },
-          {
-            "kind": "goal",
-            "minute": "22'",
-            "player": "",
-            "side": "away",
-            "label": "Goal"
-          },
-          {
-            "kind": "sub",
-            "minute": "27'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "27'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "yellow_card",
-            "minute": "28'",
-            "player": "",
-            "side": "away",
-            "label": "Yellow Card"
-          },
-          {
-            "kind": "sub",
-            "minute": "53'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "yellow_card",
-            "minute": "66'",
-            "player": "",
-            "side": "away",
-            "label": "Yellow Card"
-          },
-          {
-            "kind": "sub",
-            "minute": "67'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "67'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "74'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "74'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "78'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "78'",
-            "player": "",
-            "side": "home",
-            "label": "Substitution"
-          },
-          {
-            "kind": "sub",
-            "minute": "90'+1'",
-            "player": "",
-            "side": "away",
-            "label": "Substitution"
-          }
-        ],
-        "stats": [
-          {
-            "label": "Penguasaan Bola",
-            "home": "57.9%",
-            "away": "42.1%"
-          },
-          {
-            "label": "Total Tembakan",
-            "home": "20",
-            "away": "19"
-          },
-          {
             "label": "Tembakan ke Gawang",
-            "home": "4",
-            "away": "12"
+            "home": "6",
+            "away": "3"
           },
           {
             "label": "Tendangan Sudut",
-            "home": "2",
-            "away": "7"
+            "home": "4",
+            "away": "4"
           },
           {
             "label": "Pelanggaran",
-            "home": "3",
-            "away": "12"
+            "home": "8",
+            "away": "9"
           },
           {
             "label": "Kartu Kuning",
-            "home": "0",
+            "home": "2",
             "away": "2"
           }
         ],
         "lineups": {
           "home": [
             {
-              "name": "Jasper Schendelaar",
+              "name": "Bernt Klaverboer",
               "jersey": "1",
               "pos": "G",
               "starter": true,
@@ -1457,47 +2125,47 @@
               "is_indo": false
             },
             {
-              "name": "Nick Viergever",
-              "jersey": "24",
+              "name": "Mees Hilgers",
+              "jersey": "2",
               "pos": "CD-L",
               "starter": true,
               "subbed_in": false,
-              "is_indo": false
+              "is_indo": true
             },
             {
-              "name": "Simon Graves",
-              "jersey": "28",
+              "name": "Sam Kersten",
+              "jersey": "4",
               "pos": "CD-R",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Damian Van Der Haar",
-              "jersey": "33",
+              "name": "Vasilios Zagaritis",
+              "jersey": "19",
               "pos": "LB",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Olivier Aertssen",
-              "jersey": "3",
+              "name": "Oliver Braude",
+              "jersey": "45",
               "pos": "RB",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Younes Namli",
-              "jersey": "7",
+              "name": "Levi Smans",
+              "jersey": "14",
               "pos": "AM",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Tobias Sommer",
+              "name": "Nolhan Courtens",
               "jersey": "8",
               "pos": "LM",
               "starter": true,
@@ -1505,257 +2173,87 @@
               "is_indo": false
             },
             {
-              "name": "Gilles Van Der Wal",
-              "jersey": "37",
+              "name": "Dirk Proper",
+              "jersey": "6",
               "pos": "RM",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Sydney van Hooijdonk",
-              "jersey": "17",
+              "name": "Dylan Vente",
+              "jersey": "9",
               "pos": "F",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Elias Sörensen",
-              "jersey": "9",
+              "name": "Ringo Meerveld",
+              "jersey": "10",
               "pos": "AM-L",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Dylan Mbayo",
-              "jersey": "11",
+              "name": "Jacob Trenskow",
+              "jersey": "20",
               "pos": "AM-R",
               "starter": true,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Ibrahim Cissoko",
-              "jersey": "22",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Thijs Oosting",
-              "jersey": "25",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Tijs Velthuis",
-              "jersey": "4",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Jadiel Pereira Da Gama",
-              "jersey": "26",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Tom De Graaff",
-              "jersey": "16",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Koen Kostons",
-              "jersey": "10",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Jan Bürger",
-              "jersey": "6",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Duke Verduin",
-              "jersey": "41",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Sherel Floranus",
-              "jersey": "2",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            }
-          ],
-          "away": [
-            {
-              "name": "Stijn van Gassel",
-              "jersey": "1",
-              "pos": "G",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Jan Plug",
-              "jersey": "14",
-              "pos": "CD-L",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Rick Meissen",
-              "jersey": "3",
-              "pos": "CD-R",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Kasey Bos",
-              "jersey": "12",
-              "pos": "LB",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Glenn Bijl",
-              "jersey": "5",
-              "pos": "RB",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Lennard Hartjes",
-              "jersey": "20",
-              "pos": "CM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Daniel Van Vianen",
-              "jersey": "6",
-              "pos": "LM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Irakli Yegoian",
-              "jersey": "8",
-              "pos": "RM",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Mario Dominguez",
-              "jersey": "9",
-              "pos": "F",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Ágúst Þorsteinsson",
-              "jersey": "30",
-              "pos": "LF",
-              "starter": true,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Aymen Sliti",
+              "name": "Maxence Rivera",
               "jersey": "7",
-              "pos": "RF",
-              "starter": true,
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Marko Farji",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Roberts Uldrikis",
+              "jersey": "17",
+              "pos": "SUB",
+              "starter": false,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Guilliano Cairo",
-              "jersey": "24",
+              "name": "Andries Noppert",
+              "jersey": "44",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": true,
+              "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Osman Turay",
-              "jersey": "22",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Nesto Groen",
-              "jersey": "28",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": true,
-              "is_indo": false
-            },
-            {
-              "name": "Celton Biai",
+              "name": "Marcus Linday",
               "jersey": "16",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Quinten Kraaivanger",
-              "jersey": "34",
-              "pos": "SUB",
-              "starter": false,
-              "subbed_in": false,
-              "is_indo": false
-            },
-            {
-              "name": "Eric Da Silva Moreira",
-              "jersey": "2",
-              "pos": "SUB",
-              "starter": false,
               "subbed_in": true,
               "is_indo": false
             },
             {
-              "name": "Valentin Sulzbacher",
-              "jersey": "18",
+              "name": "Darling Bladi",
+              "jersey": "23",
               "pos": "SUB",
               "starter": false,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Simon Janssen",
+              "name": "Mats Egbring",
               "jersey": "15",
               "pos": "SUB",
               "starter": false,
@@ -1763,16 +2261,226 @@
               "is_indo": false
             },
             {
-              "name": "Alireza Jahanbakhsh",
-              "jersey": "11",
+              "name": "Timo Schreuder",
+              "jersey": "30",
               "pos": "SUB",
               "starter": false,
               "subbed_in": false,
               "is_indo": false
             },
             {
-              "name": "Ilano Silva Timas",
-              "jersey": "21",
+              "name": "Lanroy Machine",
+              "jersey": "29",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Anass Bouziane",
+              "jersey": "49",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Luca Oyen",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Hristiyan Petrov",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Jasper Cillessen",
+              "jersey": "24",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Joris Kramer",
+              "jersey": "4",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Julius Dirksen",
+              "jersey": "26",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Thibo Baeten",
+              "jersey": "23",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alfons Sampsted",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Victor Edvardsen",
+              "jersey": "16",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yassir Rahmouni",
+              "jersey": "34",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Robbin Weijenberg",
+              "jersey": "15",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Erik Flataker",
+              "jersey": "29",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mathis Suray",
+              "jersey": "17",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sören Tengstedt",
+              "jersey": "10",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Gerrit Nauber",
+              "jersey": "3",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nando Verdoni",
+              "jersey": "33",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ofosu Boakye",
+              "jersey": "32",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Eus Waayers",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Tomas Galvez",
+              "jersey": "27",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Kjetil Haug",
+              "jersey": "1",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Terence Lantveld",
+              "jersey": "35",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Giovanni van Zwam",
+              "jersey": "25",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tino Jukić",
+              "jersey": "6",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Senne Stempher",
+              "jersey": "19",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Oskar Siira Sivertsen",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Evert Linthorst",
+              "jersey": "8",
               "pos": "SUB",
               "starter": false,
               "subbed_in": true,
@@ -1807,6 +2515,7 @@
         {
           "name": "Kevin Diks",
           "club": "Gladbach",
+          "side": "home",
           "status": "Starter"
         }
       ],
@@ -2325,6 +3034,7 @@
         {
           "name": "Jay Idzes",
           "club": "Sassuolo",
+          "side": "away",
           "status": "Starter"
         }
       ],
@@ -2863,6 +3573,2170 @@
               "pos": "SUB",
               "starter": false,
               "subbed_in": false,
+              "is_indo": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "401875516",
+      "league": "Eredivisie",
+      "status": "FINISHED",
+      "minute": "FT",
+      "kickoff_wib": "Sab, 12 Des • 22:30 WIB",
+      "timestamp": 1797089400,
+      "home_team": {
+        "name": "FC Utrecht",
+        "short": "UTR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+        "color": "#F31522",
+        "score": 1
+      },
+      "away_team": {
+        "name": "Fortuna",
+        "short": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "color": "#FCEE33",
+        "score": 0
+      },
+      "indo_players": [
+        {
+          "name": "Justin Hubner",
+          "club": "Fortuna",
+          "side": "away",
+          "status": "Tidak Masuk Skuad"
+        },
+        {
+          "name": "Ole Romeny",
+          "club": "Fortuna",
+          "side": "away",
+          "status": "Tidak Masuk Skuad"
+        }
+      ],
+      "details": {
+        "venue": "Stadion Galgenwaard, Utrecht",
+        "events": [
+          {
+            "kind": "goal",
+            "minute": "6'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "45'+2'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "45'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "59'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "60'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "71'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "71'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "72'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "73'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "73'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "73'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "82'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "87'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "87'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "90'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Penguasaan Bola",
+            "home": "57%",
+            "away": "43%"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "10",
+            "away": "2"
+          },
+          {
+            "label": "Tembakan ke Gawang",
+            "home": "6",
+            "away": "0"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "8",
+            "away": "0"
+          },
+          {
+            "label": "Pelanggaran",
+            "home": "11",
+            "away": "19"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "2",
+            "away": "3"
+          }
+        ],
+        "lineups": {
+          "home": [
+            {
+              "name": "Vasilios Barkas",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nikolas Panagiotou",
+              "jersey": "5",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jakov Medic",
+              "jersey": "18",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Arthur Zagre",
+              "jersey": "92",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Siebe Horemans",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Dani de Wit",
+              "jersey": "20",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Davy van den Berg",
+              "jersey": "34",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Joris van Overeem",
+              "jersey": "8",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sem van Duijn",
+              "jersey": "17",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yoann Cathline",
+              "jersey": "10",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nordin Amrabat",
+              "jersey": "39",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Adrian Blake",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Marius Broholm",
+              "jersey": "80",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Oualid Agougil",
+              "jersey": "38",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Matisse Didden",
+              "jersey": "3",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Neville Nwankwo",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Niklas Vesterlund",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Guus Offerhaus",
+              "jersey": "6",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kevin Paredes",
+              "jersey": "30",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Alonzo Engwanda",
+              "jersey": "27",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Sergio Padt",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Artem Stepanov",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Ángel Alarcón",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Luuk Koopmans",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Iván Márquez",
+              "jersey": "4",
+              "pos": "CD",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rodrigo Guth",
+              "jersey": "3",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Syb van Ottele",
+              "jersey": "6",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Moussa Gbemou",
+              "jersey": "38",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Shiloh ’t Zand",
+              "jersey": "22",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jasper Dahlhaus",
+              "jersey": "8",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ivo Pinto",
+              "jersey": "12",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Anthony Descotte",
+              "jersey": "9",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kristoffer Peterson",
+              "jersey": "7",
+              "pos": "CF-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mohamed Ihattaren",
+              "jersey": "52",
+              "pos": "CF-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Lequincio Zeefuik",
+              "jersey": "25",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Daley Sinkgraven",
+              "jersey": "24",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Kaylen Reitmaier",
+              "jersey": "33",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sven Simons",
+              "jersey": "14",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yassin Oukili",
+              "jersey": "5",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Siebe Wylin",
+              "jersey": "2",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Nick De Groot",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Edouard Michut",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Mattijs Branderhorst",
+              "jersey": "31",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "401882767",
+      "league": "LaLiga",
+      "status": "FINISHED",
+      "minute": "FT",
+      "kickoff_wib": "Sab, 12 Des • 22:15 WIB",
+      "timestamp": 1797088500,
+      "home_team": {
+        "name": "Villarreal",
+        "short": "VIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
+        "color": "#ffff00",
+        "score": 2
+      },
+      "away_team": {
+        "name": "Rayo",
+        "short": "RAY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+        "color": "#334155",
+        "score": 0
+      },
+      "indo_players": [
+        {
+          "name": "Emil Audero",
+          "club": "Rayo",
+          "side": "away",
+          "status": "Starter"
+        }
+      ],
+      "details": {
+        "venue": "Estadio de la Cerámica, Villarreal",
+        "events": [
+          {
+            "kind": "goal",
+            "minute": "18'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "45'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "62'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "65'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "67'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "69'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "69'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "70'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "75'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "75'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "75'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "76'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "79'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "red_card",
+            "minute": "81'",
+            "player": "",
+            "side": "away",
+            "label": "Red Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "83'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "83'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "goal",
+            "minute": "90'+1'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "sub",
+            "minute": "90'+2'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Penguasaan Bola",
+            "home": "65.9%",
+            "away": "34.1%"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "23",
+            "away": "13"
+          },
+          {
+            "label": "Tembakan ke Gawang",
+            "home": "7",
+            "away": "2"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "9",
+            "away": "5"
+          },
+          {
+            "label": "Pelanggaran",
+            "home": "13",
+            "away": "15"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "2",
+            "away": "2"
+          }
+        ],
+        "lineups": {
+          "home": [
+            {
+              "name": "Luiz Júnior",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Logan Costa",
+              "jersey": "2",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Santiago Mouriño",
+              "jersey": "15",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sergi Cardona",
+              "jersey": "23",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alex Freeman",
+              "jersey": "3",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Santi Comesaña",
+              "jersey": "14",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Carlos Macià",
+              "jersey": "16",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Carlos Romero",
+              "jersey": "20",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nicolas Pépé",
+              "jersey": "19",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Georges Mikautadze",
+              "jersey": "9",
+              "pos": "CF-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alberto Moleiro",
+              "jersey": "10",
+              "pos": "CF-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ayoze Pérez",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Joselillo",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ilias Akhomach",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Juan Foyth",
+              "jersey": "8",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Nizar El Jmili Ben Hamou",
+              "jersey": "27",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Cheikh Ahmad Tidiane Thiam",
+              "jersey": "30",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Pau Navarro",
+              "jersey": "6",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rubén Gómez",
+              "jersey": "13",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Pape Gueye",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Gerard Moreno",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Péter Gulácsi",
+              "jersey": "25",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Emil Audero",
+              "jersey": "25",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Pathé Ciss",
+              "jersey": "6",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Florian Lejeune",
+              "jersey": "24",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jozhua Vertrouwd",
+              "jersey": "33",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Andrei Ratiu",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Isi Palazón",
+              "jersey": "7",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Óscar Valentín",
+              "jersey": "23",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Pedro Díaz",
+              "jersey": "4",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sergio Camello",
+              "jersey": "10",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Álvaro García",
+              "jersey": "18",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Giorgi Tsitaishvili",
+              "jersey": "14",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Gnangoro Bouare Samake",
+              "jersey": "36",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Pelayo Fernández",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rayane Belaid",
+              "jersey": "37",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Marash Kumbulla",
+              "jersey": "3",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mujaid Sadick",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Fran Pérez",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Randy Nteka",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Iván Balliu",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alexandre Alemão",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Daniel Cárdenas",
+              "jersey": "1",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Adrià Pedrosa",
+              "jersey": "17",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Jorge de Frutos",
+              "jersey": "19",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "401880089",
+      "league": "Championship",
+      "status": "FINISHED",
+      "minute": "FT",
+      "kickoff_wib": "Sab, 12 Des • 22:00 WIB",
+      "timestamp": 1797087600,
+      "home_team": {
+        "name": "Wolves",
+        "short": "WOL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
+        "color": "#fdb913",
+        "score": 1
+      },
+      "away_team": {
+        "name": "Millwall",
+        "short": "MIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+        "color": "#091453",
+        "score": 1
+      },
+      "indo_players": [
+        {
+          "name": "Elkan Baggott",
+          "club": "Millwall",
+          "side": "away",
+          "status": "Tidak Masuk Skuad"
+        }
+      ],
+      "details": {
+        "venue": "Molineux Stadium, Wolverhampton",
+        "events": [
+          {
+            "kind": "yellow_card",
+            "minute": "30'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "41'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "45'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "goal",
+            "minute": "56'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "56'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "goal",
+            "minute": "58'",
+            "player": "",
+            "side": "away",
+            "label": "Goal - Header"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "59'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "59'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "64'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "77'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "77'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "78'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "78'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "79'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "88'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "89'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "89'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Penguasaan Bola",
+            "home": "59.9%",
+            "away": "40.1%"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "19",
+            "away": "8"
+          },
+          {
+            "label": "Tembakan ke Gawang",
+            "home": "3",
+            "away": "2"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "6",
+            "away": "4"
+          },
+          {
+            "label": "Pelanggaran",
+            "home": "10",
+            "away": "14"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "3",
+            "away": "2"
+          }
+        ],
+        "lineups": {
+          "home": [
+            {
+              "name": "José Sá",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ladislav Krejcí",
+              "jersey": "37",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nasser Djiga",
+              "jersey": "34",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Hugo Bueno",
+              "jersey": "3",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kieran Trippier",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Fernando López",
+              "jersey": "28",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tommy Doyle",
+              "jersey": "20",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "André",
+              "jersey": "7",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Adam Armstrong",
+              "jersey": "10",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mateus Mané",
+              "jersey": "36",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rodrigo Gomes",
+              "jersey": "21",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Toti Gomes",
+              "jersey": "24",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jackson Tchatchoua",
+              "jersey": "38",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tawanda Chirewa",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Boubacar Traoré",
+              "jersey": "12",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "João Virgínia",
+              "jersey": "13",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rafiki Said",
+              "jersey": "19",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Bertrand Traoré",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Sean Neave",
+              "jersey": "14",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Marshall Munetsi",
+              "jersey": "5",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Lukas Jensen",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jake Cooper",
+              "jersey": "5",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Caleb Taylor",
+              "jersey": "6",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Zak Sturge",
+              "jersey": "3",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jordi Osei-Tutu",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Luke Cundle",
+              "jersey": "25",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Casper de Norre",
+              "jersey": "24",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jenson Metcalfe",
+              "jersey": "14",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Josh Coburn",
+              "jersey": "19",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Camiel Neghli",
+              "jersey": "10",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mark Sykes",
+              "jersey": "17",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ryan Leonard",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Taïryk Arconte",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Max Crocombe",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Romain Esse",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kyrell Lisbie",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Mathis Servais",
+              "jersey": "8",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Tristan Crama",
+              "jersey": "4",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Lyndon Dykes",
+              "jersey": "13",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Derek Mazou-Sacko",
+              "jersey": "49",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "401875483",
+      "league": "Eerste Divisie",
+      "status": "FINISHED",
+      "minute": "FT",
+      "kickoff_wib": "Sab, 12 Des • 02:00 WIB",
+      "timestamp": 1797015600,
+      "home_team": {
+        "name": "Jong Ajax",
+        "short": "JAJ",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10597.png",
+        "color": "#DF1B27",
+        "score": 4
+      },
+      "away_team": {
+        "name": "Maastricht",
+        "short": "MVV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3730.png",
+        "color": "#C60000",
+        "score": 1
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Jong Ajax",
+          "side": "home",
+          "status": "Tidak Masuk Skuad"
+        }
+      ],
+      "details": {
+        "venue": "Sportpark De Toekomst, Amsterdam-Duivendrecht",
+        "events": [
+          {
+            "kind": "goal",
+            "minute": "29'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "34'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "goal",
+            "minute": "39'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "sub",
+            "minute": "45'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "goal",
+            "minute": "55'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "67'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "68'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "68'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "70'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "71'",
+            "player": "",
+            "side": "home",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "goal",
+            "minute": "74'",
+            "player": "",
+            "side": "home",
+            "label": "Goal"
+          },
+          {
+            "kind": "sub",
+            "minute": "75'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "75'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "yellow_card",
+            "minute": "79'",
+            "player": "",
+            "side": "away",
+            "label": "Yellow Card"
+          },
+          {
+            "kind": "sub",
+            "minute": "81'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "81'",
+            "player": "",
+            "side": "home",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "82'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "sub",
+            "minute": "82'",
+            "player": "",
+            "side": "away",
+            "label": "Substitution"
+          },
+          {
+            "kind": "goal",
+            "minute": "83'",
+            "player": "",
+            "side": "away",
+            "label": "Goal"
+          },
+          {
+            "kind": "red_card",
+            "minute": "84'",
+            "player": "",
+            "side": "away",
+            "label": "Red Card"
+          }
+        ],
+        "stats": [
+          {
+            "label": "Penguasaan Bola",
+            "home": "64.2%",
+            "away": "35.8%"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "14",
+            "away": "8"
+          },
+          {
+            "label": "Tembakan ke Gawang",
+            "home": "8",
+            "away": "3"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "5",
+            "away": "7"
+          },
+          {
+            "label": "Pelanggaran",
+            "home": "12",
+            "away": "16"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "1",
+            "away": "2"
+          }
+        ],
+        "lineups": {
+          "home": [
+            {
+              "name": "Charlie Setford",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Marvyn Muzungu",
+              "jersey": "4",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Gerónimo Spina",
+              "jersey": "3",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Fouad Zahouani",
+              "jersey": "5",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Avery Appiah",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mark Verkuijl",
+              "jersey": "6",
+              "pos": "CM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tijn Peters",
+              "jersey": "8",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jano Monserrate",
+              "jersey": "10",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Levi Acheampong",
+              "jersey": "9",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Pharell Nash",
+              "jersey": "11",
+              "pos": "LF",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jan Faberski",
+              "jersey": "7",
+              "pos": "RF",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jeshurun Simeon",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Leo Salazar Hinojosa",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Abdoulaye Camara",
+              "jersey": "19",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Luca Messori",
+              "jersey": "25",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Paulo Silva",
+              "jersey": "24",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Nafairon Landvreugd",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Valentijn Van Der Velde",
+              "jersey": "12",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jahyendrow Amour",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Mylo Van Der Lans",
+              "jersey": "17",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jinairo Johnson",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Aymean El Hani",
+              "jersey": "30",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Luuk Beekman",
+              "jersey": "16",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Hugo Wentges",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sven Bouland",
+              "jersey": "22",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Finn Dicke",
+              "jersey": "6",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sil Van Der Wegen",
+              "jersey": "17",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yaël Liesdek",
+              "jersey": "25",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Lennerd Daneels",
+              "jersey": "7",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mika Luijendijk",
+              "jersey": "19",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Elias Sierra",
+              "jersey": "18",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Thijme Verheijen",
+              "jersey": "11",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Noa El Hamdaoui",
+              "jersey": "24",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Delano Asante",
+              "jersey": "21",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Olivier Dumont",
+              "jersey": "10",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Stan Van Dessel",
+              "jersey": "8",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Samy Moumni",
+              "jersey": "34",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Victor Goffings",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Robert Klaasen",
+              "jersey": "16",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sep Van Der Heijden",
+              "jersey": "12",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tristan Bomble",
+              "jersey": "33",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Onesime Zimuangana",
+              "jersey": "29",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Wout Coomans",
+              "jersey": "3",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Naïm Matoug",
+              "jersey": "27",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
               "is_indo": false
             }
           ]
