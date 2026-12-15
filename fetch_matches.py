@@ -21,6 +21,16 @@ DOMESTIC_LEAGUES = {
     "eng.2": "Championship",
 }
 
+# Kompetisi tambahan (Piala Domestik & Antarklub Eropa) agar jadwal semusim tidak terpotong limit ESPN
+EXTRA_COMPETITIONS = {
+    "ned": ["ned.cup", "uefa.champions", "uefa.europa", "uefa.europa.conf"],
+    "ita": ["ita.coppa", "uefa.champions", "uefa.europa", "uefa.europa.conf"],
+    "ger": ["ger.dfb_pokal", "uefa.champions", "uefa.europa", "uefa.europa.conf"],
+    "esp": ["esp.copa_del_rey", "uefa.champions", "uefa.europa", "uefa.europa.conf"],
+    "fra": ["fra.coupe_de_france", "uefa.champions", "uefa.europa", "uefa.europa.conf"],
+    "eng": ["eng.fa", "eng.league_cup"],
+}
+
 # Mapping kata kunci nama klub -> daftar pemain Indonesia / klub pantauan
 TRACKED_CLUBS = {
     "como": ["COMO"],
@@ -52,7 +62,6 @@ def normalize_text(text: str) -> str:
 
 def find_indo_players(team_name: str) -> list[str]:
     clean_name = normalize_text(team_name)
-    # Abaikan tim cadangan/U-21 (misal: Jong Ajax)
     if clean_name.startswith("jong "):
         return []
     for keyword, players in TRACKED_CLUBS.items():
@@ -83,14 +92,13 @@ def load_existing_cache() -> dict:
 
 def fetch_standings_and_teams() -> tuple[dict, dict]:
     """Mengambil klasemen terkini & daftar ID tim yang dipantau dari liga domestik."""
-    ranks = {}          # team_id -> int rank
-    tracked_teams = {}  # team_id -> {"league": league_code, "name": team_name}
+    ranks = {}
+    tracked_teams = {}
 
     def fetch_league_info(league_code: str):
         local_ranks = {}
         local_teams = {}
 
-        # 1. Ambil daftar tim untuk menemukan ESPN team_id klub yang dipantau
         teams_url = f"https://site.api.espn.com/apis/site/v2/sports/soccer/{league_code}/teams"
         try:
             res = requests.get(teams_url, headers=HEADERS, timeout=15)
@@ -110,7 +118,6 @@ def fetch_standings_and_teams() -> tuple[dict, dict]:
         except Exception as e:
             print(f"[WARN] Gagal ambil daftar tim {league_code}: {e}")
 
-        # 2. Ambil klasemen terkini
         standings_url = f"https://site.api.espn.com/apis/v2/sports/soccer/{league_code}/standings"
         try:
             res = requests.get(standings_url, headers=HEADERS, timeout=15)
@@ -139,24 +146,29 @@ def fetch_standings_and_teams() -> tuple[dict, dict]:
     return ranks, tracked_teams
 
 
-def fetch_team_full_schedule(team_id: str) -> list[dict]:
-    """Mengambil seluruh pertandingan semusim di semua kompetisi (Liga, UCL, UEL, Piala Domestik)."""
+def fetch_team_full_schedule(team_id: str, domestic_league: str) -> list[dict]:
+    """Mengambil jadwal lengkap semusim per kompetisi agar tidak terpotong limit default ESPN."""
     events_by_id = {}
-    urls = [
-        f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{team_id}/schedule",
-        f"https://site.api.espn.com/apis/site/v2/sports/soccer/all/teams/{team_id}/schedule?fixture=true",
-    ]
+    country_prefix = domestic_league.split(".")[0]
+    comp_slugs = [domestic_league, "all"] + EXTRA_COMPETITIONS.get(country_prefix, [])
+
+    urls = []
+    for slug in comp_slugs:
+        urls.append(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams/{team_id}/schedule?season=2026")
+        urls.append(f"https://site.api.espn.com/apis/site/v2/sports/soccer/{slug}/teams/{team_id}/schedule?fixture=true")
+
     for url in urls:
         try:
-            res = requests.get(url, headers=HEADERS, timeout=15)
+            res = requests.get(url, headers=HEADERS, timeout=12)
             if res.status_code == 200:
                 data = res.json()
                 for ev in data.get("events", []):
                     eid = str(ev.get("id", ""))
                     if eid:
                         events_by_id[eid] = ev
-        except Exception as e:
-            print(f"[WARN] Gagal ambil jadwal tim {team_id}: {e}")
+        except Exception:
+            pass
+
     return list(events_by_id.values())
 
 
@@ -202,7 +214,7 @@ def fetch_match_details(event_id: str, home_id: str, away_id: str, indo_players:
         vname = venue.get("fullName", "")
         details_out["venue"] = f"{vname}, {city}".strip(", ")
 
-    # 2. Timeline Kejadian (Gol, Kartu, Pergantian)
+    # 2. Timeline Kejadian
     for ev in data.get("keyEvents", []):
         ev_type = ev.get("type", {}).get("type", "")
         text = ev.get("text", "")
@@ -334,8 +346,8 @@ def fetch_all():
     raw_events = {}
     with ThreadPoolExecutor(max_workers=11) as ex:
         futures = [
-            ex.submit(fetch_team_full_schedule, tid)
-            for tid in tracked_teams.keys()
+            ex.submit(fetch_team_full_schedule, tid, info["league"])
+            for tid, info in tracked_teams.items()
         ]
         for fut in futures:
             for ev in fut.result():
@@ -373,7 +385,6 @@ def fetch_all():
         if not home_players and not away_players:
             continue
 
-        # Deteksi kompetisi & apakah termasuk liga domestik
         league_obj = ev.get("league", {}) or comp.get("league", {})
         season_obj = ev.get("season", {})
         league_slug = league_obj.get("slug") or season_obj.get("slug") or ""
@@ -389,7 +400,6 @@ def fetch_all():
             or normalize_text(league_name) in domestic_names_norm
         )
 
-        # Status pertandingan
         status_obj = comp.get("status", {}).get("type", {})
         state = status_obj.get("state", "pre")
         if state == "in":
@@ -445,7 +455,6 @@ def fetch_all():
             },
         }
 
-        # Incremental cache: gunakan cache jika laga sudah FINISHED dan rinciannya sudah pernah ditarik
         cached = existing_cache.get(eid)
         dt_match = datetime.fromisoformat(date_iso.replace("Z", "+00:00"))
         hours_diff = (dt_match - now_utc).total_seconds() / 3600.0
