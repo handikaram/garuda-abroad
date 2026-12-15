@@ -35,25 +35,14 @@
         </div>
       </div>
 
-      <!-- Bar Navigasi Pemain dengan Tombol Panah Geser -->
-      <div class="relative flex items-center mt-4">
-        <button id="scroll-left-btn" onclick="scrollPlayers(-240)"
-                aria-label="Geser kiri"
-                class="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-white border border-gray-300 shadow-sm text-gray-600 hover:bg-gray-100 hover:text-gray-900 mr-1.5 shrink-0 transition disabled:opacity-30 disabled:pointer-events-none">
-          ‹
-        </button>
-
-        <div id="player-tabs"
-             onscroll="updateScrollButtons()"
-             class="flex items-center gap-2 overflow-x-auto no-scrollbar scroll-smooth py-1 flex-1">
-          <!-- Diisi via JS -->
-        </div>
-
-        <button id="scroll-right-btn" onclick="scrollPlayers(240)"
-                aria-label="Geser kanan"
-                class="hidden md:flex items-center justify-center w-7 h-7 rounded-full bg-white border border-gray-300 shadow-sm text-gray-600 hover:bg-gray-100 hover:text-gray-900 ml-1.5 shrink-0 transition disabled:opacity-30 disabled:pointer-events-none">
-          ›
-        </button>
+            <!-- Dropdown Filter Pemain / Klub -->
+      <div class="mt-4">
+        <select id="player-select"
+                onchange="selectPlayer(this.value)"
+                aria-label="Pilih Pemain atau Klub"
+                class="w-full md:w-72 px-3.5 py-2 text-xs md:text-sm font-medium text-gray-800 bg-gray-50 border border-gray-300 rounded-xl focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 cursor-pointer">
+          <option value="Semua Pemain">Semua Pemain & Klub</option>
+        </select>
       </div>
     </div>
 
@@ -124,34 +113,19 @@
     let activeModalMatch = null;
     let activeModalSubTab = 'summary';
 
-    const PLAYER_PRIORITY = [
-      'Semua Pemain',
-      'COMO',
-      'Jay Idzes',
-      'Kevin Diks',
-      'Emil Audero',
-      'Calvin Verdonk',
-      'Hubner & Ole',
-      'Maarten Paes',
-      'Nathan Tjoe-A-On'
-    ];
-
-
-    async function init() {
+        async function init() {
       try {
         const res = await fetch(`data/matches.json?v=${Date.now()}`);
         const data = await res.json();
         allMatches = data.matches || [];
         document.getElementById('last-updated').textContent = `Update: ${data.updated_at || '-'}`;
 
-        // Otomatis pindah ke tab Live jika ada pertandingan berlangsung, selain itu ke Selesai
         const hasLive = allMatches.some(m => m.status === 'LIVE');
         currentTab = hasLive ? 'LIVE' : 'FINISHED';
 
         renderPlayerTabs();
         updateTabCounts();
         setStatusTab(currentTab);
-        setupHorizontalWheelScroll();
       } catch (err) {
         document.getElementById('match-grid').innerHTML =
           `<div class="col-span-2 p-8 text-center text-sm text-red-600">Gagal memuat data pertandingan.</div>`;
@@ -168,9 +142,13 @@
 
     function renderPlayerTabs() {
       const discovered = new Set();
+      let hasComo = false;
+
       allMatches.forEach(m => {
         m.indo_players.forEach(p => {
-          if (p.name === 'Justin Hubner' || p.name === 'Ole Romeny') {
+          if (p.name === 'COMO') {
+            hasComo = true;
+          } else if (p.name === 'Justin Hubner' || p.name === 'Ole Romeny') {
             discovered.add('Hubner & Ole');
           } else {
             discovered.add(p.name);
@@ -178,61 +156,27 @@
         });
       });
 
-      const orderedPlayers = [];
-      PLAYER_PRIORITY.forEach(name => {
-        if (name === 'Semua Pemain' || discovered.has(name)) {
-          orderedPlayers.push(name);
-          discovered.delete(name);
-        }
-      });
-      // Sisanya (Dean James, Mees Hilgers, Elkan Baggott, dll.)
-      Array.from(discovered).sort().forEach(name => orderedPlayers.push(name));
+      // Urutan: Semua Pemain -> COMO -> Pemain diurutkan sesuai abjad (A-Z)
+      const orderedOptions = ['Semua Pemain'];
+      if (hasComo) orderedOptions.push('COMO');
+      Array.from(discovered).sort((a, b) => a.localeCompare(b)).forEach(name => orderedOptions.push(name));
 
-      const container = document.getElementById('player-tabs');
-      container.innerHTML = orderedPlayers.map(name => {
-        const active = selectedPlayer === name;
-        // BARIS BARU:
-        const label = (name === 'Semua Pemain' || name === 'COMO') ? name : `🇮🇩 ${name}`;
-        return `
-          <button onclick="selectPlayer('${name.replace(/'/g, "\\'")}')"
-                  class="px-3.5 py-1.5 rounded-full text-xs font-medium whitespace-nowrap border transition shrink-0 ${
-                    active
-                      ? 'bg-blue-600 text-white border-blue-600 shadow-xs'
-                      : 'bg-gray-50 text-gray-700 border-gray-200 hover:bg-gray-100'
-                  }">
-            ${label}
-          </button>
-        `;
+      const selectEl = document.getElementById('player-select');
+      selectEl.innerHTML = orderedOptions.map(name => {
+        const label = name === 'Semua Pemain'
+          ? 'Semua Pemain & Klub'
+          : (name === 'COMO' ? 'COMO' : `🇮🇩 ${name}`);
+        return `<option value="${name}" ${selectedPlayer === name ? 'selected' : ''}>${label}</option>`;
       }).join('');
-
-      setTimeout(updateScrollButtons, 50);
     }
 
-    function scrollPlayers(offset) {
-      const container = document.getElementById('player-tabs');
-      container.scrollBy({ left: offset, behavior: 'smooth' });
+    function selectPlayer(name) {
+      selectedPlayer = name;
+      visibleLimit = 20;
+      updateTabCounts();
+      renderMatches();
     }
 
-    function updateScrollButtons() {
-      const el = document.getElementById('player-tabs');
-      const leftBtn = document.getElementById('scroll-left-btn');
-      const rightBtn = document.getElementById('scroll-right-btn');
-      if (!el || !leftBtn || !rightBtn) return;
-
-      leftBtn.disabled = el.scrollLeft <= 2;
-      rightBtn.disabled = el.scrollLeft + el.clientWidth >= el.scrollWidth - 2;
-    }
-
-    function setupHorizontalWheelScroll() {
-      const el = document.getElementById('player-tabs');
-      el.addEventListener('wheel', (e) => {
-        if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) {
-          e.preventDefault();
-          el.scrollLeft += e.deltaY;
-        }
-      }, { passive: false });
-      window.addEventListener('resize', updateScrollButtons);
-    }
 
     function selectPlayer(name) {
       selectedPlayer = name;
@@ -288,7 +232,43 @@
 
     function renderRankBadge(team, isDomestic) {
       if (!isDomestic || !team.rank) return '';
-      return `<span class="text-[11px] font-normal text-gray-400 ml-1">#${team.rank}</span>`;
+      return `<span class="text-[11px] font-normal opacity-75 ml-1">#${team.rank}</span>`;
+    }
+
+    // Pewarnaan nama klub tim pemain Indonesia saat laga selesai:
+    // Hijau = Menang, Merah = Kalah, Biru = Imbang
+    function getClubOutcomeClass(match, side, isWinner) {
+      const hasTrackedSide = match.indo_players.some(p => p.side === side);
+      if (match.status === 'FINISHED' && hasTrackedSide && match.home_team.score !== null && match.away_team.score !== null) {
+        const h = match.home_team.score;
+        const a = match.away_team.score;
+        const isDraw = h === a;
+        const didWin = (side === 'home' && h > a) || (side === 'away' && a > h);
+
+        if (didWin) {
+          return 'px-1.5 py-0.5 rounded-md border font-semibold bg-emerald-50 text-emerald-700 border-emerald-200';
+        }
+        if (isDraw) {
+          return 'px-1.5 py-0.5 rounded-md border font-semibold bg-blue-50 text-blue-700 border-blue-200';
+        }
+        return 'px-1.5 py-0.5 rounded-md border font-semibold bg-red-50 text-red-700 border-red-200';
+      }
+      return isWinner ? 'font-semibold text-gray-900' : 'text-gray-700';
+    }
+
+    // Pewarnaan badge status pemain:
+    // Hijau = Starter / Masuk Pengganti, Biru = Cadangan, Merah = Tidak Masuk Skuad, Abu-abu = Belum Rilis
+    function getPlayerStatusBadgeClass(status) {
+      if (status === 'Starter' || status === 'Masuk Pengganti') {
+        return 'bg-emerald-50 text-emerald-700 border-emerald-200';
+      }
+      if (status === 'Cadangan') {
+        return 'bg-blue-50 text-blue-700 border-blue-200';
+      }
+      if (status === 'Tidak Masuk Skuad') {
+        return 'bg-red-50 text-red-700 border-red-200';
+      }
+      return 'bg-gray-100 text-gray-500 border-gray-200';
     }
 
     function renderMatches() {
@@ -298,13 +278,11 @@
         return matchTab && matchPlayer;
       });
 
-      // Urutkan: Selesai dari terbaru; Mendatang dari terdekat
       if (currentTab === 'FINISHED') {
         filtered.sort((a, b) => b.kickoff_ts - a.kickoff_ts);
       } else if (currentTab === 'UPCOMING' || currentTab === 'LIVE') {
         filtered.sort((a, b) => a.kickoff_ts - b.kickoff_ts);
       } else {
-        // Tab Semua: Live paling atas, lalu Mendatang terdekat, lalu Selesai terbaru
         filtered.sort((a, b) => b.kickoff_ts - a.kickoff_ts);
       }
 
@@ -338,6 +316,9 @@
         const matchQuery = `${m.home_team.name} vs ${m.away_team.name}`;
         const matchSearchUrl = `https://www.google.com/search?q=${encodeURIComponent(matchQuery)}`;
 
+        const homeClubClass = getClubOutcomeClass(m, 'home', homeWin);
+        const awayClubClass = getClubOutcomeClass(m, 'away', awayWin);
+
         return `
           <div onclick="openMatchModal('${m.id}')" class="p-4 hover:bg-blue-50/40 cursor-pointer transition flex flex-col justify-between ${borderClass}">
             <!-- Baris Atas: Hyperlink Liga -->
@@ -356,13 +337,13 @@
               ` : `<span class="text-gray-400">Rincian ›</span>`}
             </div>
 
-            <!-- Baris Tengah: Tim, Peringkat Domestik & Skor -->
+            <!-- Baris Tengah: Tim, Warna Hasil Klub, Peringkat Domestik & Skor -->
             <div class="flex items-center justify-between gap-3">
               <div class="flex-1 space-y-2 min-w-0">
                 <div class="flex items-center justify-between gap-2">
-                  <div class="flex items-center gap-2.5 min-w-0">
+                  <div class="flex items-center gap-2 min-w-0">
                     ${renderTeamLogo(m.home_team)}
-                    <span class="text-sm truncate ${homeWin ? 'font-semibold text-gray-900' : 'text-gray-700'}">
+                    <span class="text-sm truncate ${homeClubClass}">
                       ${m.home_team.name}${renderRankBadge(m.home_team, m.is_domestic)}
                     </span>
                   </div>
@@ -372,9 +353,9 @@
                 </div>
 
                 <div class="flex items-center justify-between gap-2">
-                  <div class="flex items-center gap-2.5 min-w-0">
+                  <div class="flex items-center gap-2 min-w-0">
                     ${renderTeamLogo(m.away_team)}
-                    <span class="text-sm truncate ${awayWin ? 'font-semibold text-gray-900' : 'text-gray-700'}">
+                    <span class="text-sm truncate ${awayClubClass}">
                       ${m.away_team.name}${renderRankBadge(m.away_team, m.is_domestic)}
                     </span>
                   </div>
@@ -406,13 +387,7 @@
                       </span>
                     `;
                   }
-                  const isAbsent = p.status === 'Tidak Masuk Skuad';
-                  const isPlaying = p.status === 'Starter' || p.status === 'Masuk Pengganti';
-                  const badgeStyle = isAbsent
-                    ? 'bg-gray-100 text-gray-500 border-gray-200'
-                    : isPlaying
-                      ? 'bg-emerald-50 text-emerald-700 border-emerald-200'
-                      : 'bg-red-50 text-red-700 border-red-100';
+                  const badgeStyle = getPlayerStatusBadgeClass(p.status);
                   return `
                     <span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md text-[11px] border font-medium ${badgeStyle}">
                       🇮🇩 ${p.name} <span class="opacity-75 font-normal">• ${p.status}</span>
