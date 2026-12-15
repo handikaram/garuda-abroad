@@ -165,7 +165,7 @@
       selectEl.innerHTML = orderedOptions.map(name => {
         const label = name === 'Semua Pemain'
           ? 'Semua Pemain & Klub'
-          : (name === 'COMO' ? 'COMO' : `🇮🇩 ${name}`);
+          : (name === 'COMO' ? 'COMO' : `${name}`);
         return `<option value="${name}" ${selectedPlayer === name ? 'selected' : ''}>${label}</option>`;
       }).join('');
     }
