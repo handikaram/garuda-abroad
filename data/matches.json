@@ -1,5 +1,5 @@
 {
-  "updated_at": "15 Dec 2026, 14:17 WIB",
+  "updated_at": "16 Dec 2026, 10:25 WIB",
   "total_matches": 448,
   "matches": [
     {
@@ -119864,7 +119864,7 @@
             "clock": "71'",
             "kind": "sub",
             "side": "away",
-            "player": "Sékou Sylla",
+            "player": "Sekou Sylla",
             "text": "Substitution, ADO Den Haag. Sékou Sylla replaces Matteo Waem."
           },
           {
@@ -120193,7 +120193,7 @@
               "is_indo": false
             },
             {
-              "name": "Sékou Sylla",
+              "name": "Sekou Sylla",
               "jersey": "18",
               "pos": "SUB",
               "starter": false,
@@ -122347,8 +122347,8 @@
       "is_domestic": false,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Sab, 9 Jan 2027 • 22:00 WIB",
-      "kickoff_ts": 1799506800,
+      "kickoff_wib": "Sab, 9 Jan 2027 • 02:30 WIB",
+      "kickoff_ts": 1799436600,
       "home_team": {
         "id": "376",
         "name": "Southampton",
@@ -122821,6 +122821,49 @@
       }
     },
     {
+      "id": "401874846",
+      "league": "Serie A",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 16 Jan 2027 • 21:00 WIB",
+      "kickoff_ts": 1800108000,
+      "home_team": {
+        "id": "2925",
+        "name": "Cagliari",
+        "short": "CAG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
+        "score": null,
+        "rank": 12
+      },
+      "away_team": {
+        "id": "2572",
+        "name": "Como",
+        "short": "COMO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
+        "score": null,
+        "rank": 5
+      },
+      "indo_players": [
+        {
+          "name": "COMO",
+          "club": "Como",
+          "side": "away",
+          "status": "Klub"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401884668",
       "league": "Bundesliga",
       "is_domestic": true,
@@ -123042,6 +123085,49 @@
       }
     },
     {
+      "id": "401874818",
+      "league": "Serie A",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 17 Jan 2027 • 21:00 WIB",
+      "kickoff_ts": 1800194400,
+      "home_team": {
+        "id": "3997",
+        "name": "Sassuolo",
+        "short": "SAS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "score": null,
+        "rank": 17
+      },
+      "away_team": {
+        "id": "4007",
+        "name": "Monza",
+        "short": "MON",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
+        "score": null,
+        "rank": 14
+      },
+      "indo_players": [
+        {
+          "name": "Jay Idzes",
+          "club": "Sassuolo",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401875447",
       "league": "Eredivisie",
       "is_domestic": true,
@@ -123112,92 +123198,6 @@
         {
           "name": "Emil Audero",
           "club": "Rayo Vallecano",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401874846",
-      "league": "Serie A",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Sen, 18 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1800216000,
-      "home_team": {
-        "id": "2925",
-        "name": "Cagliari",
-        "short": "CAG",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2925.png",
-        "score": null,
-        "rank": 12
-      },
-      "away_team": {
-        "id": "2572",
-        "name": "Como",
-        "short": "COMO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2572.png",
-        "score": null,
-        "rank": 5
-      },
-      "indo_players": [
-        {
-          "name": "COMO",
-          "club": "Como",
-          "side": "away",
-          "status": "Klub"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401874818",
-      "league": "Serie A",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Sen, 18 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1800216000,
-      "home_team": {
-        "id": "3997",
-        "name": "Sassuolo",
-        "short": "SAS",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-        "score": null,
-        "rank": 17
-      },
-      "away_team": {
-        "id": "4007",
-        "name": "Monza",
-        "short": "MON",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/4007.png",
-        "score": null,
-        "rank": 14
-      },
-      "indo_players": [
-        {
-          "name": "Jay Idzes",
-          "club": "Sassuolo",
           "side": "home",
           "status": "Belum Rilis"
         }
@@ -123607,6 +123607,49 @@
       }
     },
     {
+      "id": "401875022",
+      "league": "Serie A",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 24 Jan 2027 • 18:30 WIB",
+      "kickoff_ts": 1800790200,
+      "home_team": {
+        "id": "109",
+        "name": "Fiorentina",
+        "short": "FIO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "score": null,
+        "rank": 16
+      },
+      "away_team": {
+        "id": "3997",
+        "name": "Sassuolo",
+        "short": "SAS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "score": null,
+        "rank": 17
+      },
+      "indo_players": [
+        {
+          "name": "Jay Idzes",
+          "club": "Sassuolo",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401875669",
       "league": "Eredivisie",
       "is_domestic": true,
@@ -123650,56 +123693,13 @@
       }
     },
     {
-      "id": "401882723",
-      "league": "LaLiga",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Sen, 25 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1800820800,
-      "home_team": {
-        "id": "3751",
-        "name": "Elche",
-        "short": "ELC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
-        "score": null,
-        "rank": 19
-      },
-      "away_team": {
-        "id": "101",
-        "name": "Rayo Vallecano",
-        "short": "RAY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "score": null,
-        "rank": 14
-      },
-      "indo_players": [
-        {
-          "name": "Emil Audero",
-          "club": "Rayo Vallecano",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401874804",
       "league": "Serie A",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Sen, 25 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1800820800,
+      "kickoff_wib": "Min, 24 Jan 2027 • 21:00 WIB",
+      "kickoff_ts": 1800799200,
       "home_team": {
         "id": "2572",
         "name": "Como",
@@ -123736,33 +123736,33 @@
       }
     },
     {
-      "id": "401875022",
-      "league": "Serie A",
+      "id": "401882723",
+      "league": "LaLiga",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
       "kickoff_wib": "Sen, 25 Jan 2027 • 03:00 WIB",
       "kickoff_ts": 1800820800,
       "home_team": {
-        "id": "109",
-        "name": "Fiorentina",
-        "short": "FIO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "id": "3751",
+        "name": "Elche",
+        "short": "ELC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3751.png",
         "score": null,
-        "rank": 16
+        "rank": 19
       },
       "away_team": {
-        "id": "3997",
-        "name": "Sassuolo",
-        "short": "SAS",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "id": "101",
+        "name": "Rayo Vallecano",
+        "short": "RAY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
         "score": null,
-        "rank": 17
+        "rank": 14
       },
       "indo_players": [
         {
-          "name": "Jay Idzes",
-          "club": "Sassuolo",
+          "name": "Emil Audero",
+          "club": "Rayo Vallecano",
           "side": "away",
           "status": "Belum Rilis"
         }
