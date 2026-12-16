@@ -1,5 +1,5 @@
 {
-  "updated_at": "16 Dec 2026, 10:25 WIB",
+  "updated_at": "16 Dec 2026, 22:00 WIB",
   "total_matches": 448,
   "matches": [
     {
@@ -122385,6 +122385,49 @@
       }
     },
     {
+      "id": "401882743",
+      "league": "LaLiga",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 9 Jan 2027 • 22:15 WIB",
+      "kickoff_ts": 1799507700,
+      "home_team": {
+        "id": "90",
+        "name": "Deportivo",
+        "short": "DEP",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
+        "score": null,
+        "rank": 11
+      },
+      "away_team": {
+        "id": "101",
+        "name": "Rayo Vallecano",
+        "short": "RAY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
+        "score": null,
+        "rank": 14
+      },
+      "indo_players": [
+        {
+          "name": "Emil Audero",
+          "club": "Rayo Vallecano",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401884687",
       "league": "Bundesliga",
       "is_domestic": true,
@@ -122590,49 +122633,6 @@
         {
           "name": "Dean James",
           "club": "Go Ahead Eagles",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401882743",
-      "league": "LaLiga",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Sen, 11 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1799611200,
-      "home_team": {
-        "id": "90",
-        "name": "Deportivo",
-        "short": "DEP",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/90.png",
-        "score": null,
-        "rank": 11
-      },
-      "away_team": {
-        "id": "101",
-        "name": "Rayo Vallecano",
-        "short": "RAY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/101.png",
-        "score": null,
-        "rank": 14
-      },
-      "indo_players": [
-        {
-          "name": "Emil Audero",
-          "club": "Rayo Vallecano",
           "side": "away",
           "status": "Belum Rilis"
         }
