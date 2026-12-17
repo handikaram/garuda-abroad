@@ -1,5 +1,5 @@
 {
-  "updated_at": "17 Dec 2026, 19:15 WIB",
+  "updated_at": "18 Dec 2026, 01:48 WIB",
   "total_matches": 448,
   "matches": [
     {
@@ -121410,8 +121410,8 @@
         }
       ],
       "details": {
-        "fetched": false,
-        "venue": "",
+        "fetched": true,
+        "venue": "Johan Cruijff Arena, Amsterdam",
         "events": [],
         "stats": [],
         "lineups": {
