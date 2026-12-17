@@ -1,5 +1,5 @@
 {
-  "updated_at": "18 Dec 2026, 01:48 WIB",
+  "updated_at": "18 Dec 2026, 06:18 WIB",
   "total_matches": 448,
   "matches": [
     {
@@ -121381,7 +121381,7 @@
       "id": "401915731",
       "league": "UEFA Conference League",
       "is_domestic": false,
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "minute": "",
       "kickoff_wib": "Jum, 18 Des 2026 • 03:00 WIB",
       "kickoff_ts": 1797537600,
@@ -121390,7 +121390,7 @@
         "name": "Ajax Amsterdam",
         "short": "AJA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
+        "score": 1,
         "rank": null
       },
       "away_team": {
@@ -121398,7 +121398,7 @@
         "name": "Getafe",
         "short": "GET",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2922.png",
-        "score": null,
+        "score": 2,
         "rank": null
       },
       "indo_players": [
@@ -121406,17 +121406,546 @@
           "name": "Maarten Paes",
           "club": "Ajax Amsterdam",
           "side": "home",
-          "status": "Belum Rilis"
+          "status": "Cadangan"
         }
       ],
       "details": {
         "fetched": true,
         "venue": "Johan Cruijff Arena, Amsterdam",
-        "events": [],
-        "stats": [],
+        "events": [
+          {
+            "clock": "4'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Sebastián Boselli",
+            "text": "Sebastián Boselli (Getafe) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "5'",
+            "kind": "red",
+            "side": "home",
+            "player": "Tolu Arokodare",
+            "text": "Tolu Arokodare (Ajax) is shown the red card for violent conduct."
+          },
+          {
+            "clock": "21'",
+            "kind": "goal",
+            "side": "home",
+            "player": "Aaron Bouwman",
+            "text": "Goal! Ajax 1, Getafe 0. Aaron Bouwman (Ajax) right footed shot from outside the box to the bottom right corner. Assisted by Sofyan Amrabat."
+          },
+          {
+            "clock": "25'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Mario Martín",
+            "text": "Mario Martín (Getafe) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "28'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Abdel Abqar",
+            "text": "Abdel Abqar (Getafe) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "35'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Johan Mojica",
+            "text": "Substitution, Getafe. Johan Mojica replaces Abdel Abqar."
+          },
+          {
+            "clock": "45'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Martín Satriano",
+            "text": "Substitution, Getafe. Martín Satriano replaces Davinchi."
+          },
+          {
+            "clock": "62'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Abdellah Ouazane",
+            "text": "Substitution, Ajax. Abdellah Ouazane replaces Oscar Gloukh."
+          },
+          {
+            "clock": "62'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Anton Gaaei",
+            "text": "Substitution, Ajax. Anton Gaaei replaces Viktor Tsygankov."
+          },
+          {
+            "clock": "69'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Alberto Risco",
+            "text": "Substitution, Getafe. Alberto Risco replaces Francho Serrano."
+          },
+          {
+            "clock": "71'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Davy Klaassen",
+            "text": "Substitution, Ajax. Davy Klaassen replaces Julian Brandt."
+          },
+          {
+            "clock": "72'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Mohamed Abdalla",
+            "text": "Substitution, Ajax. Mohamed Abdalla replaces Rayane Bounida."
+          },
+          {
+            "clock": "81'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Borja Mayoral",
+            "text": "Substitution, Getafe. Borja Mayoral replaces Iván Azón."
+          },
+          {
+            "clock": "83'",
+            "kind": "goal",
+            "side": "away",
+            "player": "Alberto Risco",
+            "text": "Goal! Ajax 1, Getafe 1. Alberto Risco (Getafe) left footed shot from the centre of the box to the bottom left corner. Assisted by Andrés García."
+          },
+          {
+            "clock": "87'",
+            "kind": "goal",
+            "side": "away",
+            "player": "Zaid Romero",
+            "text": "Goal! Ajax 1, Getafe 2. Zaid Romero (Getafe) header from very close range to the top right corner. Assisted by Borja Mayoral following a corner."
+          },
+          {
+            "clock": "88'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Marcos Leonardo",
+            "text": "Substitution, Ajax. Marcos Leonardo replaces Thilo Kehrer."
+          },
+          {
+            "clock": "88'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Zaid Romero",
+            "text": "Zaid Romero (Getafe) is shown the yellow card for excessive celebration."
+          },
+          {
+            "clock": "90'+2'",
+            "kind": "yellow",
+            "side": "home",
+            "player": "Lucas Rosa",
+            "text": "Lucas Rosa (Ajax) is shown the yellow card."
+          },
+          {
+            "clock": "90'+2'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Enes Ünal",
+            "text": "Enes Ünal (Getafe) is shown the yellow card."
+          }
+        ],
+        "stats": [
+          {
+            "label": "Pelanggaran",
+            "home": "9",
+            "away": "13"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "1",
+            "away": "5"
+          },
+          {
+            "label": "Kartu Merah",
+            "home": "1",
+            "away": "0"
+          },
+          {
+            "label": "Offside",
+            "home": "0",
+            "away": "3"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "2",
+            "away": "6"
+          },
+          {
+            "label": "Penguasaan Bola (%)",
+            "home": "49.9",
+            "away": "50.1"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "13",
+            "away": "30"
+          },
+          {
+            "label": "Tembakan Tepat Sasaran",
+            "home": "6",
+            "away": "9"
+          }
+        ],
         "lineups": {
-          "home": [],
-          "away": []
+          "home": [
+            {
+              "name": "Marc-André ter Stegen",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Aaron Bouwman",
+              "jersey": "30",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Thilo Kehrer",
+              "jersey": "6",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Youri Baas",
+              "jersey": "15",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Lucas Rosa",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sofyan Amrabat",
+              "jersey": "4",
+              "pos": "CM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Julian Brandt",
+              "jersey": "8",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rayane Bounida",
+              "jersey": "43",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tolu Arokodare",
+              "jersey": "99",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Oscar Gloukh",
+              "jersey": "10",
+              "pos": "LF",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Viktor Tsygankov",
+              "jersey": "11",
+              "pos": "RF",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Maarten Paes",
+              "jersey": "26",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Mohamed Abdalla",
+              "jersey": "67",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Diego Pugno",
+              "jersey": "49",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Abdellah Ouazane",
+              "jersey": "68",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Joeri Heerkens",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Simon Adingra",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Anton Gaaei",
+              "jersey": "3",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Caio Henrique",
+              "jersey": "12",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jofre Torrents",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Marcos Leonardo",
+              "jersey": "38",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Davy Klaassen",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "David Soria",
+              "jersey": "13",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Zaid Romero",
+              "jersey": "24",
+              "pos": "CD",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Abdel Abqar",
+              "jersey": "5",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nemanja Gudelj",
+              "jersey": "8",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Davinchi",
+              "jersey": "3",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Andrés García",
+              "jersey": "21",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mario Martín",
+              "jersey": "6",
+              "pos": "CM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sebastián Boselli",
+              "jersey": "15",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Francho Serrano",
+              "jersey": "16",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Enes Ünal",
+              "jersey": "19",
+              "pos": "CF-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ivan Azón",
+              "jersey": "20",
+              "pos": "CF-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sebastián Salazar Trujillo",
+              "jersey": "37",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Diego Ferrer",
+              "jersey": "35",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Johan Mojica",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Adrián Riquelme",
+              "jersey": "43",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alberto Risco",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Jirí Letácek",
+              "jersey": "1",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Saba Sazonov",
+              "jersey": "4",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Martín Satriano",
+              "jersey": "10",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Jean Ives Valou",
+              "jersey": "26",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Borja Mayoral",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Marcos Pachón Sánchez",
+              "jersey": "29",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ]
         }
       }
     },
