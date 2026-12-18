@@ -1,5 +1,5 @@
 {
-  "updated_at": "18 Dec 2026, 17:16 WIB",
+  "updated_at": "19 Dec 2026, 00:17 WIB",
   "total_matches": 448,
   "matches": [
     {
@@ -121982,8 +121982,8 @@
         }
       ],
       "details": {
-        "fetched": false,
-        "venue": "",
+        "fetched": true,
+        "venue": "711 Stadion, Velsen-Zuid",
         "events": [],
         "stats": [],
         "lineups": {
@@ -124437,6 +124437,49 @@
       }
     },
     {
+      "id": "401884647",
+      "league": "Bundesliga",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 30 Jan 2027 • 21:30 WIB",
+      "kickoff_ts": 1801319400,
+      "home_team": {
+        "id": "10388",
+        "name": "SV Elversberg",
+        "short": "ELV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
+        "score": null,
+        "rank": 8
+      },
+      "away_team": {
+        "id": "268",
+        "name": "Borussia Mönchengladbach",
+        "short": "BMG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "score": null,
+        "rank": 18
+      },
+      "indo_players": [
+        {
+          "name": "Kevin Diks",
+          "club": "Borussia Mönchengladbach",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401880552",
       "league": "Championship",
       "is_domestic": true,
@@ -124599,49 +124642,6 @@
         {
           "name": "Ole Romeny",
           "club": "Fortuna Sittard",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401884647",
-      "league": "Bundesliga",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 31 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1801339200,
-      "home_team": {
-        "id": "10388",
-        "name": "SV Elversberg",
-        "short": "ELV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/10388.png",
-        "score": null,
-        "rank": 8
-      },
-      "away_team": {
-        "id": "268",
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Kevin Diks",
-          "club": "Borussia Mönchengladbach",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -124842,6 +124842,49 @@
       }
     },
     {
+      "id": "401884642",
+      "league": "Bundesliga",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 6 Feb 2027 • 21:30 WIB",
+      "kickoff_ts": 1801924200,
+      "home_team": {
+        "id": "268",
+        "name": "Borussia Mönchengladbach",
+        "short": "BMG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "score": null,
+        "rank": 18
+      },
+      "away_team": {
+        "id": "126",
+        "name": "SC Freiburg",
+        "short": "SCF",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
+        "score": null,
+        "rank": 3
+      },
+      "indo_players": [
+        {
+          "name": "Kevin Diks",
+          "club": "Borussia Mönchengladbach",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401880536",
       "league": "Championship",
       "is_domestic": true,
@@ -124870,49 +124913,6 @@
           "name": "Elkan Baggott",
           "club": "Millwall",
           "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401884642",
-      "league": "Bundesliga",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 7 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1801944000,
-      "home_team": {
-        "id": "268",
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-        "score": null,
-        "rank": 18
-      },
-      "away_team": {
-        "id": "126",
-        "name": "SC Freiburg",
-        "short": "SCF",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
-        "score": null,
-        "rank": 3
-      },
-      "indo_players": [
-        {
-          "name": "Kevin Diks",
-          "club": "Borussia Mönchengladbach",
-          "side": "home",
           "status": "Belum Rilis"
         }
       ],
@@ -125143,6 +125143,49 @@
       }
     },
     {
+      "id": "401884632",
+      "league": "Bundesliga",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 13 Feb 2027 • 21:30 WIB",
+      "kickoff_ts": 1802529000,
+      "home_team": {
+        "id": "2950",
+        "name": "Mainz",
+        "short": "M05",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
+        "score": null,
+        "rank": 12
+      },
+      "away_team": {
+        "id": "268",
+        "name": "Borussia Mönchengladbach",
+        "short": "BMG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "score": null,
+        "rank": 18
+      },
+      "indo_players": [
+        {
+          "name": "Kevin Diks",
+          "club": "Borussia Mönchengladbach",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401875657",
       "league": "Eredivisie",
       "is_domestic": true,
@@ -125349,49 +125392,6 @@
           "name": "Nathan Tjoe-A-On",
           "club": "Willem II",
           "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401884632",
-      "league": "Bundesliga",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 14 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1802548800,
-      "home_team": {
-        "id": "2950",
-        "name": "Mainz",
-        "short": "M05",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2950.png",
-        "score": null,
-        "rank": 12
-      },
-      "away_team": {
-        "id": "268",
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Kevin Diks",
-          "club": "Borussia Mönchengladbach",
-          "side": "away",
           "status": "Belum Rilis"
         }
       ],
@@ -125769,49 +125769,6 @@
       }
     },
     {
-      "id": "401884624",
-      "league": "Bundesliga",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 21 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1803153600,
-      "home_team": {
-        "id": "268",
-        "name": "Borussia Mönchengladbach",
-        "short": "BMG",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
-        "score": null,
-        "rank": 18
-      },
-      "away_team": {
-        "id": "122",
-        "name": "FC Cologne",
-        "short": "KOE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
-        "score": null,
-        "rank": 11
-      },
-      "indo_players": [
-        {
-          "name": "Kevin Diks",
-          "club": "Borussia Mönchengladbach",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401876310",
       "league": "Ligue 1",
       "is_domestic": true,
@@ -125883,6 +125840,49 @@
           "name": "Elkan Baggott",
           "club": "Millwall",
           "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401884624",
+      "league": "Bundesliga",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 21 Feb 2027 • 21:30 WIB",
+      "kickoff_ts": 1803220200,
+      "home_team": {
+        "id": "268",
+        "name": "Borussia Mönchengladbach",
+        "short": "BMG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/268.png",
+        "score": null,
+        "rank": 18
+      },
+      "away_team": {
+        "id": "122",
+        "name": "FC Cologne",
+        "short": "KOE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/122.png",
+        "score": null,
+        "rank": 11
+      },
+      "indo_players": [
+        {
+          "name": "Kevin Diks",
+          "club": "Borussia Mönchengladbach",
+          "side": "home",
           "status": "Belum Rilis"
         }
       ],
