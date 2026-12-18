@@ -1,5 +1,5 @@
 {
-  "updated_at": "19 Dec 2026, 00:17 WIB",
+  "updated_at": "19 Dec 2026, 04:30 WIB",
   "total_matches": 448,
   "matches": [
     {
@@ -25351,7 +25351,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": 0,
-        "rank": 16
+        "rank": 15
       },
       "away_team": {
         "id": "139",
@@ -36536,7 +36536,7 @@
         "short": "SCF",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
         "score": 5,
-        "rank": 3
+        "rank": 4
       },
       "away_team": {
         "id": "268",
@@ -39326,7 +39326,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": 0,
-        "rank": 16
+        "rank": 15
       },
       "indo_players": [
         {
@@ -45494,7 +45494,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": 0,
-        "rank": 15
+        "rank": 16
       },
       "away_team": {
         "id": "146",
@@ -50007,7 +50007,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": 3,
-        "rank": 15
+        "rank": 16
       },
       "indo_players": [
         {
@@ -58813,7 +58813,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": 3,
-        "rank": 15
+        "rank": 16
       },
       "away_team": {
         "id": "156",
@@ -64485,7 +64485,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": 2,
-        "rank": 16
+        "rank": 15
       },
       "indo_players": [
         {
@@ -69480,7 +69480,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": 1,
-        "rank": 15
+        "rank": 16
       },
       "away_team": {
         "id": "139",
@@ -84425,7 +84425,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": 2,
-        "rank": 16
+        "rank": 15
       },
       "indo_players": [
         {
@@ -108068,7 +108068,7 @@
         "short": "B04",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
         "score": 3,
-        "rank": 2
+        "rank": 3
       },
       "away_team": {
         "id": "268",
@@ -121953,7 +121953,7 @@
       "id": "401875503",
       "league": "Eredivisie",
       "is_domestic": true,
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "minute": "",
       "kickoff_wib": "Sab, 19 Des 2026 • 02:00 WIB",
       "kickoff_ts": 1797620400,
@@ -121962,15 +121962,15 @@
         "name": "Telstar",
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-        "score": null,
-        "rank": 16
+        "score": 2,
+        "rank": 15
       },
       "away_team": {
         "id": "156",
         "name": "Willem II",
         "short": "WIL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
+        "score": 0,
         "rank": 18
       },
       "indo_players": [
@@ -121978,17 +121978,483 @@
           "name": "Nathan Tjoe-A-On",
           "club": "Willem II",
           "side": "away",
-          "status": "Belum Rilis"
+          "status": "Starter"
         }
       ],
       "details": {
         "fetched": true,
         "venue": "711 Stadion, Velsen-Zuid",
-        "events": [],
-        "stats": [],
+        "events": [
+          {
+            "clock": "20'",
+            "kind": "goal",
+            "side": "home",
+            "player": "Rui Mendes",
+            "text": "Goal! Telstar 1, Willem II 0. Rui Mendes (Telstar) right footed shot from the centre of the box to the bottom left corner. Assisted by Patrick Brouwer with a through ball."
+          },
+          {
+            "clock": "23'",
+            "kind": "goal",
+            "side": "home",
+            "player": "Marvin Peersman",
+            "text": "Goal! Telstar 2, Willem II 0. Marvin Peersman (Telstar) header from very close range to the bottom left corner. Assisted by Patrick Brouwer."
+          },
+          {
+            "clock": "59'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Jaden Slory",
+            "text": "Substitution, Willem II. Jaden Slory replaces Eser Gürbüz."
+          },
+          {
+            "clock": "65'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Hidde ter Avest",
+            "text": "Hidde ter Avest (Willem II) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "71'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Calvin Twigt",
+            "text": "Calvin Twigt (Willem II) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "75'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Thomas Verheydt",
+            "text": "Substitution, Willem II. Thomas Verheydt replaces Calvin Twigt."
+          },
+          {
+            "clock": "77'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Noach Shenkman",
+            "text": "Substitution, Telstar. Noach Shenkman replaces Isaiah Ahmed."
+          },
+          {
+            "clock": "84'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Prince Aning",
+            "text": "Substitution, Telstar. Prince Aning replaces Jeff Hardeveld."
+          },
+          {
+            "clock": "84'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Fabiano Rust",
+            "text": "Substitution, Telstar. Fabiano Rust replaces Rui Mendes."
+          },
+          {
+            "clock": "90'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Fofin Turay",
+            "text": "Substitution, Telstar. Fofin Turay replaces Ar'Jany Martha."
+          }
+        ],
+        "stats": [
+          {
+            "label": "Pelanggaran",
+            "home": "13",
+            "away": "15"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "0",
+            "away": "2"
+          },
+          {
+            "label": "Kartu Merah",
+            "home": "0",
+            "away": "0"
+          },
+          {
+            "label": "Offside",
+            "home": "5",
+            "away": "4"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "1",
+            "away": "2"
+          },
+          {
+            "label": "Penguasaan Bola (%)",
+            "home": "39.9",
+            "away": "60.1"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "10",
+            "away": "15"
+          },
+          {
+            "label": "Tembakan Tepat Sasaran",
+            "home": "2",
+            "away": "4"
+          }
+        ],
         "lineups": {
-          "home": [],
-          "away": []
+          "home": [
+            {
+              "name": "Ronald Koeman",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Abdelnour Soualhia",
+              "jersey": "4",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sem Valk",
+              "jersey": "16",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Marvin Peersman",
+              "jersey": "43",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Gerald Alders",
+              "jersey": "3",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nils Rossen",
+              "jersey": "17",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Isaiah Ahmed",
+              "jersey": "6",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jeff Hardeveld",
+              "jersey": "2",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ar'jany Martha",
+              "jersey": "42",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Patrick Brouwer",
+              "jersey": "27",
+              "pos": "CF-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rui Mendes",
+              "jersey": "7",
+              "pos": "CF-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Noach Shenkman",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Jelani Seedorf",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Harrie Kuster",
+              "jersey": "14",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Emirhan Demircan",
+              "jersey": "8",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Prince Aning",
+              "jersey": "5",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Nigel Ogidi Nwankwo",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Fofin Turay",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Fabiano Rust",
+              "jersey": "19",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Finn Mulder",
+              "jersey": "13",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Daan Reiziger",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Karst De Leeuw",
+              "jersey": "31",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Maxim Dekker",
+              "jersey": "23",
+              "pos": "CD",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kasper Boogaard",
+              "jersey": "8",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mats Lemmens",
+              "jersey": "83",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Nathan Tjoe-A-On",
+              "jersey": "24",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Hidde ter Avest",
+              "jersey": "5",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tonny Vilhena",
+              "jersey": "52",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Calvin Twigt",
+              "jersey": "6",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Vito van Crooij",
+              "jersey": "32",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Eser Gürbüz",
+              "jersey": "50",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Devin Haen",
+              "jersey": "9",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tygo Kotte",
+              "jersey": "41",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Chido Obi",
+              "jersey": "17",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alessandro Ciranni",
+              "jersey": "2",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Armin Culum",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Anass Zarrouk",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Wouter van der Steen",
+              "jersey": "21",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jaden Slory",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Jari Schuurman",
+              "jersey": "10",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jens Mathijsen",
+              "jersey": "14",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Amine Et-Taibi",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Thomas Verheydt",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Thijs Muller",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            }
+          ]
         }
       }
     },
@@ -122143,7 +122609,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": null,
-        "rank": 15
+        "rank": 16
       },
       "indo_players": [
         {
@@ -122978,7 +123444,7 @@
         "short": "MUN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
         "score": null,
-        "rank": 4
+        "rank": 2
       },
       "indo_players": [
         {
@@ -123457,7 +123923,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": null,
-        "rank": 15
+        "rank": 16
       },
       "indo_players": [
         {
@@ -123985,7 +124451,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": null,
-        "rank": 16
+        "rank": 15
       },
       "indo_players": [
         {
@@ -124863,7 +125329,7 @@
         "short": "SCF",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/126.png",
         "score": null,
-        "rank": 3
+        "rank": 4
       },
       "indo_players": [
         {
@@ -125334,7 +125800,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": null,
-        "rank": 16
+        "rank": 15
       },
       "away_team": {
         "id": "146",
@@ -125385,7 +125851,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": null,
-        "rank": 15
+        "rank": 16
       },
       "indo_players": [
         {
@@ -126175,7 +126641,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": null,
-        "rank": 16
+        "rank": 15
       },
       "away_team": {
         "id": "3706",
@@ -127655,7 +128121,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": null,
-        "rank": 16
+        "rank": 15
       },
       "away_team": {
         "id": "143",
@@ -128705,7 +129171,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": null,
-        "rank": 15
+        "rank": 16
       },
       "away_team": {
         "id": "3706",
@@ -128842,7 +129308,7 @@
         "short": "B04",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/131.png",
         "score": null,
-        "rank": 2
+        "rank": 3
       },
       "indo_players": [
         {
@@ -130377,7 +130843,7 @@
         "short": "TEL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": null,
-        "rank": 16
+        "rank": 15
       },
       "indo_players": [
         {
@@ -130412,7 +130878,7 @@
         "short": "MUN",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/132.png",
         "score": null,
-        "rank": 4
+        "rank": 2
       },
       "away_team": {
         "id": "268",
@@ -130678,7 +131144,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": null,
-        "rank": 15
+        "rank": 16
       },
       "indo_players": [
         {
@@ -131118,7 +131584,7 @@
         "short": "SPA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
         "score": null,
-        "rank": 15
+        "rank": 16
       },
       "away_team": {
         "id": "143",
