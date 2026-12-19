@@ -1,5 +1,5 @@
 {
-  "updated_at": "19 Dec 2026, 04:30 WIB",
+  "updated_at": "19 Dec 2026, 07:59 WIB",
   "total_matches": 448,
   "matches": [
     {
@@ -83898,7 +83898,7 @@
         "short": "WBA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
         "score": 3,
-        "rank": 4
+        "rank": 3
       },
       "away_team": {
         "id": "391",
@@ -95369,7 +95369,7 @@
         "short": "STK",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
         "score": 2,
-        "rank": 3
+        "rank": 4
       },
       "away_team": {
         "id": "391",
@@ -124967,7 +124967,7 @@
         "short": "WBA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/383.png",
         "score": null,
-        "rank": 4
+        "rank": 3
       },
       "indo_players": [
         {
@@ -130303,7 +130303,7 @@
         "short": "STK",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/336.png",
         "score": null,
-        "rank": 3
+        "rank": 4
       },
       "indo_players": [
         {
