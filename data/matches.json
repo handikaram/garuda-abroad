@@ -1,6 +1,6 @@
 {
-  "updated_at": "21 Dec 2026, 02:45 WIB",
-  "total_matches": 448,
+  "updated_at": "21 Dec 2026, 06:00 WIB",
+  "total_matches": 449,
   "matches": [
     {
       "id": "401845802",
@@ -126937,8 +126937,8 @@
       "id": "401884693",
       "league": "Bundesliga",
       "is_domestic": true,
-      "status": "LIVE",
-      "minute": "53'",
+      "status": "FINISHED",
+      "minute": "",
       "kickoff_wib": "Sen, 21 Des 2026 • 01:30 WIB",
       "kickoff_ts": 1797791400,
       "home_team": {
@@ -126946,7 +126946,7 @@
         "name": "Schalke 04",
         "short": "S04",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/133.png",
-        "score": 1,
+        "score": 2,
         "rank": 16
       },
       "away_team": {
@@ -127017,18 +127017,88 @@
             "side": "away",
             "player": "Tim Kleindienst",
             "text": "Goal! Schalke 04 1, Borussia M'gladbach 1. Tim Kleindienst (Borussia M'gladbach) left footed shot from the centre of the box to the bottom left corner. Assisted by Robin Hack following a fast break."
+          },
+          {
+            "clock": "56'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Zento Uno",
+            "text": "Zento Uno (Borussia M'gladbach) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "70'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Janik Bachmann",
+            "text": "Substitution, Schalke 04. Janik Bachmann replaces Satoshi Tanaka."
+          },
+          {
+            "clock": "70'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Junior Adamu",
+            "text": "Substitution, Schalke 04. Junior Adamu replaces Moussa Sylla."
+          },
+          {
+            "clock": "70'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Timo Becker",
+            "text": "Substitution, Schalke 04. Timo Becker replaces Dejan Ljubicic."
+          },
+          {
+            "clock": "76'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Luca Vozar",
+            "text": "Substitution, Schalke 04. Luca Vozar replaces Adrian Gantenbein because of an injury."
+          },
+          {
+            "clock": "81'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Isac Lidberg",
+            "text": "Substitution, Borussia M'gladbach. Isac Lidberg replaces Tim Kleindienst."
+          },
+          {
+            "clock": "82'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Adil Aouchiche",
+            "text": "Substitution, Schalke 04. Adil Aouchiche replaces Hwang Hee-Chan."
+          },
+          {
+            "clock": "90'+2'",
+            "kind": "yellow",
+            "side": "home",
+            "player": "Mert Can Ayhan",
+            "text": "Mertcan Ayhan (Schalke 04) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "90'+3'",
+            "kind": "sub",
+            "side": "away",
+            "player": "David Herold",
+            "text": "Substitution, Borussia M'gladbach. David Herold replaces Jens Castrop."
+          },
+          {
+            "clock": "90'+4'",
+            "kind": "goal",
+            "side": "home",
+            "player": "Mert Can Ayhan",
+            "text": "Goal! Schalke 04 2, Borussia M'gladbach 1. Mertcan Ayhan (Schalke 04) header from the centre of the box to the bottom left corner. Assisted by Adil Aouchiche with a cross following a corner."
           }
         ],
         "stats": [
           {
             "label": "Pelanggaran",
-            "home": "6",
-            "away": "9"
+            "home": "11",
+            "away": "13"
           },
           {
             "label": "Kartu Kuning",
-            "home": "1",
-            "away": "1"
+            "home": "2",
+            "away": "2"
           },
           {
             "label": "Kartu Merah",
@@ -127037,28 +127107,28 @@
           },
           {
             "label": "Offside",
-            "home": "3",
-            "away": "1"
+            "home": "4",
+            "away": "2"
           },
           {
             "label": "Tendangan Sudut",
-            "home": "4",
-            "away": "5"
+            "home": "6",
+            "away": "8"
           },
           {
             "label": "Penguasaan Bola (%)",
-            "home": "51.5",
-            "away": "48.5"
+            "home": "44.3",
+            "away": "55.7"
           },
           {
             "label": "Total Tembakan",
-            "home": "4",
-            "away": "9"
+            "home": "12",
+            "away": "22"
           },
           {
             "label": "Tembakan Tepat Sasaran",
-            "home": "2",
-            "away": "4"
+            "home": "4",
+            "away": "6"
           }
         ],
         "lineups": {
@@ -127156,7 +127226,7 @@
               "jersey": "14",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
+              "subbed_in": true,
               "is_indo": false
             },
             {
@@ -127164,7 +127234,7 @@
               "jersey": "38",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
+              "subbed_in": true,
               "is_indo": false
             },
             {
@@ -127180,7 +127250,7 @@
               "jersey": "5",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
+              "subbed_in": true,
               "is_indo": false
             },
             {
@@ -127196,7 +127266,7 @@
               "jersey": "24",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
+              "subbed_in": true,
               "is_indo": false
             },
             {
@@ -127220,7 +127290,7 @@
               "jersey": "20",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
+              "subbed_in": true,
               "is_indo": false
             }
           ],
@@ -127334,7 +127404,7 @@
               "jersey": "20",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
+              "subbed_in": true,
               "is_indo": false
             },
             {
@@ -127374,7 +127444,7 @@
               "jersey": "3",
               "pos": "SUB",
               "starter": false,
-              "subbed_in": false,
+              "subbed_in": true,
               "is_indo": false
             },
             {
@@ -128075,6 +128145,49 @@
           "name": "Mees Hilgers",
           "club": "Heerenveen",
           "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401947457",
+      "league": "Coupe de France",
+      "is_domestic": false,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 10 Jan 2027 • 03:00 WIB",
+      "kickoff_ts": 1799524800,
+      "home_team": {
+        "id": "166",
+        "name": "Lille",
+        "short": "LILL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+        "score": null,
+        "rank": null
+      },
+      "away_team": {
+        "id": "170",
+        "name": "Troyes",
+        "short": "TRY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+        "score": null,
+        "rank": null
+      },
+      "indo_players": [
+        {
+          "name": "Calvin Verdonk",
+          "club": "Lille",
+          "side": "home",
           "status": "Belum Rilis"
         }
       ],
