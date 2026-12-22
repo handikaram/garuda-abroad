@@ -1,5 +1,5 @@
 {
-  "updated_at": "22 Dec 2026, 17:57 WIB",
+  "updated_at": "23 Dec 2026, 01:39 WIB",
   "total_matches": 449,
   "matches": [
     {
@@ -128989,6 +128989,49 @@
       }
     },
     {
+      "id": "401875022",
+      "league": "Serie A",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 23 Jan 2027 • 21:00 WIB",
+      "kickoff_ts": 1800712800,
+      "home_team": {
+        "id": "109",
+        "name": "Fiorentina",
+        "short": "FIO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
+        "score": null,
+        "rank": 17
+      },
+      "away_team": {
+        "id": "3997",
+        "name": "Sassuolo",
+        "short": "SAS",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
+        "score": null,
+        "rank": 15
+      },
+      "indo_players": [
+        {
+          "name": "Jay Idzes",
+          "club": "Sassuolo",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401884660",
       "league": "Bundesliga",
       "is_domestic": true,
@@ -129232,49 +129275,6 @@
           "name": "Dean James",
           "club": "Go Ahead Eagles",
           "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875022",
-      "league": "Serie A",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 24 Jan 2027 • 18:30 WIB",
-      "kickoff_ts": 1800790200,
-      "home_team": {
-        "id": "109",
-        "name": "Fiorentina",
-        "short": "FIO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/109.png",
-        "score": null,
-        "rank": 17
-      },
-      "away_team": {
-        "id": "3997",
-        "name": "Sassuolo",
-        "short": "SAS",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3997.png",
-        "score": null,
-        "rank": 15
-      },
-      "indo_players": [
-        {
-          "name": "Jay Idzes",
-          "club": "Sassuolo",
-          "side": "away",
           "status": "Belum Rilis"
         }
       ],
