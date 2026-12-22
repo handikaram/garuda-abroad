@@ -1,5 +1,5 @@
 {
-  "updated_at": "22 Dec 2026, 09:58 WIB",
+  "updated_at": "22 Dec 2026, 17:57 WIB",
   "total_matches": 449,
   "matches": [
     {
@@ -128025,6 +128025,49 @@
       }
     },
     {
+      "id": "401947457",
+      "league": "Coupe de France",
+      "is_domestic": false,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 10 Jan 2027 • 00:00 WIB",
+      "kickoff_ts": 1799514000,
+      "home_team": {
+        "id": "166",
+        "name": "Lille",
+        "short": "LILL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+        "score": null,
+        "rank": null
+      },
+      "away_team": {
+        "id": "170",
+        "name": "Troyes",
+        "short": "TRY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
+        "score": null,
+        "rank": null
+      },
+      "indo_players": [
+        {
+          "name": "Calvin Verdonk",
+          "club": "Lille",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401884687",
       "league": "Bundesliga",
       "is_domestic": true,
@@ -128145,49 +128188,6 @@
           "name": "Mees Hilgers",
           "club": "Heerenveen",
           "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401947457",
-      "league": "Coupe de France",
-      "is_domestic": false,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 10 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1799524800,
-      "home_team": {
-        "id": "166",
-        "name": "Lille",
-        "short": "LILL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
-        "score": null,
-        "rank": null
-      },
-      "away_team": {
-        "id": "170",
-        "name": "Troyes",
-        "short": "TRY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/170.png",
-        "score": null,
-        "rank": null
-      },
-      "indo_players": [
-        {
-          "name": "Calvin Verdonk",
-          "club": "Lille",
-          "side": "home",
           "status": "Belum Rilis"
         }
       ],
@@ -129290,49 +129290,6 @@
       }
     },
     {
-      "id": "401875669",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 24 Jan 2027 • 20:30 WIB",
-      "kickoff_ts": 1800797400,
-      "home_team": {
-        "id": "147",
-        "name": "NEC Nijmegen",
-        "short": "NEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "score": null,
-        "rank": 8
-      },
-      "away_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401874804",
       "league": "Serie A",
       "is_domestic": true,
@@ -129362,6 +129319,49 @@
           "club": "Como",
           "side": "home",
           "status": "Klub"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875669",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 24 Jan 2027 • 22:45 WIB",
+      "kickoff_ts": 1800805500,
+      "home_team": {
+        "id": "147",
+        "name": "NEC Nijmegen",
+        "short": "NEC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "score": null,
+        "rank": 8
+      },
+      "away_team": {
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "score": null,
+        "rank": 18
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "away",
+          "status": "Belum Rilis"
         }
       ],
       "details": {
@@ -130297,49 +130297,6 @@
       }
     },
     {
-      "id": "401875657",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 14 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1802548800,
-      "home_team": {
-        "id": "2566",
-        "name": "Excelsior",
-        "short": "EXC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-        "score": null,
-        "rank": 11
-      },
-      "away_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875708",
       "league": "Eredivisie",
       "is_domestic": true,
@@ -130389,13 +130346,56 @@
       }
     },
     {
-      "id": "401875707",
-      "league": "Eredivisie",
+      "id": "401876319",
+      "league": "Ligue 1",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
       "kickoff_wib": "Min, 14 Feb 2027 • 03:00 WIB",
       "kickoff_ts": 1802548800,
+      "home_team": {
+        "id": "166",
+        "name": "Lille",
+        "short": "LILL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+        "score": null,
+        "rank": 7
+      },
+      "away_team": {
+        "id": "2502",
+        "name": "Nice",
+        "short": "NICE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+        "score": null,
+        "rank": 11
+      },
+      "indo_players": [
+        {
+          "name": "Calvin Verdonk",
+          "club": "Lille",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875707",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 14 Feb 2027 • 18:15 WIB",
+      "kickoff_ts": 1802603700,
       "home_team": {
         "id": "3706",
         "name": "Go Ahead Eagles",
@@ -130432,33 +130432,33 @@
       }
     },
     {
-      "id": "401875704",
+      "id": "401875657",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 14 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1802548800,
+      "kickoff_wib": "Min, 14 Feb 2027 • 20:30 WIB",
+      "kickoff_ts": 1802611800,
       "home_team": {
-        "id": "3735",
-        "name": "Telstar",
-        "short": "TEL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+        "id": "2566",
+        "name": "Excelsior",
+        "short": "EXC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
         "score": null,
-        "rank": 16
+        "rank": 11
       },
       "away_team": {
-        "id": "146",
-        "name": "Heerenveen",
-        "short": "HEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
         "score": null,
-        "rank": 3
+        "rank": 2
       },
       "indo_players": [
         {
-          "name": "Mees Hilgers",
-          "club": "Heerenveen",
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -130480,8 +130480,8 @@
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 14 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1802548800,
+      "kickoff_wib": "Min, 14 Feb 2027 • 20:30 WIB",
+      "kickoff_ts": 1802611800,
       "home_team": {
         "id": "156",
         "name": "Willem II",
@@ -130518,34 +130518,34 @@
       }
     },
     {
-      "id": "401876319",
-      "league": "Ligue 1",
+      "id": "401875704",
+      "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 14 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1802548800,
+      "kickoff_wib": "Min, 14 Feb 2027 • 22:45 WIB",
+      "kickoff_ts": 1802619900,
       "home_team": {
-        "id": "166",
-        "name": "Lille",
-        "short": "LILL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/166.png",
+        "id": "3735",
+        "name": "Telstar",
+        "short": "TEL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
         "score": null,
-        "rank": 7
+        "rank": 16
       },
       "away_team": {
-        "id": "2502",
-        "name": "Nice",
-        "short": "NICE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2502.png",
+        "id": "146",
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
         "score": null,
-        "rank": 11
+        "rank": 3
       },
       "indo_players": [
         {
-          "name": "Calvin Verdonk",
-          "club": "Lille",
-          "side": "home",
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
+          "side": "away",
           "status": "Belum Rilis"
         }
       ],
@@ -130733,104 +130733,6 @@
       }
     },
     {
-      "id": "401875702",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 21 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1803153600,
-      "home_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "away_team": {
-        "id": "3706",
-        "name": "Go Ahead Eagles",
-        "short": "GAE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "score": null,
-        "rank": 10
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "home",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Dean James",
-          "club": "Go Ahead Eagles",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875701",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 21 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1803153600,
-      "home_team": {
-        "id": "140",
-        "name": "AZ Alkmaar",
-        "short": "AZ",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "score": null,
-        "rank": 5
-      },
-      "away_team": {
-        "id": "143",
-        "name": "Fortuna Sittard",
-        "short": "FOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-        "score": null,
-        "rank": 7
-      },
-      "indo_players": [
-        {
-          "name": "Justin Hubner",
-          "club": "Fortuna Sittard",
-          "side": "away",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Ole Romeny",
-          "club": "Fortuna Sittard",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875694",
       "league": "Eredivisie",
       "is_domestic": true,
@@ -130966,6 +130868,55 @@
       }
     },
     {
+      "id": "401875702",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 21 Feb 2027 • 20:30 WIB",
+      "kickoff_ts": 1803216600,
+      "home_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "away_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": 10
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401884624",
       "league": "Bundesliga",
       "is_domestic": true,
@@ -130994,6 +130945,55 @@
           "name": "Kevin Diks",
           "club": "Borussia Mönchengladbach",
           "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875701",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 21 Feb 2027 • 22:45 WIB",
+      "kickoff_ts": 1803224700,
+      "home_team": {
+        "id": "140",
+        "name": "AZ Alkmaar",
+        "short": "AZ",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+        "score": null,
+        "rank": 5
+      },
+      "away_team": {
+        "id": "143",
+        "name": "Fortuna Sittard",
+        "short": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "score": null,
+        "rank": 7
+      },
+      "indo_players": [
+        {
+          "name": "Justin Hubner",
+          "club": "Fortuna Sittard",
+          "side": "away",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Ole Romeny",
+          "club": "Fortuna Sittard",
+          "side": "away",
           "status": "Belum Rilis"
         }
       ],
@@ -131138,6 +131138,55 @@
       }
     },
     {
+      "id": "401875690",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 27 Feb 2027 • 02:00 WIB",
+      "kickoff_ts": 1803668400,
+      "home_team": {
+        "id": "143",
+        "name": "Fortuna Sittard",
+        "short": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "score": null,
+        "rank": 7
+      },
+      "away_team": {
+        "id": "153",
+        "name": "FC Utrecht",
+        "short": "UTR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+        "score": null,
+        "rank": 13
+      },
+      "indo_players": [
+        {
+          "name": "Justin Hubner",
+          "club": "Fortuna Sittard",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Ole Romeny",
+          "club": "Fortuna Sittard",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401880491",
       "league": "Championship",
       "is_domestic": true,
@@ -131181,148 +131230,13 @@
       }
     },
     {
-      "id": "401875692",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 28 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1803758400,
-      "home_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "away_team": {
-        "id": "142",
-        "name": "Feyenoord Rotterdam",
-        "short": "FEY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-        "score": null,
-        "rank": 6
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875690",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 28 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1803758400,
-      "home_team": {
-        "id": "143",
-        "name": "Fortuna Sittard",
-        "short": "FOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-        "score": null,
-        "rank": 7
-      },
-      "away_team": {
-        "id": "153",
-        "name": "FC Utrecht",
-        "short": "UTR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-        "score": null,
-        "rank": 13
-      },
-      "indo_players": [
-        {
-          "name": "Justin Hubner",
-          "club": "Fortuna Sittard",
-          "side": "home",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Ole Romeny",
-          "club": "Fortuna Sittard",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875686",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 28 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1803758400,
-      "home_team": {
-        "id": "3735",
-        "name": "Telstar",
-        "short": "TEL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
-        "score": null,
-        "rank": 16
-      },
-      "away_team": {
-        "id": "3706",
-        "name": "Go Ahead Eagles",
-        "short": "GAE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "score": null,
-        "rank": 10
-      },
-      "indo_players": [
-        {
-          "name": "Dean James",
-          "club": "Go Ahead Eagles",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875691",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 28 Feb 2027 • 03:00 WIB",
-      "kickoff_ts": 1803758400,
+      "kickoff_wib": "Sab, 27 Feb 2027 • 22:30 WIB",
+      "kickoff_ts": 1803742200,
       "home_team": {
         "id": "2566",
         "name": "Excelsior",
@@ -131343,6 +131257,49 @@
         {
           "name": "Mees Hilgers",
           "club": "Heerenveen",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875686",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 28 Feb 2027 • 00:45 WIB",
+      "kickoff_ts": 1803750300,
+      "home_team": {
+        "id": "3735",
+        "name": "Telstar",
+        "short": "TEL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3735.png",
+        "score": null,
+        "rank": 16
+      },
+      "away_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": 10
+      },
+      "indo_players": [
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -131473,6 +131430,49 @@
           "name": "Calvin Verdonk",
           "club": "Lille",
           "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875692",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 28 Feb 2027 • 20:30 WIB",
+      "kickoff_ts": 1803821400,
+      "home_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "away_team": {
+        "id": "142",
+        "name": "Feyenoord Rotterdam",
+        "short": "FEY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
+        "score": null,
+        "rank": 6
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "home",
           "status": "Belum Rilis"
         }
       ],
@@ -131703,6 +131703,49 @@
       }
     },
     {
+      "id": "401875679",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 6 Mar 2027 • 02:00 WIB",
+      "kickoff_ts": 1804273200,
+      "home_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": 10
+      },
+      "away_team": {
+        "id": "2566",
+        "name": "Excelsior",
+        "short": "EXC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+        "score": null,
+        "rank": 11
+      },
+      "indo_players": [
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401880468",
       "league": "Championship",
       "is_domestic": true,
@@ -131746,141 +131789,6 @@
       }
     },
     {
-      "id": "401875684",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 7 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804363200,
-      "home_team": {
-        "id": "2726",
-        "name": "ADO Den Haag",
-        "short": "ADO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-        "score": null,
-        "rank": 17
-      },
-      "away_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875680",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 7 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804363200,
-      "home_team": {
-        "id": "143",
-        "name": "Fortuna Sittard",
-        "short": "FOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-        "score": null,
-        "rank": 7
-      },
-      "away_team": {
-        "id": "147",
-        "name": "NEC Nijmegen",
-        "short": "NEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "score": null,
-        "rank": 8
-      },
-      "indo_players": [
-        {
-          "name": "Justin Hubner",
-          "club": "Fortuna Sittard",
-          "side": "home",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Ole Romeny",
-          "club": "Fortuna Sittard",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875679",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 7 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804363200,
-      "home_team": {
-        "id": "3706",
-        "name": "Go Ahead Eagles",
-        "short": "GAE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "score": null,
-        "rank": 10
-      },
-      "away_team": {
-        "id": "2566",
-        "name": "Excelsior",
-        "short": "EXC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-        "score": null,
-        "rank": 11
-      },
-      "indo_players": [
-        {
-          "name": "Dean James",
-          "club": "Go Ahead Eagles",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875681",
       "league": "Eredivisie",
       "is_domestic": true,
@@ -131908,49 +131816,6 @@
         {
           "name": "Mees Hilgers",
           "club": "Heerenveen",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875678",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 7 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804363200,
-      "home_team": {
-        "id": "2565",
-        "name": "PEC Zwolle",
-        "short": "PEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-        "score": null,
-        "rank": 14
-      },
-      "away_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -132037,6 +131902,141 @@
         {
           "name": "Calvin Verdonk",
           "club": "Lille",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875684",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 7 Mar 2027 • 18:15 WIB",
+      "kickoff_ts": 1804418100,
+      "home_team": {
+        "id": "2726",
+        "name": "ADO Den Haag",
+        "short": "ADO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+        "score": null,
+        "rank": 17
+      },
+      "away_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875678",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 7 Mar 2027 • 20:30 WIB",
+      "kickoff_ts": 1804426200,
+      "home_team": {
+        "id": "2565",
+        "name": "PEC Zwolle",
+        "short": "PEC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+        "score": null,
+        "rank": 14
+      },
+      "away_team": {
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "score": null,
+        "rank": 18
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875680",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 7 Mar 2027 • 22:45 WIB",
+      "kickoff_ts": 1804434300,
+      "home_team": {
+        "id": "143",
+        "name": "Fortuna Sittard",
+        "short": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "score": null,
+        "rank": 7
+      },
+      "away_team": {
+        "id": "147",
+        "name": "NEC Nijmegen",
+        "short": "NEC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "score": null,
+        "rank": 8
+      },
+      "indo_players": [
+        {
+          "name": "Justin Hubner",
+          "club": "Fortuna Sittard",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Ole Romeny",
+          "club": "Fortuna Sittard",
           "side": "home",
           "status": "Belum Rilis"
         }
@@ -132182,99 +132182,13 @@
       }
     },
     {
-      "id": "401880458",
-      "league": "Championship",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Sab, 13 Mar 2027 • 22:00 WIB",
-      "kickoff_ts": 1804950000,
-      "home_team": {
-        "id": "379",
-        "name": "Burnley",
-        "short": "BUR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
-        "score": null,
-        "rank": 23
-      },
-      "away_team": {
-        "id": "391",
-        "name": "Millwall",
-        "short": "MIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Elkan Baggott",
-          "club": "Millwall",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875711",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 14 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804968000,
-      "home_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "away_team": {
-        "id": "2565",
-        "name": "PEC Zwolle",
-        "short": "PEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-        "score": null,
-        "rank": 14
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875717",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 14 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804968000,
+      "kickoff_wib": "Sab, 13 Mar 2027 • 02:00 WIB",
+      "kickoff_ts": 1804878000,
       "home_team": {
         "id": "146",
         "name": "Heerenveen",
@@ -132323,13 +132237,56 @@
       }
     },
     {
+      "id": "401880458",
+      "league": "Championship",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 13 Mar 2027 • 22:00 WIB",
+      "kickoff_ts": 1804950000,
+      "home_team": {
+        "id": "379",
+        "name": "Burnley",
+        "short": "BUR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/379.png",
+        "score": null,
+        "rank": 23
+      },
+      "away_team": {
+        "id": "391",
+        "name": "Millwall",
+        "short": "MIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
+        "score": null,
+        "rank": 18
+      },
+      "indo_players": [
+        {
+          "name": "Elkan Baggott",
+          "club": "Millwall",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401875715",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 14 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804968000,
+      "kickoff_wib": "Min, 14 Mar 2027 • 00:45 WIB",
+      "kickoff_ts": 1804959900,
       "home_team": {
         "id": "3706",
         "name": "Go Ahead Eagles",
@@ -132350,49 +132307,6 @@
         {
           "name": "Dean James",
           "club": "Go Ahead Eagles",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875719",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 14 Mar 2027 • 03:00 WIB",
-      "kickoff_ts": 1804968000,
-      "home_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "away_team": {
-        "id": "152",
-        "name": "FC Twente",
-        "short": "TWE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-        "score": null,
-        "rank": 4
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
           "side": "home",
           "status": "Belum Rilis"
         }
@@ -132480,6 +132394,49 @@
           "name": "Calvin Verdonk",
           "club": "Lille",
           "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875711",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 14 Mar 2027 • 22:45 WIB",
+      "kickoff_ts": 1805039100,
+      "home_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "away_team": {
+        "id": "2565",
+        "name": "PEC Zwolle",
+        "short": "PEC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+        "score": null,
+        "rank": 14
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "home",
           "status": "Belum Rilis"
         }
       ],
@@ -132624,6 +132581,49 @@
       }
     },
     {
+      "id": "401875719",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sen, 15 Mar 2027 • 02:00 WIB",
+      "kickoff_ts": 1805050800,
+      "home_team": {
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "score": null,
+        "rank": 18
+      },
+      "away_team": {
+        "id": "152",
+        "name": "FC Twente",
+        "short": "TWE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+        "score": null,
+        "rank": 4
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
       "id": "401880438",
       "league": "Championship",
       "is_domestic": true,
@@ -132710,33 +132710,33 @@
       }
     },
     {
-      "id": "401875726",
+      "id": "401875720",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 21 Mar 2027 • 01:00 WIB",
-      "kickoff_ts": 1805565600,
+      "kickoff_wib": "Sab, 20 Mar 2027 • 22:30 WIB",
+      "kickoff_ts": 1805556600,
       "home_team": {
-        "id": "147",
-        "name": "NEC Nijmegen",
-        "short": "NEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "id": "2726",
+        "name": "ADO Den Haag",
+        "short": "ADO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
         "score": null,
-        "rank": 8
+        "rank": 17
       },
       "away_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
         "score": null,
-        "rank": 2
+        "rank": 18
       },
       "indo_players": [
         {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -132758,8 +132758,8 @@
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 21 Mar 2027 • 01:00 WIB",
-      "kickoff_ts": 1805565600,
+      "kickoff_wib": "Min, 21 Mar 2027 • 00:45 WIB",
+      "kickoff_ts": 1805564700,
       "home_team": {
         "id": "3735",
         "name": "Telstar",
@@ -132786,135 +132786,6 @@
         {
           "name": "Ole Romeny",
           "club": "Fortuna Sittard",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875723",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 21 Mar 2027 • 01:00 WIB",
-      "kickoff_ts": 1805565600,
-      "home_team": {
-        "id": "152",
-        "name": "FC Twente",
-        "short": "TWE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-        "score": null,
-        "rank": 4
-      },
-      "away_team": {
-        "id": "3706",
-        "name": "Go Ahead Eagles",
-        "short": "GAE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "score": null,
-        "rank": 10
-      },
-      "indo_players": [
-        {
-          "name": "Dean James",
-          "club": "Go Ahead Eagles",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875727",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 21 Mar 2027 • 01:00 WIB",
-      "kickoff_ts": 1805565600,
-      "home_team": {
-        "id": "2565",
-        "name": "PEC Zwolle",
-        "short": "PEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
-        "score": null,
-        "rank": 14
-      },
-      "away_team": {
-        "id": "146",
-        "name": "Heerenveen",
-        "short": "HEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "score": null,
-        "rank": 3
-      },
-      "indo_players": [
-        {
-          "name": "Mees Hilgers",
-          "club": "Heerenveen",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875720",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 21 Mar 2027 • 01:00 WIB",
-      "kickoff_ts": 1805565600,
-      "home_team": {
-        "id": "2726",
-        "name": "ADO Den Haag",
-        "short": "ADO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-        "score": null,
-        "rank": 17
-      },
-      "away_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -133001,6 +132872,135 @@
         {
           "name": "Calvin Verdonk",
           "club": "Lille",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875727",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 21 Mar 2027 • 03:00 WIB",
+      "kickoff_ts": 1805572800,
+      "home_team": {
+        "id": "2565",
+        "name": "PEC Zwolle",
+        "short": "PEC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2565.png",
+        "score": null,
+        "rank": 14
+      },
+      "away_team": {
+        "id": "146",
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "score": null,
+        "rank": 3
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875723",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 21 Mar 2027 • 20:30 WIB",
+      "kickoff_ts": 1805635800,
+      "home_team": {
+        "id": "152",
+        "name": "FC Twente",
+        "short": "TWE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+        "score": null,
+        "rank": 4
+      },
+      "away_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": 10
+      },
+      "indo_players": [
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875726",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 21 Mar 2027 • 22:45 WIB",
+      "kickoff_ts": 1805643900,
+      "home_team": {
+        "id": "147",
+        "name": "NEC Nijmegen",
+        "short": "NEC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "score": null,
+        "rank": 8
+      },
+      "away_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -133189,56 +133189,13 @@
       }
     },
     {
-      "id": "401875729",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 4 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1806775200,
-      "home_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "away_team": {
-        "id": "152",
-        "name": "FC Twente",
-        "short": "TWE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
-        "score": null,
-        "rank": 4
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875731",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 4 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1806775200,
+      "kickoff_wib": "Sab, 3 Apr 2027 • 21:30 WIB",
+      "kickoff_ts": 1806762600,
       "home_team": {
         "id": "143",
         "name": "Fortuna Sittard",
@@ -133286,8 +133243,8 @@
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 4 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1806775200,
+      "kickoff_wib": "Sab, 3 Apr 2027 • 23:45 WIB",
+      "kickoff_ts": 1806770700,
       "home_team": {
         "id": "3706",
         "name": "Go Ahead Eagles",
@@ -133308,92 +133265,6 @@
         {
           "name": "Dean James",
           "club": "Go Ahead Eagles",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875735",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 4 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1806775200,
-      "home_team": {
-        "id": "146",
-        "name": "Heerenveen",
-        "short": "HEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "score": null,
-        "rank": 3
-      },
-      "away_team": {
-        "id": "145",
-        "name": "FC Groningen",
-        "short": "GRO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
-        "score": null,
-        "rank": 9
-      },
-      "indo_players": [
-        {
-          "name": "Mees Hilgers",
-          "club": "Heerenveen",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875737",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 4 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1806775200,
-      "home_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "away_team": {
-        "id": "153",
-        "name": "FC Utrecht",
-        "short": "UTR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-        "score": null,
-        "rank": 13
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
           "side": "home",
           "status": "Belum Rilis"
         }
@@ -133480,6 +133351,135 @@
         {
           "name": "Calvin Verdonk",
           "club": "Lille",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875737",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 4 Apr 2027 • 17:15 WIB",
+      "kickoff_ts": 1806833700,
+      "home_team": {
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "score": null,
+        "rank": 18
+      },
+      "away_team": {
+        "id": "153",
+        "name": "FC Utrecht",
+        "short": "UTR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+        "score": null,
+        "rank": 13
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875735",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 4 Apr 2027 • 19:30 WIB",
+      "kickoff_ts": 1806841800,
+      "home_team": {
+        "id": "146",
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "score": null,
+        "rank": 3
+      },
+      "away_team": {
+        "id": "145",
+        "name": "FC Groningen",
+        "short": "GRO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/145.png",
+        "score": null,
+        "rank": 9
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875729",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 4 Apr 2027 • 21:45 WIB",
+      "kickoff_ts": 1806849900,
+      "home_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "away_team": {
+        "id": "152",
+        "name": "FC Twente",
+        "short": "TWE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/152.png",
+        "score": null,
+        "rank": 4
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
           "side": "home",
           "status": "Belum Rilis"
         }
@@ -133711,56 +133711,13 @@
       }
     },
     {
-      "id": "401875740",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 11 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1807380000,
-      "home_team": {
-        "id": "153",
-        "name": "FC Utrecht",
-        "short": "UTR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-        "score": null,
-        "rank": 13
-      },
-      "away_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875743",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 11 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1807380000,
+      "kickoff_wib": "Sab, 10 Apr 2027 • 21:30 WIB",
+      "kickoff_ts": 1807367400,
       "home_team": {
         "id": "3736",
         "name": "SC Cambuur",
@@ -133788,135 +133745,6 @@
           "name": "Ole Romeny",
           "club": "Fortuna Sittard",
           "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875744",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 11 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1807380000,
-      "home_team": {
-        "id": "151",
-        "name": "Sparta Rotterdam",
-        "short": "SPA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
-        "score": null,
-        "rank": 15
-      },
-      "away_team": {
-        "id": "3706",
-        "name": "Go Ahead Eagles",
-        "short": "GAE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "score": null,
-        "rank": 10
-      },
-      "indo_players": [
-        {
-          "name": "Dean James",
-          "club": "Go Ahead Eagles",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875741",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 11 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1807380000,
-      "home_team": {
-        "id": "147",
-        "name": "NEC Nijmegen",
-        "short": "NEC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
-        "score": null,
-        "rank": 8
-      },
-      "away_team": {
-        "id": "146",
-        "name": "Heerenveen",
-        "short": "HEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "score": null,
-        "rank": 3
-      },
-      "indo_players": [
-        {
-          "name": "Mees Hilgers",
-          "club": "Heerenveen",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875745",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 11 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1807380000,
-      "home_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "away_team": {
-        "id": "140",
-        "name": "AZ Alkmaar",
-        "short": "AZ",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "score": null,
-        "rank": 5
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
-          "side": "home",
           "status": "Belum Rilis"
         }
       ],
@@ -134002,6 +133830,178 @@
         {
           "name": "Calvin Verdonk",
           "club": "Lille",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875744",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 11 Apr 2027 • 02:00 WIB",
+      "kickoff_ts": 1807383600,
+      "home_team": {
+        "id": "151",
+        "name": "Sparta Rotterdam",
+        "short": "SPA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/151.png",
+        "score": null,
+        "rank": 15
+      },
+      "away_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": 10
+      },
+      "indo_players": [
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875740",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 11 Apr 2027 • 19:30 WIB",
+      "kickoff_ts": 1807446600,
+      "home_team": {
+        "id": "153",
+        "name": "FC Utrecht",
+        "short": "UTR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+        "score": null,
+        "rank": 13
+      },
+      "away_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875741",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 11 Apr 2027 • 19:30 WIB",
+      "kickoff_ts": 1807446600,
+      "home_team": {
+        "id": "147",
+        "name": "NEC Nijmegen",
+        "short": "NEC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/147.png",
+        "score": null,
+        "rank": 8
+      },
+      "away_team": {
+        "id": "146",
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "score": null,
+        "rank": 3
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875745",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 11 Apr 2027 • 21:45 WIB",
+      "kickoff_ts": 1807454700,
+      "home_team": {
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "score": null,
+        "rank": 18
+      },
+      "away_team": {
+        "id": "140",
+        "name": "AZ Alkmaar",
+        "short": "AZ",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+        "score": null,
+        "rank": 5
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
           "side": "home",
           "status": "Belum Rilis"
         }
@@ -134534,56 +134534,13 @@
       }
     },
     {
-      "id": "401875754",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 25 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1808589600,
-      "home_team": {
-        "id": "148",
-        "name": "PSV Eindhoven",
-        "short": "PSV",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
-        "score": null,
-        "rank": 1
-      },
-      "away_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875751",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 25 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1808589600,
+      "kickoff_wib": "Sab, 24 Apr 2027 • 23:45 WIB",
+      "kickoff_ts": 1808585100,
       "home_team": {
         "id": "143",
         "name": "Fortuna Sittard",
@@ -134611,135 +134568,6 @@
           "name": "Ole Romeny",
           "club": "Fortuna Sittard",
           "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875752",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 25 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1808589600,
-      "home_team": {
-        "id": "3706",
-        "name": "Go Ahead Eagles",
-        "short": "GAE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "score": null,
-        "rank": 10
-      },
-      "away_team": {
-        "id": "153",
-        "name": "FC Utrecht",
-        "short": "UTR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-        "score": null,
-        "rank": 13
-      },
-      "indo_players": [
-        {
-          "name": "Dean James",
-          "club": "Go Ahead Eagles",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875755",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 25 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1808589600,
-      "home_team": {
-        "id": "146",
-        "name": "Heerenveen",
-        "short": "HEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "score": null,
-        "rank": 3
-      },
-      "away_team": {
-        "id": "2726",
-        "name": "ADO Den Haag",
-        "short": "ADO",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
-        "score": null,
-        "rank": 17
-      },
-      "indo_players": [
-        {
-          "name": "Mees Hilgers",
-          "club": "Heerenveen",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875748",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 25 Apr 2027 • 01:00 WIB",
-      "kickoff_ts": 1808589600,
-      "home_team": {
-        "id": "2566",
-        "name": "Excelsior",
-        "short": "EXC",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
-        "score": null,
-        "rank": 11
-      },
-      "away_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
-          "side": "away",
           "status": "Belum Rilis"
         }
       ],
@@ -134825,6 +134653,178 @@
         {
           "name": "Calvin Verdonk",
           "club": "Lille",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875752",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 25 Apr 2027 • 17:15 WIB",
+      "kickoff_ts": 1808648100,
+      "home_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": 10
+      },
+      "away_team": {
+        "id": "153",
+        "name": "FC Utrecht",
+        "short": "UTR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+        "score": null,
+        "rank": 13
+      },
+      "indo_players": [
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875754",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 25 Apr 2027 • 19:30 WIB",
+      "kickoff_ts": 1808656200,
+      "home_team": {
+        "id": "148",
+        "name": "PSV Eindhoven",
+        "short": "PSV",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/148.png",
+        "score": null,
+        "rank": 1
+      },
+      "away_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875748",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 25 Apr 2027 • 19:30 WIB",
+      "kickoff_ts": 1808656200,
+      "home_team": {
+        "id": "2566",
+        "name": "Excelsior",
+        "short": "EXC",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2566.png",
+        "score": null,
+        "rank": 11
+      },
+      "away_team": {
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
+        "score": null,
+        "rank": 18
+      },
+      "indo_players": [
+        {
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875755",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 25 Apr 2027 • 21:45 WIB",
+      "kickoff_ts": 1808664300,
+      "home_team": {
+        "id": "146",
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "score": null,
+        "rank": 3
+      },
+      "away_team": {
+        "id": "2726",
+        "name": "ADO Den Haag",
+        "short": "ADO",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/2726.png",
+        "score": null,
+        "rank": 17
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
           "side": "home",
           "status": "Belum Rilis"
         }
@@ -134970,46 +134970,77 @@
       }
     },
     {
-      "id": "401875756",
+      "id": "401875759",
       "league": "Eredivisie",
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Min, 2 Mei 2027 • 01:00 WIB",
-      "kickoff_ts": 1809194400,
+      "kickoff_wib": "Sab, 1 Mei 2027 • 21:30 WIB",
+      "kickoff_ts": 1809181800,
       "home_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "id": "142",
+        "name": "Feyenoord Rotterdam",
+        "short": "FEY",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
         "score": null,
-        "rank": 2
+        "rank": 6
       },
       "away_team": {
-        "id": "143",
-        "name": "Fortuna Sittard",
-        "short": "FOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "id": "156",
+        "name": "Willem II",
+        "short": "WIL",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
         "score": null,
-        "rank": 7
+        "rank": 18
       },
       "indo_players": [
         {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
+          "name": "Nathan Tjoe-A-On",
+          "club": "Willem II",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875762",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sab, 1 Mei 2027 • 23:45 WIB",
+      "kickoff_ts": 1809189900,
+      "home_team": {
+        "id": "146",
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "score": null,
+        "rank": 3
+      },
+      "away_team": {
+        "id": "153",
+        "name": "FC Utrecht",
+        "short": "UTR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
+        "score": null,
+        "rank": 13
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
           "side": "home",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Justin Hubner",
-          "club": "Fortuna Sittard",
-          "side": "away",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Ole Romeny",
-          "club": "Fortuna Sittard",
-          "side": "away",
           "status": "Belum Rilis"
         }
       ],
@@ -135068,92 +135099,6 @@
       }
     },
     {
-      "id": "401875762",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 2 Mei 2027 • 01:00 WIB",
-      "kickoff_ts": 1809194400,
-      "home_team": {
-        "id": "146",
-        "name": "Heerenveen",
-        "short": "HEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "score": null,
-        "rank": 3
-      },
-      "away_team": {
-        "id": "153",
-        "name": "FC Utrecht",
-        "short": "UTR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/153.png",
-        "score": null,
-        "rank": 13
-      },
-      "indo_players": [
-        {
-          "name": "Mees Hilgers",
-          "club": "Heerenveen",
-          "side": "home",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875759",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 2 Mei 2027 • 01:00 WIB",
-      "kickoff_ts": 1809194400,
-      "home_team": {
-        "id": "142",
-        "name": "Feyenoord Rotterdam",
-        "short": "FEY",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/142.png",
-        "score": null,
-        "rank": 6
-      },
-      "away_team": {
-        "id": "156",
-        "name": "Willem II",
-        "short": "WIL",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/156.png",
-        "score": null,
-        "rank": 18
-      },
-      "indo_players": [
-        {
-          "name": "Nathan Tjoe-A-On",
-          "club": "Willem II",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401876226",
       "league": "Ligue 1",
       "is_domestic": true,
@@ -135181,6 +135126,61 @@
         {
           "name": "Calvin Verdonk",
           "club": "Lille",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875756",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 2 Mei 2027 • 21:45 WIB",
+      "kickoff_ts": 1809269100,
+      "home_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "away_team": {
+        "id": "143",
+        "name": "Fortuna Sittard",
+        "short": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "score": null,
+        "rank": 7
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Justin Hubner",
+          "club": "Fortuna Sittard",
+          "side": "away",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Ole Romeny",
+          "club": "Fortuna Sittard",
           "side": "away",
           "status": "Belum Rilis"
         }
@@ -135326,147 +135326,6 @@
       }
     },
     {
-      "id": "401875766",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 9 Mei 2027 • 01:00 WIB",
-      "kickoff_ts": 1809799200,
-      "home_team": {
-        "id": "140",
-        "name": "AZ Alkmaar",
-        "short": "AZ",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
-        "score": null,
-        "rank": 5
-      },
-      "away_team": {
-        "id": "139",
-        "name": "Ajax Amsterdam",
-        "short": "AJA",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
-        "score": null,
-        "rank": 2
-      },
-      "indo_players": [
-        {
-          "name": "Maarten Paes",
-          "club": "Ajax Amsterdam",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875769",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 9 Mei 2027 • 01:00 WIB",
-      "kickoff_ts": 1809799200,
-      "home_team": {
-        "id": "143",
-        "name": "Fortuna Sittard",
-        "short": "FOR",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
-        "score": null,
-        "rank": 7
-      },
-      "away_team": {
-        "id": "3706",
-        "name": "Go Ahead Eagles",
-        "short": "GAE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
-        "score": null,
-        "rank": 10
-      },
-      "indo_players": [
-        {
-          "name": "Justin Hubner",
-          "club": "Fortuna Sittard",
-          "side": "home",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Ole Romeny",
-          "club": "Fortuna Sittard",
-          "side": "home",
-          "status": "Belum Rilis"
-        },
-        {
-          "name": "Dean James",
-          "club": "Go Ahead Eagles",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
-      "id": "401875772",
-      "league": "Eredivisie",
-      "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
-      "kickoff_wib": "Min, 9 Mei 2027 • 01:00 WIB",
-      "kickoff_ts": 1809799200,
-      "home_team": {
-        "id": "3736",
-        "name": "SC Cambuur",
-        "short": "CAM",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
-        "score": null,
-        "rank": 12
-      },
-      "away_team": {
-        "id": "146",
-        "name": "Heerenveen",
-        "short": "HEE",
-        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
-        "score": null,
-        "rank": 3
-      },
-      "indo_players": [
-        {
-          "name": "Mees Hilgers",
-          "club": "Heerenveen",
-          "side": "away",
-          "status": "Belum Rilis"
-        }
-      ],
-      "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
-        "lineups": {
-          "home": [],
-          "away": []
-        }
-      }
-    },
-    {
       "id": "401875773",
       "league": "Eredivisie",
       "is_domestic": true,
@@ -135580,6 +135439,147 @@
         {
           "name": "Calvin Verdonk",
           "club": "Lille",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875769",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 9 Mei 2027 • 02:00 WIB",
+      "kickoff_ts": 1809802800,
+      "home_team": {
+        "id": "143",
+        "name": "Fortuna Sittard",
+        "short": "FOR",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/143.png",
+        "score": null,
+        "rank": 7
+      },
+      "away_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": 10
+      },
+      "indo_players": [
+        {
+          "name": "Justin Hubner",
+          "club": "Fortuna Sittard",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Ole Romeny",
+          "club": "Fortuna Sittard",
+          "side": "home",
+          "status": "Belum Rilis"
+        },
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875766",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 9 Mei 2027 • 19:30 WIB",
+      "kickoff_ts": 1809865800,
+      "home_team": {
+        "id": "140",
+        "name": "AZ Alkmaar",
+        "short": "AZ",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/140.png",
+        "score": null,
+        "rank": 5
+      },
+      "away_team": {
+        "id": "139",
+        "name": "Ajax Amsterdam",
+        "short": "AJA",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/139.png",
+        "score": null,
+        "rank": 2
+      },
+      "indo_players": [
+        {
+          "name": "Maarten Paes",
+          "club": "Ajax Amsterdam",
+          "side": "away",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401875772",
+      "league": "Eredivisie",
+      "is_domestic": true,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Min, 9 Mei 2027 • 19:30 WIB",
+      "kickoff_ts": 1809865800,
+      "home_team": {
+        "id": "3736",
+        "name": "SC Cambuur",
+        "short": "CAM",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3736.png",
+        "score": null,
+        "rank": 12
+      },
+      "away_team": {
+        "id": "146",
+        "name": "Heerenveen",
+        "short": "HEE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/146.png",
+        "score": null,
+        "rank": 3
+      },
+      "indo_players": [
+        {
+          "name": "Mees Hilgers",
+          "club": "Heerenveen",
           "side": "away",
           "status": "Belum Rilis"
         }
