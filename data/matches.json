@@ -1,5 +1,5 @@
 {
-  "updated_at": "22 Dec 2026, 03:43 WIB",
+  "updated_at": "22 Dec 2026, 09:58 WIB",
   "total_matches": 449,
   "matches": [
     {
@@ -87743,7 +87743,7 @@
         "short": "RSO",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
         "score": 1,
-        "rank": 7
+        "rank": 8
       },
       "away_team": {
         "id": "101",
@@ -114065,7 +114065,7 @@
         "short": "ATH",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
         "score": 5,
-        "rank": 8
+        "rank": 6
       },
       "indo_players": [
         {
@@ -116371,7 +116371,7 @@
         "short": "VIL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
         "score": 2,
-        "rank": 6
+        "rank": 7
       },
       "away_team": {
         "id": "101",
@@ -134039,7 +134039,7 @@
         "short": "RSO",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/89.png",
         "score": null,
-        "rank": 7
+        "rank": 8
       },
       "indo_players": [
         {
@@ -135218,7 +135218,7 @@
         "short": "VIL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/102.png",
         "score": null,
-        "rank": 6
+        "rank": 7
       },
       "indo_players": [
         {
@@ -136542,7 +136542,7 @@
         "short": "ATH",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/93.png",
         "score": null,
-        "rank": 8
+        "rank": 6
       },
       "away_team": {
         "id": "101",
