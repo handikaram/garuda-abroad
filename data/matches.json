@@ -1,5 +1,5 @@
 {
-  "updated_at": "26 Dec 2026, 19:19 WIB",
+  "updated_at": "27 Dec 2026, 01:36 WIB",
   "total_matches": 449,
   "matches": [
     {
@@ -16068,7 +16068,7 @@
         "short": "NOR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
         "score": 0,
-        "rank": 9
+        "rank": 11
       },
       "indo_players": [
         {
@@ -23126,7 +23126,7 @@
         "short": "SOU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
         "score": 5,
-        "rank": 6
+        "rank": 8
       },
       "away_team": {
         "id": "391",
@@ -27653,7 +27653,7 @@
         "short": "WXM",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
         "score": 3,
-        "rank": 12
+        "rank": 10
       },
       "indo_players": [
         {
@@ -43807,7 +43807,7 @@
         "short": "WHU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
         "score": 2,
-        "rank": 8
+        "rank": 7
       },
       "indo_players": [
         {
@@ -54387,7 +54387,7 @@
         "short": "SWA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
         "score": 1,
-        "rank": 7
+        "rank": 6
       },
       "indo_players": [
         {
@@ -88908,7 +88908,7 @@
         "short": "QPR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
         "score": 1,
-        "rank": 11
+        "rank": 12
       },
       "indo_players": [
         {
@@ -112988,7 +112988,7 @@
         "short": "SHU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
         "score": 2,
-        "rank": 10
+        "rank": 9
       },
       "indo_players": [
         {
@@ -127463,7 +127463,7 @@
       "id": "401880074",
       "league": "Championship",
       "is_domestic": true,
-      "status": "UPCOMING",
+      "status": "FINISHED",
       "minute": "",
       "kickoff_wib": "Sab, 26 Des 2026 • 22:00 WIB",
       "kickoff_ts": 1798297200,
@@ -127472,7 +127472,7 @@
         "name": "Cardiff City",
         "short": "CAR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/347.png",
-        "score": null,
+        "score": 0,
         "rank": 16
       },
       "away_team": {
@@ -127480,7 +127480,7 @@
         "name": "Millwall",
         "short": "MIL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-        "score": null,
+        "score": 1,
         "rank": 18
       },
       "indo_players": [
@@ -127488,17 +127488,465 @@
           "name": "Elkan Baggott",
           "club": "Millwall",
           "side": "away",
-          "status": "Belum Rilis"
+          "status": "Cadangan"
         }
       ],
       "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
+        "fetched": true,
+        "venue": "Cardiff City Stadium, Cardiff",
+        "events": [
+          {
+            "clock": "18'",
+            "kind": "goal",
+            "side": "away",
+            "player": "Mathis Servais",
+            "text": "Goal! Cardiff City 0, Millwall 1. Mathis Servais (Millwall) left footed shot from the centre of the box to the bottom left corner. Assisted by Taïryk Arconte."
+          },
+          {
+            "clock": "61'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Alfie Doughty",
+            "text": "Substitution, Millwall. Alfie Doughty replaces Ryan Leonard."
+          },
+          {
+            "clock": "61'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Luke Cundle",
+            "text": "Substitution, Millwall. Luke Cundle replaces Mathis Servais."
+          },
+          {
+            "clock": "66'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Alex Robertson",
+            "text": "Substitution, Cardiff City. Alex Robertson replaces David Turnbull."
+          },
+          {
+            "clock": "67'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Ollie Tanner",
+            "text": "Substitution, Cardiff City. Ollie Tanner replaces Chris Willock."
+          },
+          {
+            "clock": "73'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Lyndon Dykes",
+            "text": "Substitution, Millwall. Lyndon Dykes replaces Taïryk Arconte."
+          },
+          {
+            "clock": "73'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Kyrell Lisbie",
+            "text": "Substitution, Millwall. Kyrell Lisbie replaces Mark Sykes."
+          },
+          {
+            "clock": "81'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Ronan Kpakio",
+            "text": "Substitution, Cardiff City. Ronan Kpakio replaces Joel Colwill."
+          },
+          {
+            "clock": "81'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Isaak Davies",
+            "text": "Substitution, Cardiff City. Isaak Davies replaces Cian Ashford."
+          },
+          {
+            "clock": "82'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Derek Mazou-Sacko",
+            "text": "Substitution, Millwall. Derek Mazou-Sacko replaces Casper De Norre."
+          },
+          {
+            "clock": "84'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Jake Cooper",
+            "text": "Jake Cooper (Millwall) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "90'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Tristan Crama",
+            "text": "Tristan Crama (Millwall) is shown the yellow card for a bad foul."
+          }
+        ],
+        "stats": [
+          {
+            "label": "Pelanggaran",
+            "home": "5",
+            "away": "16"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "0",
+            "away": "2"
+          },
+          {
+            "label": "Kartu Merah",
+            "home": "0",
+            "away": "0"
+          },
+          {
+            "label": "Offside",
+            "home": "1",
+            "away": "2"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "12",
+            "away": "4"
+          },
+          {
+            "label": "Penguasaan Bola (%)",
+            "home": "63.4",
+            "away": "36.6"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "16",
+            "away": "11"
+          },
+          {
+            "label": "Tembakan Tepat Sasaran",
+            "home": "6",
+            "away": "6"
+          }
+        ],
         "lineups": {
-          "home": [],
-          "away": []
+          "home": [
+            {
+              "name": "Nathan Trott",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Joel Bagan",
+              "jersey": "3",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Krystian Bielik",
+              "jersey": "5",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "David Turnbull",
+              "jersey": "14",
+              "pos": "DM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Calum Scanlon",
+              "jersey": "23",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Joel Colwill",
+              "jersey": "27",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jack Moylan",
+              "jersey": "8",
+              "pos": "CM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rubin Colwill",
+              "jersey": "10",
+              "pos": "CM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Chris Willock",
+              "jersey": "16",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Cian Ashford",
+              "jersey": "45",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yousef Salech",
+              "jersey": "9",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ronan Kpakio",
+              "jersey": "44",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Troy Perrett",
+              "jersey": "52",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alex Robertson",
+              "jersey": "18",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Rob Tankiewicz",
+              "jersey": "33",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Harry Tyrer",
+              "jersey": "30",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jake Davies",
+              "jersey": "53",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Charlie Holt",
+              "jersey": "50",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Isaak Davies",
+              "jersey": "39",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Ollie Tanner",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "Lukas Jensen",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jake Cooper",
+              "jersey": "5",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tristan Crama",
+              "jersey": "4",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jordi Osei-Tutu",
+              "jersey": "2",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ryan Leonard",
+              "jersey": "18",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mathis Servais",
+              "jersey": "8",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Casper de Norre",
+              "jersey": "24",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jenson Metcalfe",
+              "jersey": "14",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Taïryk Arconte",
+              "jersey": "7",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Camiel Neghli",
+              "jersey": "10",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mark Sykes",
+              "jersey": "17",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mihailo Ivanovic",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Max Crocombe",
+              "jersey": "15",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Romain Esse",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Alfie Doughty",
+              "jersey": "45",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Luke Cundle",
+              "jersey": "25",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Lyndon Dykes",
+              "jersey": "13",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Elkan Baggott",
+              "jersey": "12",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Kyrell Lisbie",
+              "jersey": "22",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Derek Mazou-Sacko",
+              "jersey": "49",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ]
         }
       }
     },
@@ -130009,7 +130457,7 @@
         "short": "QPR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/334.png",
         "score": null,
-        "rank": 11
+        "rank": 12
       },
       "away_team": {
         "id": "391",
@@ -130703,7 +131151,7 @@
         "short": "SWA",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/318.png",
         "score": null,
-        "rank": 7
+        "rank": 6
       },
       "away_team": {
         "id": "391",
@@ -130838,7 +131286,7 @@
         "short": "WHU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/371.png",
         "score": null,
-        "rank": 8
+        "rank": 7
       },
       "away_team": {
         "id": "391",
@@ -131630,7 +132078,7 @@
         "short": "NOR",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/381.png",
         "score": null,
-        "rank": 9
+        "rank": 11
       },
       "away_team": {
         "id": "391",
@@ -134168,7 +134616,7 @@
         "short": "SOU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/376.png",
         "score": null,
-        "rank": 6
+        "rank": 8
       },
       "indo_players": [
         {
@@ -134418,7 +134866,7 @@
         "short": "WXM",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/352.png",
         "score": null,
-        "rank": 12
+        "rank": 10
       },
       "away_team": {
         "id": "391",
@@ -134504,7 +134952,7 @@
         "short": "SHU",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/398.png",
         "score": null,
-        "rank": 10
+        "rank": 9
       },
       "away_team": {
         "id": "391",
