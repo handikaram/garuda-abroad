@@ -1,5 +1,5 @@
 {
-  "updated_at": "29 Dec 2026, 11:06 WIB",
+  "updated_at": "29 Dec 2026, 21:26 WIB",
   "total_matches": 449,
   "matches": [
     {
@@ -129264,8 +129264,8 @@
       "is_domestic": true,
       "status": "UPCOMING",
       "minute": "",
-      "kickoff_wib": "Sen, 18 Jan 2027 • 03:00 WIB",
-      "kickoff_ts": 1800216000,
+      "kickoff_wib": "Sen, 18 Jan 2027 • 00:30 WIB",
+      "kickoff_ts": 1800207000,
       "home_team": {
         "id": "101",
         "name": "Rayo Vallecano",
