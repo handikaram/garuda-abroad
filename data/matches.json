@@ -1,6 +1,6 @@
 {
-  "updated_at": "30 Dec 2026, 09:33 WIB",
-  "total_matches": 449,
+  "updated_at": "30 Dec 2026, 18:29 WIB",
+  "total_matches": 450,
   "matches": [
     {
       "id": "401845802",
@@ -128698,6 +128698,49 @@
           "name": "Calvin Verdonk",
           "club": "Lille",
           "side": "home",
+          "status": "Belum Rilis"
+        }
+      ],
+      "details": {
+        "fetched": false,
+        "venue": "",
+        "events": [],
+        "stats": [],
+        "lineups": {
+          "home": [],
+          "away": []
+        }
+      }
+    },
+    {
+      "id": "401956644",
+      "league": "Club Friendly",
+      "is_domestic": false,
+      "status": "UPCOMING",
+      "minute": "",
+      "kickoff_wib": "Sel, 5 Jan 2027 • 19:00 WIB",
+      "kickoff_ts": 1799150400,
+      "home_team": {
+        "id": "7672",
+        "name": "FC Lugano",
+        "short": "LUG",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/7672.png",
+        "score": null,
+        "rank": null
+      },
+      "away_team": {
+        "id": "3706",
+        "name": "Go Ahead Eagles",
+        "short": "GAE",
+        "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/3706.png",
+        "score": null,
+        "rank": null
+      },
+      "indo_players": [
+        {
+          "name": "Dean James",
+          "club": "Go Ahead Eagles",
+          "side": "away",
           "status": "Belum Rilis"
         }
       ],
