@@ -1,5 +1,5 @@
 {
-  "updated_at": "01 Jan 2027, 12:02 WIB",
+  "updated_at": "01 Jan 2027, 21:24 WIB",
   "total_matches": 450,
   "matches": [
     {
@@ -128501,8 +128501,8 @@
       "id": "401879660",
       "league": "Championship",
       "is_domestic": true,
-      "status": "UPCOMING",
-      "minute": "",
+      "status": "LIVE",
+      "minute": "89'",
       "kickoff_wib": "Jum, 1 Jan 2027 • 19:30 WIB",
       "kickoff_ts": 1798806600,
       "home_team": {
@@ -128510,7 +128510,7 @@
         "name": "Millwall",
         "short": "MIL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/391.png",
-        "score": null,
+        "score": 2,
         "rank": 16
       },
       "away_team": {
@@ -128518,7 +128518,7 @@
         "name": "Wolverhampton Wanderers",
         "short": "WOL",
         "logo": "https://a.espncdn.com/i/teamlogos/soccer/500/380.png",
-        "score": null,
+        "score": 0,
         "rank": 3
       },
       "indo_players": [
@@ -128526,17 +128526,507 @@
           "name": "Elkan Baggott",
           "club": "Millwall",
           "side": "home",
-          "status": "Belum Rilis"
+          "status": "Starter"
         }
       ],
       "details": {
-        "fetched": false,
-        "venue": "",
-        "events": [],
-        "stats": [],
+        "fetched": true,
+        "venue": "The Den, London",
+        "events": [
+          {
+            "clock": "15'",
+            "kind": "goal",
+            "side": "home",
+            "player": "Mathis Servais",
+            "text": "Goal! Millwall 1, Wolverhampton Wanderers 0. Mathis Servais (Millwall) left footed shot from outside the box to the bottom left corner. Assisted by Lyndon Dykes with a headed pass following a fast break."
+          },
+          {
+            "clock": "18'",
+            "kind": "yellow",
+            "side": "home",
+            "player": "Lyndon Dykes",
+            "text": "Lyndon Dykes (Millwall) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "23'",
+            "kind": "goal",
+            "side": "home",
+            "player": "Mathis Servais",
+            "text": "Goal! Millwall 2, Wolverhampton Wanderers 0. Mathis Servais (Millwall) converts the penalty with a left footed shot to the bottom left corner."
+          },
+          {
+            "clock": "32'",
+            "kind": "yellow",
+            "side": "home",
+            "player": "Jake Cooper",
+            "text": "Jake Cooper (Millwall) is shown the yellow card."
+          },
+          {
+            "clock": "40'",
+            "kind": "yellow",
+            "side": "home",
+            "player": "Elkan Baggott",
+            "text": "Elkan Baggott (Millwall) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "45'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Toti Gomes",
+            "text": "Substitution, Wolverhampton Wanderers. Toti Gomes replaces Yerson Mosquera."
+          },
+          {
+            "clock": "58'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Casper de Norre",
+            "text": "Substitution, Millwall. Casper De Norre replaces Derek Mazou-Sacko."
+          },
+          {
+            "clock": "58'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Mark Sykes",
+            "text": "Substitution, Millwall. Mark Sykes replaces Kyrell Lisbie."
+          },
+          {
+            "clock": "58'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Fernando López",
+            "text": "Substitution, Wolverhampton Wanderers. Fer López replaces Marshall Munetsi."
+          },
+          {
+            "clock": "58'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Bertrand Traoré",
+            "text": "Substitution, Wolverhampton Wanderers. Bertrand Traoré replaces Rodrigo Gomes."
+          },
+          {
+            "clock": "59'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Hugo Bueno",
+            "text": "Substitution, Wolverhampton Wanderers. Hugo Bueno replaces Ghislain Konan."
+          },
+          {
+            "clock": "63'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Jordan James",
+            "text": "Jordan James (Wolverhampton Wanderers) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "67'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Taïryk Arconte",
+            "text": "Substitution, Millwall. Taïryk Arconte replaces Lyndon Dykes."
+          },
+          {
+            "clock": "67'",
+            "kind": "yellow",
+            "side": "home",
+            "player": "Ryan Leonard",
+            "text": "Ryan Leonard (Millwall) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "76'",
+            "kind": "sub",
+            "side": "home",
+            "player": "Luke Cundle",
+            "text": "Substitution, Millwall. Luke Cundle replaces Mathis Servais."
+          },
+          {
+            "clock": "78'",
+            "kind": "sub",
+            "side": "away",
+            "player": "Tommy Doyle",
+            "text": "Substitution, Wolverhampton Wanderers. Tommy Doyle replaces Boubacar Traoré."
+          },
+          {
+            "clock": "86'",
+            "kind": "yellow",
+            "side": "away",
+            "player": "Sean Neave",
+            "text": "Sean Neave (Wolverhampton Wanderers) is shown the yellow card for a bad foul."
+          },
+          {
+            "clock": "90'+2'",
+            "kind": "yellow",
+            "side": "home",
+            "player": "Jenson Metcalfe",
+            "text": "Jenson Metcalfe (Millwall) is shown the yellow card for a bad foul."
+          }
+        ],
+        "stats": [
+          {
+            "label": "Pelanggaran",
+            "home": "14",
+            "away": "8"
+          },
+          {
+            "label": "Kartu Kuning",
+            "home": "5",
+            "away": "2"
+          },
+          {
+            "label": "Kartu Merah",
+            "home": "0",
+            "away": "0"
+          },
+          {
+            "label": "Offside",
+            "home": "1",
+            "away": "1"
+          },
+          {
+            "label": "Tendangan Sudut",
+            "home": "3",
+            "away": "9"
+          },
+          {
+            "label": "Penguasaan Bola (%)",
+            "home": "34.7",
+            "away": "65.3"
+          },
+          {
+            "label": "Total Tembakan",
+            "home": "10",
+            "away": "13"
+          },
+          {
+            "label": "Tembakan Tepat Sasaran",
+            "home": "2",
+            "away": "2"
+          }
+        ],
         "lineups": {
-          "home": [],
-          "away": []
+          "home": [
+            {
+              "name": "Lukas Jensen",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jake Cooper",
+              "jersey": "5",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tristan Crama",
+              "jersey": "4",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Elkan Baggott",
+              "jersey": "12",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": true
+            },
+            {
+              "name": "Ryan Leonard",
+              "jersey": "18",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mathis Servais",
+              "jersey": "8",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Derek Mazou-Sacko",
+              "jersey": "49",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jenson Metcalfe",
+              "jersey": "14",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Lyndon Dykes",
+              "jersey": "13",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Camiel Neghli",
+              "jersey": "10",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kyrell Lisbie",
+              "jersey": "22",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Casper de Norre",
+              "jersey": "24",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Taïryk Arconte",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Romain Esse",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mihailo Ivanovic",
+              "jersey": "9",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mark Sykes",
+              "jersey": "17",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Yanis Issoufou",
+              "jersey": "35",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Filip Marschall",
+              "jersey": "34",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Danny Batth",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Luke Cundle",
+              "jersey": "25",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ],
+          "away": [
+            {
+              "name": "José Sá",
+              "jersey": "1",
+              "pos": "G",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ladislav Krejcí",
+              "jersey": "37",
+              "pos": "CD-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Yerson Mosquera",
+              "jersey": "15",
+              "pos": "CD-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Ghislain Konan",
+              "jersey": "33",
+              "pos": "LB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Kieran Trippier",
+              "jersey": "2",
+              "pos": "RB",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Jordan James",
+              "jersey": "8",
+              "pos": "AM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Marshall Munetsi",
+              "jersey": "5",
+              "pos": "LM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Boubacar Traoré",
+              "jersey": "12",
+              "pos": "RM",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Sean Neave",
+              "jersey": "14",
+              "pos": "F",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Rodrigo Gomes",
+              "jersey": "21",
+              "pos": "AM-L",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Mateus Mané",
+              "jersey": "36",
+              "pos": "AM-R",
+              "starter": true,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "João Virgínia",
+              "jersey": "13",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "André",
+              "jersey": "7",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tawanda Chirewa",
+              "jersey": "23",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Bertrand Traoré",
+              "jersey": "11",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Jackson Tchatchoua",
+              "jersey": "38",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": false,
+              "is_indo": false
+            },
+            {
+              "name": "Tommy Doyle",
+              "jersey": "20",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Hugo Bueno",
+              "jersey": "3",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Fernando López",
+              "jersey": "28",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            },
+            {
+              "name": "Toti Gomes",
+              "jersey": "24",
+              "pos": "SUB",
+              "starter": false,
+              "subbed_in": true,
+              "is_indo": false
+            }
+          ]
         }
       }
     },
