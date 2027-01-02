@@ -1,5 +1,5 @@
 {
-  "updated_at": "02 Jan 2027, 09:25 WIB",
+  "updated_at": "02 Jan 2027, 18:02 WIB",
   "total_matches": 450,
   "matches": [
     {
@@ -129077,8 +129077,8 @@
         }
       ],
       "details": {
-        "fetched": false,
-        "venue": "",
+        "fetched": true,
+        "venue": "Estadio de Vallecas, Madrid",
         "events": [],
         "stats": [],
         "lineups": {
